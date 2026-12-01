@@ -55,6 +55,11 @@ def main() -> int:
     agent = RetentionAgent(effort=args.effort, max_revisions=args.revisions)
     try:
         result = agent.run(brief)
+    except TypeError as e:
+        if "authentication" not in str(e):
+            raise
+        print("Не найден ключ API: задайте переменную ANTHROPIC_API_KEY.", file=sys.stderr)
+        return 2
     except RefusalError as e:
         print(f"Модель отказалась: {e}", file=sys.stderr)
         return 2

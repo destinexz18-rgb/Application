@@ -135,11 +135,22 @@ class FactAgent:
 
     # ---------- этап 1: исследование ----------
 
-    def research(self, topic: str, extra_instructions: str = "") -> ResearchResult:
+    def research(
+        self,
+        topic: str,
+        extra_instructions: str = "",
+        *,
+        system: Optional[str] = None,
+        user: Optional[str] = None,
+    ) -> ResearchResult:
+        """Этап исследования. system/user позволяют другим агентам (story_agent)
+        переиспользовать этот цикл поиска со своими промптами."""
         cfg = self.config
-        system = RESEARCH_SYSTEM.format(per_lang=cfg.sources_per_lang)
-        extra = f"\n\nAdditional instructions: {extra_instructions}" if extra_instructions else ""
-        user = RESEARCH_USER.format(topic=topic, max_facts=cfg.max_facts, extra=extra)
+        if system is None:
+            system = RESEARCH_SYSTEM.format(per_lang=cfg.sources_per_lang)
+        if user is None:
+            extra = f"\n\nAdditional instructions: {extra_instructions}" if extra_instructions else ""
+            user = RESEARCH_USER.format(topic=topic, max_facts=cfg.max_facts, extra=extra)
         messages: list = [{"role": "user", "content": user}]
 
         result = ResearchResult(notes="")

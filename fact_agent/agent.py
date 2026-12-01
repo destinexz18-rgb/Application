@@ -10,7 +10,7 @@ from __future__ import annotations
 
 import sys
 from dataclasses import dataclass, field
-from typing import Iterable, List, Optional
+from typing import Callable, Iterable, List, Optional
 from urllib.parse import urlsplit, urlunsplit
 
 import anthropic
@@ -96,6 +96,84 @@ def collect_sources(blocks: Iterable, sources: dict, queries: List[str]) -> None
                 src.fetched = True
 
 
+def check_stop(message, stage: str) -> None:
+    if message.stop_reason == "refusal":
+        details = getattr(message, "stop_details", None)
+        cat = getattr(details, "category", None)
+        raise AgentError(f"{stage}: модель отказалась выполнять запрос (категория: {cat})")
+
+
+def build_web_tools(max_searches: int, max_fetches: int,
+                    allowed_domains: List[str], blocked_domains: List[str]) -> list:
+    search = {"type": "web_search_20260209", "name": "web_search", "max_uses": max_searches}
+    fetch = {"type": "web_fetch_20260209", "name": "web_fetch", "max_uses": max_fetches}
+    for tool in (search, fetch):
+        if allowed_domains:
+            tool["allowed_domains"] = list(allowed_domains)
+        elif blocked_domains:
+            tool["blocked_domains"] = list(blocked_domains)
+    return [search, fetch]
+
+
+def run_research_loop(client, *, common: dict, system: str, user, tools: list, effort: str,
+                      log: Callable[[str], None], stage: str,
+                      result: Optional[ResearchResult] = None) -> ResearchResult:
+    """Один исследовательский ход Claude с серверными web_search/web_fetch.
+
+    Продолжает ход после pause_turn, собирает URL найденных и открытых страниц.
+    Если передан result, источники и запросы добавляются в него (общий учёт на несколько этапов).
+    """
+    messages: list = [{"role": "user", "content": user}]
+    result = result if result is not None else ResearchResult(notes="")
+    text_parts: List[str] = []
+
+    for _ in range(MAX_CONTINUATIONS + 1):
+        with client.beta.messages.stream(
+            **common,
+            max_tokens=64000,
+            system=system,
+            messages=messages,
+            tools=tools,
+            thinking={"type": "adaptive"},
+            output_config={"effort": effort},
+        ) as stream:
+            for event in stream:
+                if event.type == "content_block_stop":
+                    block = getattr(event, "content_block", None)
+                    if getattr(block, "type", None) == "server_tool_use":
+                        inp = getattr(block, "input", None) or {}
+                        if block.name == "web_search":
+                            log(f"  🔎 {inp.get('query', '')}")
+                        elif block.name == "web_fetch":
+                            log(f"  📄 {inp.get('url', '')}")
+            message = stream.get_final_message()
+
+        check_stop(message, stage)
+        collect_sources(message.content, result.sources, result.queries)
+        text_parts.extend(b.text for b in message.content if b.type == "text")
+
+        if message.stop_reason == "pause_turn":
+            # Серверный цикл инструментов упёрся в лимит итераций — продолжаем тот же ход.
+            log("  … продолжаю")
+            # Ответ-продолжение содержит только новые блоки, поэтому склеиваем их
+            # с уже накопленным ходом ассистента (два assistant-сообщения подряд нельзя).
+            if messages[-1]["role"] == "assistant":
+                messages[-1]["content"] = list(messages[-1]["content"]) + list(message.content)
+            else:
+                messages.append({"role": "assistant", "content": list(message.content)})
+            continue
+        if message.stop_reason == "max_tokens":
+            log("  ⚠ ответ обрезан по max_tokens — заметки могут быть неполными")
+        break
+    else:
+        log("  ⚠ достигнут лимит продолжений, использую то, что собрано")
+
+    result.notes = "".join(text_parts).strip()
+    if not result.notes:
+        raise AgentError(f"{stage}: модель не вернула текста заметок")
+    return result
+
+
 class FactAgent:
     def __init__(self, config: AgentConfig, client: Optional[anthropic.Anthropic] = None):
         self.config = config
@@ -117,21 +195,10 @@ class FactAgent:
         }
 
     def _tools(self) -> list:
-        search = {"type": "web_search_20260209", "name": "web_search", "max_uses": self.config.max_searches}
-        fetch = {"type": "web_fetch_20260209", "name": "web_fetch", "max_uses": self.config.max_fetches}
-        for tool in (search, fetch):
-            if self.config.allowed_domains:
-                tool["allowed_domains"] = self.config.allowed_domains
-            elif self.config.blocked_domains:
-                tool["blocked_domains"] = self.config.blocked_domains
-        return [search, fetch]
+        cfg = self.config
+        return build_web_tools(cfg.max_searches, cfg.max_fetches, cfg.allowed_domains, cfg.blocked_domains)
 
-    @staticmethod
-    def _check_stop(message, stage: str) -> None:
-        if message.stop_reason == "refusal":
-            details = getattr(message, "stop_details", None)
-            cat = getattr(details, "category", None)
-            raise AgentError(f"{stage}: модель отказалась выполнять запрос (категория: {cat})")
+    _check_stop = staticmethod(check_stop)
 
     # ---------- этап 1: исследование ----------
 
@@ -151,56 +218,16 @@ class FactAgent:
         if user is None:
             extra = f"\n\nAdditional instructions: {extra_instructions}" if extra_instructions else ""
             user = RESEARCH_USER.format(topic=topic, max_facts=cfg.max_facts, extra=extra)
-        messages: list = [{"role": "user", "content": user}]
-
-        result = ResearchResult(notes="")
-        text_parts: List[str] = []
-
-        for attempt in range(MAX_CONTINUATIONS + 1):
-            with self.client.beta.messages.stream(
-                **self._common(),
-                max_tokens=64000,
-                system=system,
-                messages=messages,
-                tools=self._tools(),
-                thinking={"type": "adaptive"},
-                output_config={"effort": cfg.effort},
-            ) as stream:
-                for event in stream:
-                    if event.type == "content_block_stop":
-                        block = getattr(event, "content_block", None)
-                        if getattr(block, "type", None) == "server_tool_use":
-                            inp = getattr(block, "input", None) or {}
-                            if block.name == "web_search":
-                                self._log(f"  🔎 {inp.get('query', '')}")
-                            elif block.name == "web_fetch":
-                                self._log(f"  📄 {inp.get('url', '')}")
-                message = stream.get_final_message()
-
-            self._check_stop(message, "Исследование")
-            collect_sources(message.content, result.sources, result.queries)
-            text_parts.extend(b.text for b in message.content if b.type == "text")
-
-            if message.stop_reason == "pause_turn":
-                # Серверный цикл инструментов упёрся в лимит итераций — продолжаем тот же ход.
-                self._log("  … продолжаю исследование")
-                # Ответ-продолжение содержит только новые блоки, поэтому склеиваем их
-                # с уже накопленным ходом ассистента (два assistant-сообщения подряд нельзя).
-                if messages[-1]["role"] == "assistant":
-                    messages[-1]["content"] = list(messages[-1]["content"]) + list(message.content)
-                else:
-                    messages.append({"role": "assistant", "content": list(message.content)})
-                continue
-            if message.stop_reason == "max_tokens":
-                self._log("  ⚠ ответ обрезан по max_tokens — заметки могут быть неполными")
-            break
-        else:
-            self._log("  ⚠ достигнут лимит продолжений, использую то, что собрано")
-
-        result.notes = "".join(text_parts).strip()
-        if not result.notes:
-            raise AgentError("Исследование не вернуло текста заметок")
-        return result
+        return run_research_loop(
+            self.client,
+            common=self._common(),
+            system=system,
+            user=user,
+            tools=self._tools(),
+            effort=cfg.effort,
+            log=self._log,
+            stage="Исследование",
+        )
 
     # ---------- этап 2: структурирование ----------
 

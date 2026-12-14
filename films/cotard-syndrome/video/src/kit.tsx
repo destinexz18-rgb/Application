@@ -180,7 +180,7 @@ export const Stage: React.FC<{ bg: string; children: React.ReactNode }> = ({ bg,
   THEME.cyber ? (
     <svg width={1920} height={1080} viewBox="0 0 1920 1080" style={{ position: "absolute", inset: 0, background: "#05061A" }}>
       <defs>
-        <filter id="neon" x="-5%" y="-5%" width="110%" height="110%">
+        <filter id="neon" filterUnits="userSpaceOnUse" x={-60} y={-60} width={2040} height={1200}>
           <feGaussianBlur in="SourceGraphic" stdDeviation="5" result="b" />
           <feColorMatrix in="b" type="matrix" values="1.3 0 0 0 0  0 1.3 0 0 0  0 0 1.6 0 0  0 0 0 0.9 0" result="bb" />
           <feMerge>

@@ -5,7 +5,7 @@ const tl = JSON.parse(fs.readFileSync("src/timeline.json"));
 const out = process.argv[2]; fs.mkdirSync(out, { recursive: true });
 const frac = parseFloat(process.argv[3] ?? "0.7");
 const serveUrl = await bundle({ entryPoint: "src/index.ts" });
-const opts = { serveUrl, id: "Cotard", browserExecutable: "/opt/pw-browsers/chromium" };
+const opts = { serveUrl, id: process.env.COMP ?? "Cotard", browserExecutable: "/opt/pw-browsers/chromium" };
 const composition = await selectComposition(opts);
 let frames = tl.map((s) => s.start + Math.round(s.dur * frac));
 frames.push(composition.durationInFrames - 60);

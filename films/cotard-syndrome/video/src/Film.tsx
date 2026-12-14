@@ -4,6 +4,7 @@ import timeline from "./timeline.json";
 import * as A from "./scenesA";
 import * as B from "./scenesB";
 import * as Cc from "./scenesC";
+import { setTheme, C } from "./kit";
 
 type Comp = React.FC<{ dur: number }>;
 const Dep: Comp = (p) => <A.S15 {...p} word />;
@@ -27,10 +28,11 @@ const FadeIn: React.FC<{ children: React.ReactNode; on: boolean }> = ({ children
   return <AbsoluteFill style={{ opacity: o }}>{children}</AbsoluteFill>;
 };
 
-export const Film: React.FC = () => {
+export const Film: React.FC<{ cyber?: boolean }> = ({ cyber = false }) => {
+  setTheme(cyber);
   const all = [...shots.map((s, i) => ({ ...s, C: SCENES[i] })), { start: TOTAL - END, dur: END, C: Cc.SEnd as Comp }];
   return (
-    <AbsoluteFill style={{ background: "#8C9BEA" }}>
+    <AbsoluteFill style={{ background: cyber ? "#05061A" : "#8C9BEA" }}>
       {all.map((s, i) => {
         const from = i === 0 ? 0 : s.start - XF;
         const d = s.dur + (i === 0 ? 0 : XF);

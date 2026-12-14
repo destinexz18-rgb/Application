@@ -4,10 +4,10 @@ import { C, O, Stage, Person, Bubble, Txt, Door, Sun, HeatWaves, Plant, Window, 
 import { useShot, Ground, Bench, Building, Kidney, Monitor, DialysisMachine, Table, Suitcase } from "./props2";
 import { MAN, WOMAN_B, SP } from "./scenesA";
 
-const HUSB = { top: C.green, bottom: C.ink, hair: "beard" as const, hairColor: C.ink };
-const DAUGHTER = { top: C.pink, bottom: C.sky, hair: "long" as const, hairColor: C.yellow };
-export const DOC = { top: C.sky, bottom: C.ink, coat: C.white, hair: "curly" as const, glasses: true };
-export const PAT_C = { top: C.mint, bottom: C.blueDark, hair: "long" as const, hairColor: C.ink };
+const HUSB = { get top() { return C.green; }, get bottom() { return C.dark; }, hair: "beard" as const, get hairColor() { return C.dark; } };
+const DAUGHTER = { get top() { return C.pink; }, get bottom() { return C.sky; }, hair: "long" as const, get hairColor() { return C.yellow; } };
+export const DOC = { get top() { return C.sky; }, get bottom() { return C.dark; }, get coat() { return C.white; }, hair: "curly" as const, glasses: true };
+export const PAT_C = { get top() { return C.mint; }, get bottom() { return C.blueDark; }, hair: "long" as const, get hairColor() { return C.dark; } };
 
 const SmellLines: React.FC<{ x: number; y: number }> = ({ x, y }) => (
   <g transform={`translate(${x} ${y})`}>

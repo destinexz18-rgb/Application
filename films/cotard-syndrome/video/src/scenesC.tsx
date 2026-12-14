@@ -1,12 +1,12 @@
 import React from "react";
 import { AbsoluteFill } from "remotion";
-import { C, O, Stage, Person, Bubble, Txt, Door, Sun, HeatWaves, Plant, Window, Pop, Rise, Card, Title, Label, fade, lerp, Bed, LyingHead, Pill, Brain, Cup, FONT } from "./kit";
+import { C, O, Stage, Person, Bubble, Txt, Door, Sun, HeatWaves, Plant, Window, Pop, Rise, Card, Title, Label, fade, lerp, Bed, LyingHead, Pill, Brain, Cup, T } from "./kit";
 import { useShot, Ground, Bench, BenchFront, Palm, Kidney, Monitor, Table, Bird, Cloud } from "./props2";
 import { MAN, WOMAN_B, SP } from "./scenesA";
 import { DOC, PAT_C } from "./scenesB";
 
-const HUSB = { top: C.green, bottom: C.ink, hair: "beard" as const, hairColor: C.ink };
-const DAUGHTER = { top: C.pink, bottom: C.sky, hair: "long" as const, hairColor: C.yellow };
+const HUSB = { get top() { return C.green; }, get bottom() { return C.dark; }, hair: "beard" as const, get hairColor() { return C.dark; } };
+const DAUGHTER = { get top() { return C.pink; }, get bottom() { return C.sky; }, hair: "long" as const, get hairColor() { return C.yellow; } };
 
 // 35/36 — heat lines; first line is the error
 export const S35: React.FC<SP & { fix?: boolean }> = ({ dur, fix }) => {
@@ -404,10 +404,10 @@ export const S47: React.FC<SP> = ({ dur }) => {
         <g transform={`translate(${960 + peel * 1300} ${540 - peel * 200}) rotate(${-4 + peel * 30})`} opacity={1 - peel * 0.3}>
           <rect x={-560} y={-330} width={1120} height={660} rx={12} fill={C.cream} {...O} />
           <rect x={-500} y={-270} width={1000} height={36} rx={8} fill={C.ink} opacity={0.75} />
-          <text x={0} y={-110} textAnchor="middle" fontFamily={FONT} fontWeight={800} fontSize={74} fill={C.ink}>
+          <text x={0} y={-110} textAnchor="middle" fontFamily={T.font} fontWeight={800} fontSize={74} fill={C.ink}>
             «СИНДРОМ
           </text>
-          <text x={0} y={-20} textAnchor="middle" fontFamily={FONT} fontWeight={800} fontSize={74} fill={C.ink}>
+          <text x={0} y={-20} textAnchor="middle" fontFamily={T.font} fontWeight={800} fontSize={74} fill={C.ink}>
             ХОДЯЧЕГО ТРУПА»
           </text>
           {[60, 110, 160, 210].map((y, i) => (

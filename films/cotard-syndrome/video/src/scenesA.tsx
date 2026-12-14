@@ -1,13 +1,13 @@
 import React from "react";
 import { AbsoluteFill } from "remotion";
-import { C, O, Stage, Person, Bubble, Txt, Door, Sun, HeatWaves, Plant, Window, Pop, Rise, Card, Title, Label, fade, lerp, FONT } from "./kit";
+import { C, O, Stage, Person, Bubble, Txt, Door, Sun, HeatWaves, Plant, Window, Pop, Rise, Card, Title, Label, fade, lerp } from "./kit";
 import { useShot, Ground, Bench, Palm, Building, Lamp, Book, Cloud, Suitcase } from "./props2";
 
 export type SP = { dur: number };
 
-export const MAN = { top: C.white, bottom: C.orange, shorts: true, hair: "short" as const };
-export const WOMAN_B = { top: C.yellow, bottom: C.lilac, hair: "bob" as const, hairColor: C.brown };
-export const PARIS_W = { top: C.gray, dress: true, hair: "bun" as const, hairColor: C.brown };
+export const MAN = { get top() { return C.white; }, get bottom() { return C.orange; }, shorts: true, hair: "short" as const };
+export const WOMAN_B = { get top() { return C.yellow; }, get bottom() { return C.lilac; }, hair: "bob" as const, get hairColor() { return C.brown; } };
+export const PARIS_W = { get top() { return C.gray; }, dress: true, hair: "bun" as const, get hairColor() { return C.brown; } };
 
 // 0 — discharge from hospital
 export const S00: React.FC<SP> = ({ dur }) => {

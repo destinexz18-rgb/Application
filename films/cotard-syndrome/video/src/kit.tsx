@@ -1,14 +1,19 @@
 import React from "react";
 import { interpolate, spring, useCurrentFrame, useVideoConfig, Easing } from "remotion";
 import { loadFont } from "@remotion/google-fonts/Nunito";
+import { loadFont as loadUnbounded } from "@remotion/google-fonts/Unbounded";
 
 export const { fontFamily: FONT } = loadFont("normal", {
   weights: ["600", "800"],
   subsets: ["cyrillic", "latin", "latin-ext"],
 });
 
+const { fontFamily: UNB } = loadUnbounded("normal", { weights: ["500", "700"], subsets: ["cyrillic", "latin"] });
+export const T = { font: "", title: "" };
+
 export const C = {
   ink: "#2B2D4A",
+  dark: "#2B2D4A",
   blue: "#8C9BEA",
   blueDark: "#6F7CCF",
   night: "#5C62A8",
@@ -29,6 +34,96 @@ export const C = {
   brown: "#8A5A44",
   red: "#F08A7E",
   sky: "#A9D4F5",
+};
+
+const FLAT = { ...C };
+const CYBER: typeof C = {
+  ink: "#BDF4FF",
+  dark: "#0B0D26",
+  blue: "#141A4A",
+  blueDark: "#2A1E6E",
+  night: "#0B0C2A",
+  peach: "#3A0F4A",
+  sand: "#4A1660",
+  mint: "#0E3445",
+  cream: "#121633",
+  white: "#1A1F45",
+  skin: "#D7A6C4",
+  blush: "#FF4FA3",
+  orange: "#FF4FA3",
+  pink: "#C03FA8",
+  yellow: "#9B2CD9",
+  green: "#19D9A8",
+  lilac: "#3B2577",
+  gray: "#3A4072",
+  grayDark: "#8E96D6",
+  brown: "#4A3170",
+  red: "#FF3D7F",
+  sky: "#1E8FE0",
+};
+export const THEME = { cyber: false };
+export const setTheme = (cyber: boolean) => {
+  THEME.cyber = cyber;
+  Object.assign(C, cyber ? CYBER : FLAT);
+  T.font = FONT;
+  T.title = cyber ? UNB : FONT;
+};
+T.font = FONT;
+T.title = FONT;
+
+// deterministic pseudo-random
+const rnd = (i: number) => {
+  const x = Math.sin(i * 127.1 + 311.7) * 43758.5453;
+  return x - Math.floor(x);
+};
+const TOWERS = Array.from({ length: 26 }).map((_, i) => {
+  const w = 70 + rnd(i) * 120;
+  const h = 260 + rnd(i + 50) * 520;
+  const x = (i / 26) * 2000 - 40 + rnd(i + 9) * 30;
+  const neon = rnd(i + 3) > 0.6 ? (rnd(i + 4) > 0.5 ? "#FF4FA3" : "#2BE0FF") : null;
+  return { x, w, h, neon, far: i % 2 === 0 };
+});
+const RAIN = Array.from({ length: 110 }).map((_, i) => ({ x: rnd(i + 200) * 1960, sp: 28 + rnd(i + 300) * 22, len: 30 + rnd(i + 400) * 50, ph: rnd(i + 500) * 1080 }));
+
+const CyberBackdrop: React.FC<{ tint: string }> = ({ tint }) => {
+  const f = useCurrentFrame();
+  return (
+    <g>
+      <defs>
+        <linearGradient id="cybsky" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stopColor="#05061A" />
+          <stop offset="0.6" stopColor="#1A0F3D" />
+          <stop offset="1" stopColor="#3A1050" />
+        </linearGradient>
+      </defs>
+      <rect width={1920} height={1080} fill="url(#cybsky)" />
+      <rect width={1920} height={1080} fill={tint} opacity={0.35} />
+      {TOWERS.map((t, i) => (
+        <g key={i} opacity={t.far ? 0.3 : 0.45}>
+          <rect x={t.x} y={1080 - t.h - (t.far ? 140 : 40)} width={t.w} height={t.h + 200} fill={t.far ? "#120E33" : "#0B0A24"} />
+          {Array.from({ length: Math.floor(t.h / 34) }).map((__, r) =>
+            [0, 1, 2].map((c) =>
+              rnd(i * 97 + r * 7 + c) > 0.55 ? (
+                <rect key={`${r}-${c}`} x={t.x + 10 + c * (t.w / 3.2)} y={1080 - t.h - (t.far ? 140 : 40) + 16 + r * 34} width={t.w / 5} height={8} fill={rnd(i + r + c * 3) > 0.7 ? "#FF4FA3" : "#2BE0FF"} opacity={0.35 + 0.35 * Math.abs(Math.sin((f + i * 13 + r * 5) / 40))} />
+              ) : null,
+            ),
+          )}
+          {t.neon && <rect x={t.x - 2} y={1080 - t.h - (t.far ? 140 : 40)} width={t.w + 4} height={4} fill={t.neon} />}
+        </g>
+      ))}
+    </g>
+  );
+};
+const RainFx: React.FC = () => {
+  const f = useCurrentFrame();
+  return (
+    <g stroke="#9FE8FF" strokeWidth={2} opacity={0.35} strokeLinecap="round">
+      {RAIN.map((r, i) => {
+        const y = ((r.ph + f * r.sp) % 1240) - 120;
+        return <path key={i} d={`M${r.x},${y} l-6,${r.len}`} />;
+      })}
+    </g>
+  );
 };
 
 export const SW = 5; // stroke width
@@ -81,11 +176,35 @@ export const Rise: React.FC<{ delay?: number; children: React.ReactNode; dy?: nu
 };
 
 // ---------- canvas ----------
-export const Stage: React.FC<{ bg: string; children: React.ReactNode }> = ({ bg, children }) => (
-  <svg width={1920} height={1080} viewBox="0 0 1920 1080" style={{ position: "absolute", inset: 0, background: bg }}>
-    {children}
-  </svg>
-);
+export const Stage: React.FC<{ bg: string; children: React.ReactNode }> = ({ bg, children }) =>
+  THEME.cyber ? (
+    <svg width={1920} height={1080} viewBox="0 0 1920 1080" style={{ position: "absolute", inset: 0, background: "#05061A" }}>
+      <defs>
+        <filter id="neon" x="-5%" y="-5%" width="110%" height="110%">
+          <feGaussianBlur in="SourceGraphic" stdDeviation="5" result="b" />
+          <feColorMatrix in="b" type="matrix" values="1.3 0 0 0 0  0 1.3 0 0 0  0 0 1.6 0 0  0 0 0 0.9 0" result="bb" />
+          <feMerge>
+            <feMergeNode in="bb" />
+            <feMergeNode in="SourceGraphic" />
+          </feMerge>
+        </filter>
+      </defs>
+      <CyberBackdrop tint={bg} />
+      <g filter="url(#neon)">{children}</g>
+      <RainFx />
+      <defs>
+        <radialGradient id="vig" cx="50%" cy="50%" r="75%">
+          <stop offset="0.55" stopColor="#000" stopOpacity={0} />
+          <stop offset="1" stopColor="#000" stopOpacity={0.6} />
+        </radialGradient>
+      </defs>
+      <rect width={1920} height={1080} fill="url(#vig)" />
+    </svg>
+  ) : (
+    <svg width={1920} height={1080} viewBox="0 0 1920 1080" style={{ position: "absolute", inset: 0, background: bg }}>
+      {children}
+    </svg>
+  );
 
 // outlined tube (limbs)
 export const Tube: React.FC<{ d: string; fill: string; w?: number }> = ({ d, fill, w = 28 }) => (
@@ -110,7 +229,7 @@ export const Head: React.FC<{
   blinkSeed?: number;
   sweat?: boolean;
   glasses?: boolean;
-}> = ({ hair = "short", hairColor = C.ink, skin = C.skin, face = "neutral", bandage, blinkSeed = 0, sweat, glasses }) => {
+}> = ({ hair = "short", hairColor = C.dark, skin = C.skin, face = "neutral", bandage, blinkSeed = 0, sweat, glasses }) => {
   const f = useCurrentFrame();
   const t = (f + blinkSeed * 37) % 110;
   const blink = t < 5 && face !== "sleep" && face !== "blank";
@@ -280,7 +399,7 @@ export const Person: React.FC<PersonProps> = (p) => {
     dress = false,
     coat,
     hair = "short",
-    hairColor = C.ink,
+    hairColor = C.dark,
     face = "neutral",
     skin = C.skin,
     left = "down",
@@ -426,7 +545,7 @@ export const Txt: React.FC<{
   <text
     x={x}
     y={y}
-    fontFamily={FONT}
+    fontFamily={T.font}
     fontSize={size}
     fontWeight={weight}
     fill={color}
@@ -664,11 +783,12 @@ export const Title: React.FC<{
         left: left ?? (1920 - width) / 2,
         width,
         textAlign: align,
-        fontFamily: FONT,
-        fontWeight: 800,
-        fontSize: size,
+        fontFamily: T.title,
         lineHeight: 1.2,
-        color,
+        color: THEME.cyber && (color === C.white || color === C.cream) ? C.ink : color,
+        textShadow: THEME.cyber ? "0 0 14px rgba(43,224,255,.75), 0 0 34px rgba(255,79,163,.45)" : undefined,
+        fontWeight: THEME.cyber ? 700 : 800,
+        fontSize: THEME.cyber ? size * 0.82 : size,
         opacity: s,
         transform: `translateY(${(1 - s) * 30}px)`,
       }}
@@ -696,15 +816,15 @@ export const Label: React.FC<{
         transform: `translate(-50%,-50%) scale(${0.7 + 0.3 * s})`,
         opacity: s,
         background: bg,
-        border: `${SW}px solid ${C.ink}`,
+        border: THEME.cyber ? `3px solid ${bg === C.yellow ? "#FF4FA3" : "#2BE0FF"}` : `${SW}px solid ${C.ink}`,
         borderRadius: 22,
         padding: "10px 26px",
-        fontFamily: FONT,
+        fontFamily: T.font,
         fontWeight: 800,
         fontSize: size,
         color: C.ink,
         whiteSpace: "nowrap",
-        boxShadow: `8px 10px 0 rgba(43,45,74,.18)`,
+        boxShadow: THEME.cyber ? `0 0 18px rgba(43,224,255,.55), inset 0 0 12px rgba(43,224,255,.25)` : `8px 10px 0 rgba(43,45,74,.18)`,
       }}
     >
       {children}

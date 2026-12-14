@@ -104,7 +104,7 @@ const CyberBackdrop: React.FC<{ tint: string }> = ({ tint }) => {
           {Array.from({ length: Math.floor(t.h / 34) }).map((__, r) =>
             [0, 1, 2].map((c) =>
               rnd(i * 97 + r * 7 + c) > 0.55 ? (
-                <rect key={`${r}-${c}`} x={t.x + 10 + c * (t.w / 3.2)} y={1080 - t.h - (t.far ? 140 : 40) + 16 + r * 34} width={t.w / 5} height={8} fill={rnd(i + r + c * 3) > 0.7 ? "#FF4FA3" : "#2BE0FF"} opacity={0.35 + 0.35 * Math.abs(Math.sin((f + i * 13 + r * 5) / 40))} />
+                <rect key={`${r}-${c}`} x={t.x + 10 + c * (t.w / 3.2)} y={1080 - t.h - (t.far ? 140 : 40) + 16 + r * 34} width={t.w / 5} height={8} fill={rnd(i + r + c * 3) > 0.7 ? "#FF4FA3" : "#2BE0FF"} opacity={0.35 + 0.35 * rnd(i * 31 + r * 5 + c)} />
               ) : null,
             ),
           )}
@@ -176,32 +176,34 @@ export const Rise: React.FC<{ delay?: number; children: React.ReactNode; dy?: nu
 };
 
 // ---------- canvas ----------
+const Abs: React.CSSProperties = { position: "absolute", inset: 0 };
 export const Stage: React.FC<{ bg: string; children: React.ReactNode }> = ({ bg, children }) =>
   THEME.cyber ? (
-    <svg width={1920} height={1080} viewBox="0 0 1920 1080" style={{ position: "absolute", inset: 0, background: "#05061A" }}>
-      <defs>
-        <filter id="neon" filterUnits="userSpaceOnUse" x={-60} y={-60} width={2040} height={1200}>
-          <feGaussianBlur in="SourceGraphic" stdDeviation="5" result="b" />
-          <feColorMatrix in="b" type="matrix" values="1.3 0 0 0 0  0 1.3 0 0 0  0 0 1.6 0 0  0 0 0 0.9 0" result="bb" />
-          <feMerge>
-            <feMergeNode in="bb" />
-            <feMergeNode in="SourceGraphic" />
-          </feMerge>
-        </filter>
-      </defs>
-      <CyberBackdrop tint={bg} />
-      <g filter="url(#neon)">{children}</g>
-      <RainFx />
-      <defs>
-        <radialGradient id="vig" cx="50%" cy="50%" r="75%">
-          <stop offset="0.55" stopColor="#000" stopOpacity={0} />
-          <stop offset="1" stopColor="#000" stopOpacity={0.6} />
-        </radialGradient>
-      </defs>
-      <rect width={1920} height={1080} fill="url(#vig)" />
-    </svg>
+    <div style={Abs}>
+      <svg width={1920} height={1080} viewBox="0 0 1920 1080" style={{ ...Abs, background: "#05061A" }}>
+        <CyberBackdrop tint={bg} />
+      </svg>
+      <svg
+        width={1920}
+        height={1080}
+        viewBox="0 0 1920 1080"
+        style={{ ...Abs, filter: "drop-shadow(0 0 5px rgba(43,224,255,.55)) drop-shadow(0 0 16px rgba(255,79,163,.25))" }}
+      >
+        {children}
+      </svg>
+      <svg width={1920} height={1080} viewBox="0 0 1920 1080" style={Abs}>
+        <defs>
+          <radialGradient id="vig" cx="50%" cy="50%" r="75%">
+            <stop offset="0.55" stopColor="#000" stopOpacity={0} />
+            <stop offset="1" stopColor="#000" stopOpacity={0.6} />
+          </radialGradient>
+        </defs>
+        <RainFx />
+        <rect width={1920} height={1080} fill="url(#vig)" />
+      </svg>
+    </div>
   ) : (
-    <svg width={1920} height={1080} viewBox="0 0 1920 1080" style={{ position: "absolute", inset: 0, background: bg }}>
+    <svg width={1920} height={1080} viewBox="0 0 1920 1080" style={{ ...Abs, background: bg }}>
       {children}
     </svg>
   );

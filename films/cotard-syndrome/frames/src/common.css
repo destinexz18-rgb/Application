@@ -1,0 +1,8 @@
+@import url(fonts.css);
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1920px;height:1080px;overflow:hidden;background:#1d1c1a}
+.frame{position:relative;width:1920px;height:1080px;overflow:hidden}
+.serif{font-family:'PT Serif',serif}
+.sans{font-family:'Golos Text',sans-serif}
+.grain{position:absolute;inset:0;pointer-events:none;opacity:.10;mix-blend-mode:multiply}
+.grain.light{mix-blend-mode:screen;opacity:.05}

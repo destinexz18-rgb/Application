@@ -1,0 +1,24 @@
+<svg width="1920" height="1080" viewBox="0 0 1920 1080" style="position:absolute;inset:0">
+ <defs>
+  <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" stop-color="SKY1"/><stop offset="1" stop-color="SKY2"/></linearGradient>
+  <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" stop-color="G1"/><stop offset="1" stop-color="G2"/></linearGradient>
+  <linearGradient id="road" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" stop-color="R1"/><stop offset="1" stop-color="R2"/></linearGradient>
+  <filter id="haze" x="-5%" y="-5%" width="110%" height="110%">
+   <feTurbulence type="fractalNoise" baseFrequency="0.0025 0.045" numOctaves="2" seed="4"/>
+   <feDisplacementMap in="SourceGraphic" scale="HAZE" xChannelSelector="R" yChannelSelector="G"/>
+   <feGaussianBlur stdDeviation="BLUR"/>
+  </filter>
+  <filter id="soft"><feGaussianBlur stdDeviation="14"/></filter>
+ </defs>
+ <rect width="1920" height="1080" fill="url(#sky)"/>
+ <g filter="url(#haze)">
+  <path d="M-120 640 C 260 600, 420 615, 640 628 S 1100 590, 1320 612 S 1700 600, 1920 622 S 2040 615, 2040 630 L2040 700 L-120 700Z" fill="HILL" opacity=".55"/>
+  <rect x="-120" y="650" width="2160" height="560" fill="url(#ground)"/>
+  <path d="M945 650 L975 650 L1330 1200 L590 1200Z" fill="url(#road)"/>
+  <rect x="-120" y="640" width="2160" height="26" fill="SKY2" opacity=".7" filter="url(#soft)"/>
+ </g>
+ <rect y="560" width="1920" height="140" fill="SKY2" opacity=".35" filter="url(#soft)"/>
+</svg>

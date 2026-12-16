@@ -19,7 +19,7 @@ A ~20-minute YouTube documentary script in English about the Halifax Explosion: 
 | `3_factcheck.md` | Fact-check: 72 claims, two rounds, all edits |
 | `3_visuals.md` | Visual plan per block: archive photos, film, documents, graphics, where to get them, rights |
 | `4_final_script.md` | Clean script without source references (only `[CHECK]` marks remain) |
-| `5_voiceover.md` | Voice-over text only, by block, for recording |
+| `5_voiceover.md` | Voice-over text only, by block, for recording (after the dramaturgy pass) |
 
 ## Process
 Research → script → editor pass (3 architecture changes accepted) → fact-check round 1 (72 claims: 44 confirmed, 16 partly, 7 not confirmed, 5 wrong; 26 edits applied) → fact-check round 2 (no critical issues; 5 minor/significant edits applied).

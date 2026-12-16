@@ -1,6 +1,6 @@
 # Nineteen Minutes — voice-over only
 
-*Narration text for recording. Block headings show where each part goes. About 2,100 words, c. 15 minutes of speech at 140 words a minute; the rest of the 20 minutes is pauses, sound, titles and testimony.*
+*Narration text for recording. Block headings show where each part goes. About 2,220 words, c. 16 minutes of speech at 140 words a minute; the rest of the 20 minutes is pauses, sound, titles and testimony.*
 
 ## Block 1. The Key (≈ 0:00–1:00)
 
@@ -11,6 +11,8 @@ One December morning in 1917 he sat at a key like this, in a railway office by t
 No one kept an exact copy of what he sent. Historians still argue about whether it saved anyone.
 
 He was one of a handful of people in Halifax who knew what was about to happen. Everyone else had nineteen minutes, and no idea that anything was counting down.
+
+When those minutes ran out, a whole district of the city was gone. Nearly two thousand people would die.
 
 To understand those minutes, go back one night.
 
@@ -28,7 +30,7 @@ Outside the nets is the French freighter Mont-Blanc. She has come too late to be
 
 Mackey knows what she is carrying. The city doesn't.
 
-In her holds, about two thousand three hundred tons of picric acid, a military explosive. Hundreds of tons of TNT. Exactly how many depends on whose ledger you read. Guncotton. And up on deck, barrels of benzol, a fuel that catches fire easily.
+In her holds, about two thousand three hundred tons of picric acid, a military explosive. Hundreds of tons of TNT. Guncotton. And up on deck, barrels of benzol, a fuel that catches fire easily.
 
 A ship like this would normally fly a red flag. The Mont-Blanc flew none. From the outside, nothing about her said what was in her holds.
 
@@ -62,15 +64,17 @@ Every man aboard knows what is under his feet. The order comes: abandon ship.
 
 Two boats. They pull hard for the Dartmouth shore, away from the city.
 
+Francis Mackey is in one of those boats. He knows that cargo better than anyone in the harbour. In a few weeks, he will be the man the city blames for it.
+
 As they row, they shout across the water to the other ships: she is going to explode. Nobody hears them. Accounts say the noise and confusion swallowed every word.
 
 Behind them, there is no one left at the helm. Burning, the Mont-Blanc drifts across the Narrows, toward Richmond, Halifax's North End, and a wharf called Pier 6.
 
-She grinds against the pier. The pier catches fire.
+She grinds against the pier.
 
 Look at the map. The people who know what that ship carries are rowing away from it. The people who don't know are on the shore it's drifting toward.
 
-Was leaving the right call? The crew believed she could blow at any second. Whether the captain, Aimé Le Médec, could have done more has been argued over ever since. The record we have can't settle it, and this film won't pretend to.
+Was leaving the right call? Whether the captain, Aimé Le Médec, could have done more has been argued over ever since. The record can't settle it.
 
 They row on, not knowing if any distance is far enough.
 
@@ -78,15 +82,21 @@ And on the Halifax side, the shore was filling up.
 
 ## Block 5. The Watchers (≈ 7:00–9:30)
 
-A ship on fire in the harbour is a show.
+Down at Pier 6, the fire jumps from the ship to the wharf. Now the pier is burning too.
 
-People hurry down toward the waterfront to see. In schools, in factories, in kitchens, they press up to the windows.
+Still burning.
+
+A ship on fire in the harbour is a show. People hurry down toward the waterfront to see. In schools, in factories, in kitchens, they press up to the windows.
 
 Every window that faces the harbour has a face in it.
 
 Children on their way to school stop on the sidewalk and stare.
 
 One of them is Barbara Orr, fourteen, on her way to school. She watches the smoke.
+
+Up the hill, in the railway office, Vince Coleman is at work. He doesn't know yet.
+
+Still nobody knows.
 
 The fire department is called to a blaze on the waterfront. Chief Edward Condon and his deputy, William Brunt, drive down in the chief's car. Behind them comes the motor engine Patricia.
 
@@ -96,6 +106,8 @@ They have been sent to a fire. Nobody has told them it is a bomb.
 
 From the boats, it looks like what it is. From the shore, it looks like a fire.
 
+Still burning. Still nobody knows.
+
 Not everyone stays behind the glass. A few people go toward the ship.
 
 ## Block 6. The Ones Who Went Toward It (≈ 9:30–12:00)
@@ -104,13 +116,17 @@ From the warship HMCS Niobe, acting boatswain Albert Mattison takes the ship's p
 
 On the tug Stella Maris, the master, Horatio Brannen, has his crew break out a ten-inch hawser, a towing line, to take the burning ship in tow.
 
-How much did these crews know? In the whole port, only a handful of naval officers had learned what the Mont-Blanc carried. What the men in these boats had been told, the record doesn't say.
+In the whole port, only a handful of naval officers knew what the Mont-Blanc carried. What these crews had been told, the record doesn't say.
 
 Up from the piers, in the Richmond railway station, a warning reaches the dispatchers' office. By the museum's account, a sailor sent ashore by a naval officer brings it.
 
 Two men are on duty: dispatcher Vince Coleman and chief clerk William Lovett. Now they know what is burning down at Pier 6.
 
-Coleman leaves. And then he turns back.
+Coleman leaves.
+
+And then he turns back.
+
+He knows what is on that ship. He knows how close Pier 6 is. He goes back anyway.
 
 Because a train is coming. Number 10, the overnight from Saint John, New Brunswick. About three hundred people aboard.
 
@@ -142,15 +158,17 @@ That was the first disaster. The next morning, the snow came.
 
 ## Block 8a. The Snow (≈ 13:30–14:45)
 
-It was a blizzard. Up to forty centimetres of snow, on a city where thousands no longer had a roof, or a window. People still trapped in the wreckage died of the cold, and the drifts slowed the search for them.
+It was a blizzard. Up to forty centimetres of snow, on a city where thousands no longer had a roof, or a window.
 
-The basement of Chebucto Road School became the morgue. On 17 December, Halifax held a public funeral for the dead that nobody could name.
+Under the ruins, there were still people alive. Some of them died of the cold, and the drifts slowed the search for them.
 
-That first night, another train set out for Halifax. At ten o'clock, a relief expedition led by Abraham Ratshesky left Boston. The blizzard held it up; it reached Halifax on 8 December.
+The basement of Chebucto Road School became the morgue.
 
-The next year, Halifax sent Boston a Christmas tree. Since 1971, Nova Scotia has sent one every year.
+And somewhere in that storm, a train was coming toward Halifax. This time, no one wanted it stopped.
 
-But help did not reach everyone equally. Turtle Grove was never rebuilt. Nine bodies were recovered there. Mi'kmaw oral histories suggest far more died, and the official count is almost certainly too low. In Africville too, the relief that came was not the same.
+It had left Boston at ten o'clock the night before: a relief expedition led by Abraham Ratshesky. The blizzard held it back. It reached Halifax on 8 December.
+
+But help did not reach everyone equally. Across the harbour, the Mi'kmaw settlement at Turtle Grove was never rebuilt. Nine bodies were recovered there. Mi'kmaw oral histories suggest far more died, and the official count is almost certainly too low. In Africville too, the relief that came was not the same.
 
 ## Block 8b. The Windows (≈ 14:45–16:00)
 
@@ -172,19 +190,25 @@ A city that had lost this much wanted to know why. It started with the people wh
 
 ## Block 9. Looking for Someone Who Knew (≈ 16:00–18:30)
 
-The Wreck Commissioner's Inquiry opened in December, while the city was still digging. It was led by Justice Arthur Drysdale.
+The Wreck Commissioner's Inquiry opened in December, while the city was still digging.
 
-Two of the people best placed to explain the Imo's course could not speak. Her captain, Haakon From, and her pilot, William Hayes, were dead.
+Two of the people best placed to explain the Imo's course could not speak. Her captain and her pilot were dead.
 
-On 4 February 1918, Drysdale delivered his findings. He put the blame on three men: the Mont-Blanc's captain, Aimé Le Médec; her pilot, Francis Mackey; and the naval officer who controlled traffic in the harbour, Acting Commander Frederick Wyatt.
+On 4 February 1918, the inquiry judge delivered his findings. He put the blame on three men: the Mont-Blanc's captain, Le Médec; her pilot, Mackey; and the naval officer who controlled traffic in the harbour, Acting Commander Frederick Wyatt.
 
-Two of them had been in those boats. Mackey and Le Médec were arrested on the same warrant and charged with manslaughter. Mackey was locked up. That March, Justice Benjamin Russell found no evidence against him and freed him on habeas corpus. Because the warrant was shared, the case against Le Médec fell with it.
+Two of them had been in those boats. Mackey and Le Médec were arrested on the same warrant and charged with manslaughter. Mackey was locked up. That March, a judge found no evidence against him and freed him on habeas corpus. Because the warrant was shared, the case against Le Médec fell with it.
 
 But walking free did not give Mackey his work back. It took him more than four years of struggle to get his pilot's licence restored.
 
-Only one of the three ever stood trial: Wyatt. His case came down to a message. According to Mackey's biographer, word that the Imo had not yet sailed apparently never reached him. On 17 April 1918, after a trial of less than a day, a jury acquitted him. His career did not survive. The historian John Griffith Armstrong argues the inquiry rushed to judgement, and that Wyatt was made a scapegoat for failures higher up.
+Only one of the three ever stood trial: Wyatt. On 17 April 1918, after a trial of less than a day, a jury acquitted him. His career did not survive. One historian argues the inquiry rushed to judgement, and that Wyatt was made a scapegoat for failures higher up.
 
-The shipowners fought on. Watch the verdict move.
+Meanwhile the shipowners took each other to court, and the blame kept moving.
+
+In 1918, the first court blamed the Mont-Blanc alone.
+
+In 1919, Canada's Supreme Court split it down the middle: both ships, equally.
+
+In 1920, the highest court of the Empire, in London, agreed.
 
 So the last word of the law was: both ships. But the ones arrested, jailed or put on trial were the men who had survived the morning and could be made to answer.
 
@@ -192,16 +216,20 @@ And the man who stayed at his key? What did that buy?
 
 ## Block 10. Hold Up the Train (≈ 18:30–20:00)
 
-These are the words most people know. The newspapers of the day printed them in slightly different forms, and other tellings are shorter. No authoritative copy of what he sent survives.
+This is the version most people know. *(Read slowly, plainly, under the typing:)* "Hold up the train. Ammunition ship afire in harbour making for Pier 6 and will explode. Guess this will be my last message. Good-bye boys."
 
-Here is what the record suggests. Train Number 10 was stopped at Rockingham, a few miles up the line. Its conductor told a newspaper the train was running on time, and that the dispatcher there held it for fifteen minutes. Other accounts say it was running late anyway.
+But the newspapers of the day printed it in slightly different forms, and other tellings are shorter. No authoritative copy of what he sent survives.
+
+Train Number 10 was stopped at Rockingham, a few miles up the line. Its conductor told a newspaper the train was running on time, and that the dispatcher there held it for fifteen minutes. Other accounts say it was running late anyway.
 
 Most historians doubt that Coleman's message alone is what saved it. But the other trains heading into Halifax that morning were stopped.
 
-And a dispatcher's message goes out to every station on the wire. His would have been heard from Halifax to Truro, and before the day was out the railway was sending relief trains into the city.
+And his message would have been heard at every station down the line to Truro. Before the day was out, relief trains were heading into the city.
 
 So could the people who knew have saved Halifax? No. Not with nineteen minutes, a ship with no flag, no way to warn a whole city at once, and a crowd drawn to the fire.
 
-The ones who left the ship lived, and two of them were arrested for manslaughter. Most of the ones who went toward the ship died. And the man who stayed to warn may not have stopped the train he was warning.
+The ones who left the ship lived. The ones who went toward her mostly died. And the one who stayed at his key may not have saved the train he was warning.
+
+But he didn't know that. All he knew was that a train was coming.
 
 We don't know his exact words. We know he went back.

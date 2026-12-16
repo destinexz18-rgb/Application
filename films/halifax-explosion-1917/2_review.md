@@ -214,3 +214,31 @@ To compensate, I trimmed the court lead-in in Block 9. The estimated total is no
 - **Still to verify before picture lock (fact-check Round 2):**
   - the 17 April 1918 date and "less than a day" for Wyatt's trial (Wikipedia only);
   - Round 1 open items 2–5, 7, 8 and 10.
+
+---
+
+## Dramaturgy pass (done directly, without subagents)
+
+| # | Edit | Where |
+|---|---|---|
+| 1 | Countdown made audible: Block 5 rebuilt as three escalating steps (fire jumps to the pier → crowd at the windows + Coleman cut-away → firemen under the hull), each ending on the refrain "Still burning." / "Still nobody knows." The pier-fire line moved from Block 4 to open Block 5. | 4, 5 |
+| 2 | Coleman kept present: cut-away "Up the hill, in the railway office, Vince Coleman is at work. He doesn't know yet." | 5 |
+| 3 | The turn back slowed down: "Coleman leaves." → footsteps, door, two seconds of picture → "And then he turns back." → "He knows what is on that ship. He knows how close Pier 6 is. He goes back anyway." | 6 |
+| 4 | Block 8a built on one image: snow over ruins with people still alive; a relief train from Boston fighting through the storm ("This time, no one wanted it stopped" — echo of Coleman's train). Christmas tree moved to an end card; public-funeral line cut for focus. A sound pause before the Turtle Grove / Africville beat. | 8a, end cards |
+| 5 | Block 9 names cut: Drysdale (moved to a title), From and Hayes ("her captain and her pilot"), Russell ("a judge"), Armstrong ("one historian" + lower third). The court sequence is now spoken in VO, so it works without titles. The "message never reached Wyatt" sentence cut for time. | 9 |
+| 6 | Mackey given interiority in the boat: "He knows that cargo better than anyone in the harbour. In a few weeks, he will be the man the city blames for it." | 4 |
+| 7 | Hook scale: "When those minutes ran out, a whole district of the city was gone. Nearly two thousand people would die." | 1 |
+| 8 | Finale: Coleman's message now read aloud in VO; the repeated "arrested for manslaughter" removed; triad shortened; new beat "But he didn't know that. All he knew was that a train was coming." before the last line. | 10 |
+| — | Trims for time: TNT "whose ledger" line (it stays in the title), Le Médec paragraph, "How much did these crews know?", "Here is what the record suggests". The Truro line keeps the source's hedge ("would have been heard"). | 2, 4, 6, 10 |
+
+**Voice-over:** about 2,220 words, c. 15.9 min at 140 wpm. With testimony (c. 2–2.5 min), titles and pauses the film runs c. 20:00–20:30. Blocks 9 and 10 run about 10–15 s over their slots; first cuts if needed: the Armstrong scapegoat sentence (Block 9), "Before the day was out, relief trains…" (Block 10).
+
+**New phrases for the fact-checker** (all drawn from the dossier, but not yet checked in this wording):
+- "a whole district of the city was gone. Nearly two thousand people would die" (F22, F23)
+- Mackey "knows that cargo better than anyone in the harbour" (F3, F6, F9: only a handful of officers knew)
+- "the fire jumps from the ship to the wharf" (F14)
+- Coleman "at work… He doesn't know yet" before the warning (F15)
+- "He knows how close Pier 6 is" (F15: station a short distance from Pier 6)
+- "Under the ruins, there were still people alive. Some of them died of the cold" (F29)
+- Privy Council as "the highest court of the Empire"
+- Armstrong book title for the lower third — [CHECK]

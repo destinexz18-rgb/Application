@@ -29,6 +29,8 @@
 
 **[VO]** He was one of a handful of people in Halifax who knew what was about to happen. Everyone else had nineteen minutes, and no idea that anything was counting down.
 
+**[VO]** When those minutes ran out, a whole district of the city was gone. Nearly two thousand people would die.
+
 **[TITLE]** NINETEEN MINUTES
 
 **[TITLE]** Halifax, Nova Scotia. 6 December 1917.
@@ -65,7 +67,7 @@
 
 **[VO]** Mackey knows what she is carrying. The city doesn't.
 
-**[VO]** In her holds, about two thousand three hundred tons of picric acid, a military explosive. Hundreds of tons of TNT. Exactly how many depends on whose ledger you read. Guncotton. And up on deck, barrels of benzol, a fuel that catches fire easily.
+**[VO]** In her holds, about two thousand three hundred tons of picric acid, a military explosive. Hundreds of tons of TNT. Guncotton. And up on deck, barrels of benzol, a fuel that catches fire easily.
 
 **[TITLE]** Picric acid c. 2,300 t · TNT 200 t (most cited) / 250 t / 500 t · guncotton · benzol. Sources disagree on exact tonnage.
 
@@ -133,6 +135,10 @@
 
 **[VO]** Two boats. They pull hard for the Dartmouth shore, away from the city.
 
+**[PICTURE]** Photograph of Francis Mackey. Slow push-in.
+
+**[VO]** Francis Mackey is in one of those boats. He knows that cargo better than anyone in the harbour. In a few weeks, he will be the man the city blames for it.
+
 **[VO]** As they row, they shout across the water to the other ships: she is going to explode. Nobody hears them. Accounts say the noise and confusion swallowed every word.
 
 **[SOUND]** Oars. Ragged shouting, far off, drowned in harbour noise.
@@ -141,13 +147,13 @@
 
 **[VO]** Behind them, there is no one left at the helm. Burning, the Mont-Blanc drifts across the Narrows, toward Richmond, Halifax's North End, and a wharf called Pier 6.
 
-**[VO]** She grinds against the pier. The pier catches fire.
+**[VO]** She grinds against the pier.
 
 **[PICTURE]** Map, wide. Two arrows: the boats moving east, away. The crowd marker on the Halifax shore, still.
 
 **[VO]** Look at the map. The people who know what that ship carries are rowing away from it. The people who don't know are on the shore it's drifting toward.
 
-**[VO]** Was leaving the right call? The crew believed she could blow at any second. Whether the captain, Aimé Le Médec, could have done more has been argued over ever since. The record we have can't settle it, and this film won't pretend to.
+**[VO]** Was leaving the right call? Whether the captain, Aimé Le Médec, could have done more has been argued over ever since. The record can't settle it.
 
 **[PICTURE]** Map: the two boats, small against the Dartmouth shore. Hold.
 
@@ -161,11 +167,19 @@
 
 ## Block 5. The Watchers (≈ 7:00–9:30)
 
+> *Structure note: three escalating steps — the fire, the crowd, the firemen. Each ends on a short refrain. The on-screen clock keeps running, no time stamped. Each step the sound bed gets one layer denser.*
+
+**[PICTURE]** Map: the burning ship against Pier 6. The orange glow spreads from the ship's marker onto the wharf.
+
+**[SOUND]** Crackle of fire, louder than before. Timber.
+
+**[VO]** Down at Pier 6, the fire jumps from the ship to the wharf. Now the pier is burning too.
+
+**[VO]** Still burning.
+
 **[PICTURE]** Archive photographs of Richmond before December 1917: streets running down toward the docks, wooden houses, a church spire, a school.
 
-**[VO]** A ship on fire in the harbour is a show.
-
-**[VO]** People hurry down toward the waterfront to see. In schools, in factories, in kitchens, they press up to the windows.
+**[VO]** A ship on fire in the harbour is a show. People hurry down toward the waterfront to see. In schools, in factories, in kitchens, they press up to the windows.
 
 **[PICTURE]** Slow push-in on a pre-1917 photograph of a row of houses: every window catching the light.
 
@@ -176,6 +190,14 @@
 **[PICTURE]** Photograph of Barbara Orr if available (otherwise a period photograph of a Richmond street, clearly captioned as illustrative).
 
 **[VO]** One of them is Barbara Orr, fourteen, on her way to school. She watches the smoke.
+
+**[PICTURE]** Cut-away: the Richmond railway station on the slope above the piers. Then the brass key from Block 1, in shadow.
+
+**[SOUND]** The crowd murmur drops for a moment. A single Morse click, routine.
+
+**[VO]** Up the hill, in the railway office, Vince Coleman is at work. He doesn't know yet.
+
+**[VO]** Still nobody knows.
 
 **[SYNC: survivor, archival oral history (Nova Scotia Archives personal narratives, the 1978 CJCH tapes, or the Dartmouth Heritage Museum collection, e.g. Mabel Ardley, then eight, at Greenvale School)]** A passage of 30–45 seconds in which the speaker remembers seeing the burning ship and what it felt like to watch. Choose the passage from the licensed recording. Do not rewrite it into a quotation. [CHECK]
 
@@ -193,6 +215,8 @@
 
 **[VO]** From the boats, it looks like what it is. From the shore, it looks like a fire.
 
+**[VO]** Still burning. Still nobody knows.
+
 **[SOUND]** The crowd murmur drops away to a single sound: the tick of the clock.
 
 **[VO]** Not everyone stays behind the glass. A few people go toward the ship.
@@ -209,7 +233,7 @@
 
 **[VO]** On the tug Stella Maris, the master, Horatio Brannen, has his crew break out a ten-inch hawser, a towing line, to take the burning ship in tow.
 
-**[VO]** How much did these crews know? In the whole port, only a handful of naval officers had learned what the Mont-Blanc carried. What the men in these boats had been told, the record doesn't say.
+**[VO]** In the whole port, only a handful of naval officers knew what the Mont-Blanc carried. What these crews had been told, the record doesn't say.
 
 **[SOUND]** Oars again, this time going the other way. A tug's engine. A hawser hitting a deck.
 
@@ -219,7 +243,17 @@
 
 **[VO]** Two men are on duty: dispatcher Vince Coleman and chief clerk William Lovett. Now they know what is burning down at Pier 6.
 
-**[VO]** Coleman leaves. And then he turns back.
+**[VO]** Coleman leaves.
+
+**[SOUND]** Footsteps on boards. A door. Then the fire, the crowd, the clock, all at once and too loud.
+
+**[PICTURE]** The station photograph, held. Nothing moves. Two full seconds of picture with no narration.
+
+**[VO]** And then he turns back.
+
+**[SOUND]** Everything drops out except the tick.
+
+**[VO]** He knows what is on that ship. He knows how close Pier 6 is. He goes back anyway.
 
 **[PICTURE]** Back to the brass key from Block 1, same framing, same light.
 
@@ -303,21 +337,29 @@
 
 **[TITLE]** 7 December 1917
 
-**[VO]** It was a blizzard. Up to forty centimetres of snow, on a city where thousands no longer had a roof, or a window. People still trapped in the wreckage died of the cold, and the drifts slowed the search for them.
+**[VO]** It was a blizzard. Up to forty centimetres of snow, on a city where thousands no longer had a roof, or a window.
+
+**[VO]** Under the ruins, there were still people alive. Some of them died of the cold, and the drifts slowed the search for them.
 
 **[PICTURE]** Exterior of Chebucto Road School.
 
-**[VO]** The basement of Chebucto Road School became the morgue. On 17 December, Halifax held a public funeral for the dead that nobody could name.
+**[VO]** The basement of Chebucto Road School became the morgue.
+
+**[PICTURE]** Map, wide: the coast from Boston to Halifax. A single line of light starts to crawl north-east through the storm.
+
+**[SOUND]** Under the wind, faint and far off, a locomotive.
+
+**[VO]** And somewhere in that storm, a train was coming toward Halifax. This time, no one wanted it stopped.
 
 **[PICTURE]** Archive photograph of the Boston relief train or relief workers arriving in Halifax; the Ratshesky report cover.
 
-**[VO]** That first night, another train set out for Halifax. At ten o'clock, a relief expedition led by Abraham Ratshesky left Boston. The blizzard held it up; it reached Halifax on 8 December.
+**[VO]** It had left Boston at ten o'clock the night before: a relief expedition led by Abraham Ratshesky. The blizzard held it back. It reached Halifax on 8 December.
 
-**[VO]** The next year, Halifax sent Boston a Christmas tree. Since 1971, Nova Scotia has sent one every year.
+**[SOUND]** The wind drops away. Silence, then a single held note.
 
 **[PICTURE]** The Dartmouth shore at Tufts Cove today; archive images of Africville.
 
-**[VO]** But help did not reach everyone equally. Turtle Grove was never rebuilt. Nine bodies were recovered there. Mi'kmaw oral histories suggest far more died, and the official count is almost certainly too low. In Africville too, the relief that came was not the same.
+**[VO]** But help did not reach everyone equally. Across the harbour, the Mi'kmaw settlement at Turtle Grove was never rebuilt. Nine bodies were recovered there. Mi'kmaw oral histories suggest far more died, and the official count is almost certainly too low. In Africville too, the relief that came was not the same.
 
 **[SYNC: Mi'kmaw historian or community representative (interview to request, in consultation with the community)]** What Turtle Grove was, what happened to its families, and why its dead are undercounted.
 
@@ -363,15 +405,15 @@
 
 **[PICTURE]** Inquiry document headings; 1918 newspaper front pages, including foreign papers that carried the story. (Exterior of the building where the inquiry sat, once the location is confirmed.)
 
-**[VO]** The Wreck Commissioner's Inquiry opened in December, while the city was still digging. It was led by Justice Arthur Drysdale.
+**[VO]** The Wreck Commissioner's Inquiry opened in December, while the city was still digging.
 
-**[VO]** Two of the people best placed to explain the Imo's course could not speak. Her captain, Haakon From, and her pilot, William Hayes, were dead.
+**[VO]** Two of the people best placed to explain the Imo's course could not speak. Her captain and her pilot were dead.
 
-**[TITLE]** 4 February 1918: the inquiry reports.
+**[TITLE]** 4 February 1918: the inquiry reports. Commissioner: Justice Arthur Drysdale.
 
-**[VO]** On 4 February 1918, Drysdale delivered his findings. He put the blame on three men: the Mont-Blanc's captain, Aimé Le Médec; her pilot, Francis Mackey; and the naval officer who controlled traffic in the harbour, Acting Commander Frederick Wyatt.
+**[VO]** On 4 February 1918, the inquiry judge delivered his findings. He put the blame on three men: the Mont-Blanc's captain, Le Médec; her pilot, Mackey; and the naval officer who controlled traffic in the harbour, Acting Commander Frederick Wyatt.
 
-**[VO]** Two of them had been in those boats. Mackey and Le Médec were arrested on the same warrant and charged with manslaughter. Mackey was locked up. That March, Justice Benjamin Russell found no evidence against him and freed him on habeas corpus. Because the warrant was shared, the case against Le Médec fell with it.
+**[VO]** Two of them had been in those boats. Mackey and Le Médec were arrested on the same warrant and charged with manslaughter. Mackey was locked up. That March, a judge found no evidence against him and freed him on habeas corpus. Because the warrant was shared, the case against Le Médec fell with it.
 
 **[PICTURE]** Photograph of Francis Mackey (via Mackey family / Library and Archives Canada; rights to request).
 
@@ -379,17 +421,25 @@
 
 **[SYNC: Janet Maybee, author of *Aftershock: The Halifax Explosion and the Persecution of Pilot Francis Mackey* (interview to request)]** What those years did to Mackey and his family: a man who survived the morning and spent years being treated as its cause.
 
-**[VO]** Only one of the three ever stood trial: Wyatt. His case came down to a message. According to Mackey's biographer, word that the Imo had not yet sailed apparently never reached him. On 17 April 1918, after a trial of less than a day, a jury acquitted him. His career did not survive. The historian John Griffith Armstrong argues the inquiry rushed to judgement, and that Wyatt was made a scapegoat for failures higher up.
+**[VO]** Only one of the three ever stood trial: Wyatt. On 17 April 1918, after a trial of less than a day, a jury acquitted him. His career did not survive. One historian argues the inquiry rushed to judgement, and that Wyatt was made a scapegoat for failures higher up.
 
-**[VO]** The shipowners fought on. Watch the verdict move.
+**[TITLE]** *(lower third)* Historian John Griffith Armstrong (UBC Press, 2002)[CHECK: book title for the lower third]
 
-**[PICTURE]** Court document headings in sequence, each stamped onto the screen with a dull thud. No narration over them.
+**[VO]** Meanwhile the shipowners took each other to court, and the blame kept moving.
+
+**[PICTURE]** Court document headings in sequence, each stamped onto the screen with a dull thud on the VO's beat.
 
 **[TITLE]** EXCHEQUER COURT, APRIL 1918: MONT-BLANC SOLELY TO BLAME.
 
+**[VO]** In 1918, the first court blamed the Mont-Blanc alone.
+
 **[TITLE]** SUPREME COURT OF CANADA, MAY 1919: BOTH SHIPS EQUALLY AT FAULT.
 
+**[VO]** In 1919, Canada's Supreme Court split it down the middle: both ships, equally.
+
 **[TITLE]** PRIVY COUNCIL, LONDON, MARCH 1920: UPHELD.
+
+**[VO]** In 1920, the highest court of the Empire, in London, agreed.
 
 **[VO]** So the last word of the law was: both ships. But the ones arrested, jailed or put on trial were the men who had survived the morning and could be made to answer.
 
@@ -407,23 +457,29 @@
 
 **[TITLE]** *(small source line)* Text: Maritime Museum of the Atlantic
 
-**[VO]** These are the words most people know. The newspapers of the day printed them in slightly different forms, and other tellings are shorter. No authoritative copy of what he sent survives.
+**[VO]** This is the version most people know. *(Read slowly, plainly, under the typing:)* "Hold up the train. Ammunition ship afire in harbour making for Pier 6 and will explode. Guess this will be my last message. Good-bye boys."[CHECK: wording as on the museum page]
+
+**[SOUND]** The typing stops. Two seconds of silence.
+
+**[VO]** But the newspapers of the day printed it in slightly different forms, and other tellings are shorter. No authoritative copy of what he sent survives.
 
 **[TITLE]** THE RECORD
 
-**[VO]** Here is what the record suggests. Train Number 10 was stopped at Rockingham, a few miles up the line. Its conductor told a newspaper the train was running on time, and that the dispatcher there held it for fifteen minutes. Other accounts say it was running late anyway.
+**[VO]** Train Number 10 was stopped at Rockingham, a few miles up the line. Its conductor told a newspaper the train was running on time, and that the dispatcher there held it for fifteen minutes. Other accounts say it was running late anyway.
 
 **[TITLE]** TRAIN No. 10: "ON TIME" (conductor) / "LATE" (other accounts). DISPUTED.
 
 **[VO]** Most historians doubt that Coleman's message alone is what saved it. But the other trains heading into Halifax that morning were stopped.
 
-**[VO]** And a dispatcher's message goes out to every station on the wire. His would have been heard from Halifax to Truro, and before the day was out the railway was sending relief trains into the city.
+**[VO]** And his message would have been heard at every station down the line to Truro. Before the day was out, relief trains were heading into the city.
 
 **[PICTURE]** Aerial of today's North End and the Narrows; the Fort Needham memorial.
 
 **[VO]** So could the people who knew have saved Halifax? No. Not with nineteen minutes, a ship with no flag, no way to warn a whole city at once, and a crowd drawn to the fire.
 
-**[VO]** The ones who left the ship lived, and two of them were arrested for manslaughter. Most of the ones who went toward the ship died. And the man who stayed to warn may not have stopped the train he was warning.
+**[VO]** The ones who left the ship lived. The ones who went toward her mostly died. And the one who stayed at his key may not have saved the train he was warning.
+
+**[VO]** But he didn't know that. All he knew was that a train was coming.
 
 **[PICTURE]** The key. Hold.
 
@@ -434,5 +490,7 @@
 **[TITLE]** The Halifax Explosion Remembrance Book is still being added to. The Nova Scotia Archives says it is "unlikely that the names of all victims will ever be captured."
 
 **[TITLE]** Out of the ruins came Samuel Henry Prince's *Catastrophe and Social Change* (1920), widely regarded as the first systematic social-scientific study of a disaster.
+
+**[TITLE]** In 1918, Halifax sent Boston a Christmas tree to say thank you. Since 1971, Nova Scotia has sent one every year.
 
 **[TITLE]** In memory of those who died on 6 December 1917.

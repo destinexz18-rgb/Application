@@ -181,7 +181,7 @@
 
 **[VO]** Look at the map. The men who know what's in her holds are rowing away. The people who don't are standing on the shore, and she is drifting straight toward them.
 
-**[VO]** Was leaving the right call? Whether the captain, Aimé Le Médec, could have done more has been debated ever since. The record can't settle it.
+**[VO]** Was leaving the right call? Whether the captain, Aimé Le Médec, could have done more has been debated ever since.
 
 **[PICTURE]** Map: the two boats, small against the Dartmouth shore. Hold.
 

@@ -90,7 +90,7 @@ She grinds against the pier.
 
 Look at the map. The men who know what's in her holds are rowing away. The people who don't are standing on the shore, and she is drifting straight toward them.
 
-Was leaving the right call? Whether the captain, Aimé Le Médec, could have done more has been debated ever since. The record can't settle it.
+Was leaving the right call? Whether the captain, Aimé Le Médec, could have done more has been debated ever since.
 
 They row on, not knowing if any distance is far enough.
 

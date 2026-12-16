@@ -577,29 +577,19 @@
 
 **[SOUND]** The typing stops. Two seconds of silence.
 
-**[VO]** But the newspapers of the day printed it in slightly different forms, and other tellings are shorter. [F17]
+**[VO]** Newspapers of the day printed other versions of it, some shorter. [F17]
 
-**[TITLE]** THE RECORD
-
-**[VO]** Train Number 10 was stopped at Rockingham, a few miles up the line. Its conductor told a newspaper the train was running on time, and that the dispatcher there held it for fifteen minutes. Other accounts say it was running late anyway. [F18][FC5]
-
-**[TITLE]** TRAIN No. 10: "ON TIME" (conductor) / "LATE" (other accounts). DISPUTED. [F18][FC5]
-
-**[VO]** Most who have studied it doubt that his message alone is what saved it. But the other trains heading into Halifax that morning were halted. [F18][FC6]
-
-**[VO]** And on a railway wire, every station listens: his warning would have been heard all the way down the line to Truro. [F19] Before the day was out, relief trains were heading into the city. [F19][FC17]
-
-**[PICTURE]** Aerial of today's North End and the Narrows; the Fort Needham memorial.
+**[VO]** Train Number 10 was stopped at Rockingham, a few miles up the line. Whether it was his message that stopped it, the accounts don't agree. [F18][FC5] But the other trains heading into Halifax that morning were halted. [F18][FC6] And before the day was out, relief trains were on their way into the city. [F19][FC17]
 
 **[PICTURE]** Archive photograph of the Coleman family, if the family allows; otherwise the watch in its museum case.
 
-**[VO]** Vince Coleman left a wife, Frances, and four children. Frances and their youngest daughter, Eileen, nearly two years old, were badly hurt in the blast. All four children lived. [F55][R3-20] Frances was given what was left of his working day: his watch, his pen, and the telegraph key. [F55]
+**[VO]** Vince Coleman left a wife, Frances, and four children. Frances and their youngest, Eileen, not yet two, were badly hurt, but all of them lived. [F55][R3-20] Frances was given what was left of his working day: his watch, his pen and the telegraph key. [F55]
 
-**[VO]** So could the people who knew have saved Halifax? No. Not with nineteen minutes, a ship with no flag, no way to warn a whole city at once, and a crowd drawn to the fire. [F1][F2][F7][F20]
+**[PICTURE]** Aerial of today's North End and the Narrows; the Fort Needham memorial.
 
-**[VO]** The ones who left the ship lived. [F10] The ones who went toward her mostly died. [F11][F12][F13] And the one who stayed may not have saved the train at all. [F18]
+**[VO]** Could the people who knew have saved Halifax? No. Not in nineteen minutes, with a ship flying no flag and a crowd drawn to the fire. [F1][F2][F7][F20]
 
-**[VO]** But he didn't know that. All he knew was that a train was coming. [F15][F16]
+**[VO]** The ones who left the ship lived. [F10] The ones who went toward her mostly died. [F11][F12][F13] And the one who stayed may not have saved the train at all. [F18] But all he knew was that a train was coming. [F15][F16]
 
 **[PICTURE]** The key. Hold.
 

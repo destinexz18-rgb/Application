@@ -1,10 +1,10 @@
 # Halifax — voice-over, version 2 (c. 25 minutes)
 
-*English narration only. Version 2 from the channel's Google Doc, with the native-speaker edits of 16 December 2026 applied (see the end). 3,593 words; at 150 words a minute c. 23:59, including a two-second silent opening frame. Timings are estimates until recording. Headings and timings are not read aloud.*
+*English narration only. Version 2 from the channel's Google Doc, with the native-speaker edits of 16 December 2026 applied (see the end). 3,598 words; at 150 words a minute c. 24:01, including a two-second silent opening frame. Timings are estimates until recording. Headings and timings are not read aloud.*
 
 ## Block 1. The Key
 
-*≈ 00:02–00:56*
+*≈ 00:02–00:58*
 
 This is the telegraph key a railway dispatcher named Vince Coleman worked at. His family kept it for decades.
 
@@ -20,7 +20,7 @@ To see how it came to this, we have to start the evening before.
 
 ## Block 2. The Night of the Nets
 
-*≈ 00:56–03:28*
+*≈ 00:58–03:32*
 
 Every evening, Halifax locked its front door.
 
@@ -50,7 +50,7 @@ Just before eight the next morning, the Mont-Blanc's anchor comes up. Inside the
 
 ## Block 3. Contact
 
-*≈ 03:28–06:42*
+*≈ 03:32–06:49*
 
 The Narrows is the neck of the bottle: the tight passage between Halifax and Dartmouth, the town across the harbour, leading up into Bedford Basin.
 
@@ -86,7 +86,7 @@ But aboard the Mont-Blanc, no one needed a judge to tell them what that smoke me
 
 ## Block 4. The Ones Who Knew Leave
 
-*≈ 06:42–07:50*
+*≈ 06:49–08:02*
 
 Every man aboard knows what he is standing on: thousands of tons of explosives. The order comes: abandon ship.
 
@@ -108,7 +108,7 @@ And on the Halifax side, the shore was filling up.
 
 ## Block 5. The Watchers
 
-*≈ 07:50–09:32*
+*≈ 08:02–09:44*
 
 Down at Pier 6, the fire jumps from the ship to the wharf.
 
@@ -140,7 +140,7 @@ Most people watch from their windows. But a few go down to the water, toward the
 
 ## Block 6. The Ones Who Went Toward It
 
-*≈ 09:32–11:11*
+*≈ 09:44–11:23*
 
 From the warship HMCS Niobe, acting boatswain Albert Mattison takes the ship's pinnace with six volunteers and heads for the Mont-Blanc.
 
@@ -168,7 +168,7 @@ A boat crew. A tug. A fire crew. A man at a telegraph key. Every one of them goi
 
 ## Block 7. 9:04:35
 
-*≈ 11:11–12:30*
+*≈ 11:23–12:43*
 
 At four minutes and thirty-five seconds past nine, the Mont-Blanc exploded.
 
@@ -190,7 +190,7 @@ And on the Dartmouth shore, the men who had left the Mont-Blanc were alive. All 
 
 ## Block 7b. The First Day
 
-*≈ 12:30–14:12*
+*≈ 12:43–14:25*
 
 Those still on their feet began digging through the ruins, pulling people out from under fallen houses.
 
@@ -208,7 +208,7 @@ That was the first day. The next morning, the snow came.
 
 ## Block 8a. The Snow
 
-*≈ 14:12–16:19*
+*≈ 14:25–16:38*
 
 It was a blizzard. Up to forty centimetres of snow, on a city where thousands no longer had a roof, or a window.
 
@@ -230,7 +230,7 @@ But not everyone was helped the same way. Turtle Grove was never rebuilt. Nine b
 
 ## Block 8b. The Windows
 
-*≈ 16:19–18:03*
+*≈ 16:38–18:23*
 
 Nearly two thousand people died. About nine thousand were injured. More than a century later, the lists of the dead still don't agree.
 
@@ -256,7 +256,7 @@ A city that had lost this much wanted to know why it had happened. And who was t
 
 ## Block 9. Looking for Someone Who Knew
 
-*≈ 18:03–20:31*
+*≈ 18:23–21:01*
 
 At first, Halifax reached for a simpler answer: the enemy. A local paper blamed the Kaiser himself. German residents were rounded up, and some were attacked in the streets. A Norwegian sailor from the Imo was arrested because someone took him for a German.
 
@@ -290,7 +290,7 @@ Before we answer that, look at what Halifax built on the ruins.
 
 ## Block 10. The Bells
 
-*≈ 20:31–22:07*
+*≈ 21:01–22:36*
 
 Donations poured in: nearly twenty-one million dollars. A relief commission took charge of the devastated district.
 
@@ -308,25 +308,19 @@ Every 6 December, people gather beneath that tower. At 9:04, they fall silent, a
 
 ## Block 11. Hold Up the Train
 
-*≈ 22:07–23:59*
+*≈ 22:36–24:01*
 
 This is the version most people know. "Hold up the train. Ammunition ship afire in harbour making for Pier 6 and will explode. Guess this will be my last message. Good-bye boys."
 
-But the newspapers of the day printed it in slightly different forms, and other tellings are shorter.
+Newspapers of the day printed other versions of it, some shorter.
 
-Train Number 10 was stopped at Rockingham, a few miles up the line. Its conductor told a newspaper the train was running on time, and that the dispatcher there held it for fifteen minutes. Other accounts say it was running late anyway.
+Train Number 10 was stopped at Rockingham, a few miles up the line. Whether it was his message that stopped it, the accounts don't agree. But the other trains heading into Halifax that morning were halted. And before the day was out, relief trains were on their way into the city.
 
-The surviving accounts disagree about whether Coleman's message stopped that train. But the other trains heading into Halifax that morning were halted.
+Vince Coleman left a wife, Frances, and four children. Frances and their youngest, Eileen, not yet two, were badly hurt, but all of them lived. Frances was given what was left of his working day: his watch, his pen and the telegraph key.
 
-And on a railway wire, every station listens: his warning would have been heard all the way down the line to Truro. Before the day was out, relief trains were heading into the city.
+Could the people who knew have saved Halifax? No. Not in nineteen minutes, with a ship flying no flag and a crowd drawn to the fire.
 
-Vince Coleman left a wife, Frances, and four children. Frances and their youngest daughter, nearly two years old, were badly hurt in the blast. All four children lived. Frances was given what was left of his working day: his watch, his pen, and the telegraph key.
-
-So could the people who knew have saved Halifax? No. Not with nineteen minutes, a ship with no flag, no way to warn a whole city at once, and a crowd drawn to the fire.
-
-The ones who left the ship lived. The ones who went toward her mostly died. And the one who stayed may not have saved the train at all.
-
-But he didn't know that. All he knew was that a train was coming.
+The ones who left the ship lived. The ones who went toward her mostly died. And the one who stayed may not have saved the train at all. But all he knew was that a train was coming.
 
 We don't know his exact words. We know he went back.
 

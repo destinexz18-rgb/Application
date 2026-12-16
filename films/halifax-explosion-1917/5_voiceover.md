@@ -1,6 +1,6 @@
 # Nineteen Minutes — voice-over only
 
-*Narration text for recording. Block headings show where each part goes. About 3,390 words, c. 24 minutes of speech at 140 words a minute; the rest of the 30 minutes is pauses, sound, titles and testimony.*
+*Narration text for recording. Block headings show where each part goes. About 3,320 words, c. 24 minutes of speech at 140 words a minute; the rest of the 30 minutes is pauses, sound, titles and testimony.*
 
 ## Block 1. The Key (≈ 0:00–1:15)
 
@@ -274,20 +274,14 @@ Every 6 December, people gather beneath that tower. At 9:04, they fall silent, a
 
 This is the version most people know. *(Read slowly, plainly, under the typing:)* "Hold up the train. Ammunition ship afire in harbour making for Pier 6 and will explode. Guess this will be my last message. Good-bye boys."
 
-But the newspapers of the day printed it in slightly different forms, and other tellings are shorter.
+Newspapers of the day printed other versions of it, some shorter.
 
-Train Number 10 was stopped at Rockingham, a few miles up the line. Its conductor told a newspaper the train was running on time, and that the dispatcher there held it for fifteen minutes. Other accounts say it was running late anyway.
+Train Number 10 was stopped at Rockingham, a few miles up the line. Whether it was his message that stopped it, the accounts don't agree. But the other trains heading into Halifax that morning were halted. And before the day was out, relief trains were on their way into the city.
 
-Most who have studied it doubt that his message alone is what saved it. But the other trains heading into Halifax that morning were halted.
+Vince Coleman left a wife, Frances, and four children. Frances and their youngest, Eileen, not yet two, were badly hurt, but all of them lived. Frances was given what was left of his working day: his watch, his pen and the telegraph key.
 
-And on a railway wire, every station listens: his warning would have been heard all the way down the line to Truro. Before the day was out, relief trains were heading into the city.
+Could the people who knew have saved Halifax? No. Not in nineteen minutes, with a ship flying no flag and a crowd drawn to the fire.
 
-Vince Coleman left a wife, Frances, and four children. Frances and their youngest daughter, Eileen, nearly two years old, were badly hurt in the blast. All four children lived. Frances was given what was left of his working day: his watch, his pen, and the telegraph key.
-
-So could the people who knew have saved Halifax? No. Not with nineteen minutes, a ship with no flag, no way to warn a whole city at once, and a crowd drawn to the fire.
-
-The ones who left the ship lived. The ones who went toward her mostly died. And the one who stayed may not have saved the train at all.
-
-But he didn't know that. All he knew was that a train was coming.
+The ones who left the ship lived. The ones who went toward her mostly died. And the one who stayed may not have saved the train at all. But all he knew was that a train was coming.
 
 We don't know his exact words. We know he went back.

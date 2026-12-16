@@ -172,7 +172,7 @@ And on the Dartmouth shore, the men who had left the Mont-Blanc were alive. All 
 
 Those still on their feet began digging through the ruins, pulling people out from under fallen houses.
 
-Half the North End had been flattened, so the injured were carried to any building still standing. Camp Hill Hospital was so new it had no surgical equipment yet, and beds for a few hundred. By the end of that first day, it had taken in about fourteen hundred people.
+The hospitals could not cope. The injured were carried into any building that still had walls and a roof. Camp Hill Hospital was so new it had no surgical equipment yet, and beds for a few hundred. By the end of that first day, it had taken in about fourteen hundred people.
 
 Then, as the rescue was getting under way, a new fear went through the streets. Smoke and steam were seen rising from the military magazine at Wellington Barracks. Word spread that it was on fire, and that it would go up at any moment.
 

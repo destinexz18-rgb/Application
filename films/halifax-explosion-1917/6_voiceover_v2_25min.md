@@ -150,7 +150,7 @@ In the whole port, only a few naval officers had been told about the cargo. No a
 
 Up from the piers, in the Richmond railway station, a warning reaches the dispatchers' office. By the museum's account, a sailor sent ashore by a naval officer brings it.
 
-Two men are on duty: dispatcher Vince Coleman and chief clerk William Lovett. Now they know: the ship burning against Pier 6 is loaded with munitions.
+Two men are on duty: dispatcher Vince Coleman and chief clerk William Lovett. Now they know what the ship burning against Pier 6 is carrying: explosives.
 
 Coleman leaves.
 

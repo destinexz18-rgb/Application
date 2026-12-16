@@ -185,8 +185,6 @@
 
 **[PICTURE]** Map: the two boats, small against the Dartmouth shore. Hold.
 
-**[VO]** They row on, not knowing if any distance is far enough.
-
 **[SOUND]** Oars fade. Distant voices rise: people, not sailors.
 
 **[VO]** And on the Halifax side, the shore was filling up.

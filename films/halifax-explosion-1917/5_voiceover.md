@@ -1,6 +1,6 @@
 # Nineteen Minutes — voice-over only
 
-*Narration text for recording. Block headings show where each part goes. About 3,180 words, c. 23 minutes of speech at 140 words a minute; the rest of the 30 minutes is pauses, sound, titles and testimony.*
+*Narration text for recording. Block headings show where each part goes. About 3,170 words, c. 23 minutes of speech at 140 words a minute; the rest of the 30 minutes is pauses, sound, titles and testimony.*
 
 ## Block 1. The Key (≈ 0:00–1:15)
 
@@ -91,8 +91,6 @@ She grinds against the pier.
 Look at the map. The men who know what's in her holds are rowing away. The people who don't are standing on the shore, and she is drifting straight toward them.
 
 Was leaving the right call? Whether the captain, Aimé Le Médec, could have done more has been debated ever since.
-
-They row on, not knowing if any distance is far enough.
 
 And on the Halifax side, the shore was filling up.
 

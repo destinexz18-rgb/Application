@@ -1,6 +1,6 @@
 # Nineteen Minutes
 
-*Halifax, 6 December 1917. Working script. Running time c. 20:00.*
+*Halifax, 6 December 1917. Working script. Running time c. 30:00.*
 
 > **Production notes (not for broadcast)**
 > - **The clock.** A small on-screen clock sits bottom-right from Block 3 to Block 7. Only two moments are pinned to the minute: the collision, shown as **"c. 8:45"** (one source gives 8:46), and the detonation, **9:04:35**. Between them the clock runs as a graphic, with no time stamped on any event. Train No. 10's **8:55** is a timetable time, not an event time. Do not stamp minutes on the abandonment, the pier fire or Coleman's message: they are not documented.
@@ -11,7 +11,7 @@
 
 ---
 
-## Block 1. The Key (≈ 0:00–1:00)
+## Block 1. The Key (≈ 0:00–1:15)
 
 **[PICTURE]** Black. Out of the dark, an extreme close-up: the worn brass lever of a telegraph key in a museum case. Shallow focus. Nothing else.
 
@@ -41,7 +41,7 @@
 
 ---
 
-## Block 2. The Night of the Nets (≈ 1:00–3:00)
+## Block 2. The Night of the Nets (≈ 1:15–4:15)
 
 **[PICTURE]** Animated harbour map at dusk: the open Atlantic, the harbour approaches, the Narrows, Bedford Basin. A dotted line of anti-submarine nets draws itself across the approaches and **closes**.
 
@@ -50,6 +50,10 @@
 **[VO]** Every evening, Halifax locked its front door.
 
 **[VO]** This is a port at war. The British Admiralty sets the rules for the convoys; Canadian naval officers control the traffic in the harbour. Steel nets hang across the approaches to keep out U-boats, and the gates in them open only by day.
+
+**[PICTURE]** Archive photographs: troopships at the piers, soldiers marching down to the docks, Bedford Basin crowded with merchant ships at anchor.
+
+**[VO]** Halifax is a city of nearly fifty thousand, swollen with soldiers, sailors and naval staff. Up at the head of the harbour, in Bedford Basin, the convoys gather before they cross the Atlantic: food, munitions, troops. Everything the war in Europe needs passes through here.
 
 **[TITLE]** 5 December 1917. Evening.
 
@@ -61,7 +65,9 @@
 
 **[PICTURE]** Photograph of the Mont-Blanc. Map: a second marker outside the nets.
 
-**[VO]** Outside the nets is the French freighter Mont-Blanc. She has come too late to be let in, so she anchors for the night. A Halifax harbour pilot, Francis Mackey, sleeps aboard.
+**[VO]** Outside the nets is the French freighter Mont-Blanc. She is bound for Bordeaux, with a cargo loaded in the United States. But at about seven and a half knots she is too slow for the fast American convoys, so she has been sent north, to wait for a slow one out of Halifax.
+
+**[VO]** She arrives too late to be let in, so she anchors for the night. A Halifax harbour pilot, Francis Mackey, sleeps aboard.
 
 **[PICTURE]** Slow pan along the Mont-Blanc's hull in the photograph. Cut to an animated cutaway of her holds: shapes, not explosions.
 
@@ -81,11 +87,21 @@
 
 ---
 
-## Block 3. Contact (≈ 3:00–5:00)
+## Block 3. Contact (≈ 4:15–7:00)
 
 **[PICTURE]** Top-down animated reconstruction of the Narrows. Halifax on the left, Dartmouth on the right. Two ship silhouettes. Lower-third: **RECONSTRUCTION**.
 
 **[VO]** The Narrows is the neck of the bottle: the tight passage between Halifax and Dartmouth, leading up into Bedford Basin.
+
+**[PICTURE]** Reconstruction: the Imo's silhouette moving fast down the Narrows from the Basin. A third silhouette, the Clara, coming up toward her.
+
+**[VO]** The Imo is two days late, and she is in a hurry. Several accounts say she entered the Narrows faster than the harbour's speed limit.
+
+**[VO]** Heading out, she meets an American steamer, the Clara, coming up on the wrong side. To pass her, the Imo moves over. Then she passes a tug towing two scows, and is pushed further still, toward Dartmouth. Who signalled what to whom, the accounts don't agree.
+
+**[TITLE]** RECONSTRUCTION · Sequence of passes: DISPUTED.
+
+**[VO]** The name of that tug was the Stella Maris. We'll meet her again.
 
 **[VO]** The Mont-Blanc comes in on the Dartmouth side. Up ahead, Mackey sees the Imo coming straight at him, in what he believes is his lane.
 
@@ -125,7 +141,7 @@
 
 ---
 
-## Block 4. The Ones Who Knew Leave (≈ 5:00–7:00)
+## Block 4. The Ones Who Knew Leave (≈ 7:00–9:00)
 
 **[PICTURE]** Map: the Mont-Blanc marker now glowing orange. On-screen clock running, no time stamped.
 
@@ -165,7 +181,7 @@
 
 ---
 
-## Block 5. The Watchers (≈ 7:00–9:30)
+## Block 5. The Watchers (≈ 9:00–11:30)
 
 > *Structure note: three escalating steps — the fire, the crowd, the firemen. Each ends on a short refrain. The on-screen clock keeps running, no time stamped. Each step the sound bed gets one layer denser.*
 
@@ -221,7 +237,7 @@
 
 ---
 
-## Block 6. The Ones Who Went Toward It (≈ 9:30–12:00)
+## Block 6. The Ones Who Went Toward It (≈ 11:30–14:30)
 
 **[PICTURE]** Photograph of HMCS Niobe. A small boat in the foreground of a harbour photograph.
 
@@ -277,7 +293,7 @@
 
 ---
 
-## Block 7. 9:04:35 (≈ 12:00–13:30)
+## Block 7. 9:04:35 (≈ 14:30–16:30)
 
 **[PICTURE]** Black. Three full seconds.
 
@@ -297,7 +313,11 @@
 
 **[PICTURE]** Photograph of the Mont-Blanc's anchor shaft where it landed (the anchor monument).
 
-**[VO]** Part of her anchor and one of her guns came down kilometres away.
+**[VO]** Part of her anchor and one of her guns came down kilometres away. The shock was felt as far as Cape Breton and Prince Edward Island, two hundred kilometres off.
+
+**[PICTURE]** Nova Scotia Archives photograph: the Imo beached on the Dartmouth shore.
+
+**[VO]** The wave picked up the Imo and left her on the beach across the harbour.
 
 **[VO]** Across Richmond and the North End, some three hundred and twenty-five acres were laid waste. On the Dartmouth side, the blast and the wave destroyed the Mi'kmaw settlement at Turtle Grove. Africville, the city's Black community, was damaged as well.
 
@@ -321,13 +341,43 @@
 
 **[SOUND]** Drone fades. Wind.
 
-**[VO]** That was the first disaster. The next morning, the snow came.
+---
+
+## Block 7b. The First Day (≈ 16:30–18:30)
+
+*YouTube chapter: 16:30 "The First Day"*
+
+**[PICTURE]** Archive photographs: people in the ruins, soldiers carrying stretchers, a wagon loaded with the injured.
+
+**[SOUND]** Distant voices calling names. Timber being pulled away.
+
+**[VO]** Those who could still stand began to dig.
+
+**[PICTURE]** Camp Hill Hospital, exterior, 1917.
+
+**[VO]** The injured went wherever there was a roof. Camp Hill Hospital was so new it had no surgical equipment yet, and beds for a few hundred. By the end of that first day, it had taken in about fourteen hundred people.
+
+**[SYNC: nursing or medical historian (e.g. Nursing History Nova Scotia), interview to request]** How local doctors and nurses carried the first days before outside help arrived: corridors full, windows gone, operating on whoever came next.
+
+**[SOUND]** A sudden rising murmur. Running feet.
+
+**[VO]** Then a new fear went through the streets. Word spread that the military magazine at Wellington Barracks was on fire, and that it would go up at any moment.
+
+**[PICTURE]** Archive photographs of people in the open with bundles and blankets; empty streets.
+
+**[VO]** People were told to run, to get away to open ground. They fled toward the woods to the west, carrying whoever they could. Behind them, the ones still trapped waited.
+
+**[VO]** The second explosion never came. But the scare cost the rescue time it did not have. [CHECK: timing and scale of the evacuation]
+
+**[SOUND]** The murmur dies. Wind rises.
+
+**[VO]** That was the first day. The next morning, the snow came.
 
 ---
 
-## Block 8a. The Snow (≈ 13:30–14:45)
+## Block 8a. The Snow (≈ 18:30–20:30)
 
-*YouTube chapter: 13:30 "The Snow"*
+*YouTube chapter: 18:30 "The Snow"*
 
 **[PICTURE]** Archive photographs of snow over the ruins: chimneys standing alone, a sled loaded with blankets.
 
@@ -339,9 +389,19 @@
 
 **[VO]** Under the ruins, there were still people alive. Some of them died of the cold, and the drifts slowed the search for them.
 
+**[PICTURE]** Photograph of Anne Liggins as a child (Nova Scotia Archives / family; rights to request). Then a period kitchen stove, close on the ashpan.
+
+**[VO]** Some were found in time. The day after the blast, a soldier walking through the ruins of Richmond heard a faint whimper from a burned-out house. Under the kitchen stove, sheltered by the ashpan, was a baby girl: Anne Liggins, not yet two. The warm ashes had kept her alive. Her mother and her four-year-old brother were dead.
+
+**[VO]** Halifax would call her Ashpan Annie. She lived to be ninety-four.
+
 **[PICTURE]** Exterior of Chebucto Road School.
 
 **[VO]** The basement of Chebucto Road School became the morgue.
+
+**[PICTURE]** Archive photograph of the Titanic victims' records (Nova Scotia Archives), then a mortuary ledger page from 1917, names blurred.
+
+**[VO]** The man who ran it, Arthur Barnstead, had a method ready. His father had devised it five years earlier, in this same city, for the bodies brought in from the Titanic: every body numbered and described, and photographed if no one could put a name to it.
 
 **[PICTURE]** Map, wide: the coast from Boston to Halifax. A single line of light starts to crawl north-east through the storm.
 
@@ -365,9 +425,9 @@
 
 ---
 
-## Block 8b. The Windows (≈ 14:45–16:00)
+## Block 8b. The Windows (≈ 20:30–22:00)
 
-*YouTube chapter: 14:45 "The Windows"*
+*YouTube chapter: 20:30 "The Windows"*
 
 **[TITLE]** THE WINDOWS (chapter card, 3 seconds, on black)
 
@@ -376,6 +436,12 @@
 **[VO]** Nearly two thousand people died. About nine thousand were injured. More than a century later, the lists of the dead still don't agree.
 
 **[VO]** Roughly one in four of the dead was a child.
+
+**[PICTURE]** Photograph of the Richmond School ruins; then the Protestant Orphanage on Barrington Street before 1917.
+
+**[VO]** Eighty-eight pupils of the Richmond School were killed. Two died inside the building; the rest at home, or walking to school. [CHECK: a school nurse's report gives a lower figure]
+
+**[VO]** At the Protestant Orphanage, the matron, Mary Knaut, was with twenty-one children and her staff when the building came down. The counts differ, but more than twenty people died there, the great majority of them children.
 
 **[PICTURE]** The Remembrance Book entries for the Orr family on screen (Nova Scotia Archives), names only.
 
@@ -399,11 +465,17 @@
 
 ---
 
-## Block 9. Looking for Someone Who Knew (≈ 16:00–18:30)
+## Block 9. Looking for Someone Who Knew (≈ 22:00–25:00)
 
 **[PICTURE]** Inquiry document headings; 1918 newspaper front pages, including foreign papers that carried the story. (Exterior of the building where the inquiry sat, once the location is confirmed.)
 
-**[VO]** The Wreck Commissioner's Inquiry opened in December, while the city was still digging.
+**[PICTURE]** Front pages, December 1917: headlines about German plots and the Kaiser.
+
+**[VO]** At first, Halifax reached for a simpler answer: the enemy. A local paper blamed the Kaiser himself. German residents were rounded up, and some were attacked in the streets. A Norwegian sailor from the Imo was arrested because someone took him for a German.
+
+**[VO]** There were no saboteurs. No evidence of German spies in wartime Halifax has ever been found.
+
+**[VO]** The real search for answers began with the Wreck Commissioner's Inquiry. It opened in December, while the city was still digging.
 
 **[VO]** Two of the people best placed to explain the Imo's course could not speak. Her captain and her pilot were dead.
 
@@ -445,9 +517,45 @@
 
 **[VO]** And the man who stayed at his key? What did that buy?
 
+**[VO]** Before we answer that, look at what Halifax built on the ruins.
+
 ---
 
-## Block 10. Hold Up the Train (≈ 18:30–20:00)
+## Block 10. The Bells (≈ 25:00–27:30)
+
+*YouTube chapter: 25:00 "The Bells"*
+
+**[PICTURE]** Archive photographs of temporary housing in the snow, then of the reconstruction: rows of new houses going up on the slope.
+
+**[VO]** Donations poured in: nearly twenty-one million dollars. A relief commission took charge of the devastated district.
+
+**[PICTURE]** The Hydrostone today: tree-lined boulevards, grey block houses. Then an archive photograph of the same streets under construction.
+
+**[VO]** On the slope where Richmond had stood, the planner Thomas Adams laid out a new neighbourhood for working families. The houses were built of concrete blocks made just across the harbour, in Eastern Passage. The blocks were sold as Hydrostone, and that is still the district's name. Today it is a National Historic Site.
+
+**[SYNC: Halifax municipal archivist or local historian (interview to request)]** What the Hydrostone meant for the families who moved in, and what it still means in the North End.
+
+**[PICTURE]** Back to the photograph of Barbara Orr, or the Fort Needham slope.
+
+**[VO]** And Barbara Orr, the girl who was thrown up Fort Needham?
+
+**[VO]** In memory of her family, she bought, through her uncle, a chime of bells from an American bell maker and gave them to a church in the North End. When the bells were dedicated in 1921, she played them herself.
+
+**[PICTURE]** The Halifax Explosion Memorial Bell Tower on Fort Needham, slow tilt up.
+
+**[VO]** More than sixty years later, those bells were moved into a memorial tower on Fort Needham, the hill she had been thrown up. In 1985, at its dedication, Barbara Orr played them again.
+
+**[SOUND]** The bells. Let them ring out over the picture, no narration, five seconds.
+
+**[PICTURE]** Archive and recent footage of the annual memorial service at Fort Needham; people standing in the cold, heads bowed.
+
+**[VO]** Every 6 December, people gather beneath that tower. At 9:04, they fall silent, and in the harbour the navy's ships sound their whistles.
+
+**[SOUND]** Ships' whistles, long and low. Then silence.
+
+---
+
+## Block 11. Hold Up the Train (≈ 27:30–30:00)
 
 **[PICTURE]** The brass key, the same frame as the opening. Words type themselves across the screen, letter by letter, in telegraph style.
 
@@ -472,6 +580,10 @@
 **[VO]** And on a railway wire, every station listens: his warning would have been heard all the way down the line to Truro. Before the day was out, relief trains were heading into the city.
 
 **[PICTURE]** Aerial of today's North End and the Narrows; the Fort Needham memorial.
+
+**[PICTURE]** Archive photograph of the Coleman family, if the family allows; otherwise the watch in its museum case.
+
+**[VO]** Vince Coleman left a wife, Frances, and four children. Frances and their youngest daughter, just a year old, were badly hurt in the blast. All four children lived. Frances was given what was left of his working day: his watch, his pen, and the telegraph key.
 
 **[VO]** So could the people who knew have saved Halifax? No. Not with nineteen minutes, a ship with no flag, no way to warn a whole city at once, and a crowd drawn to the fire.
 

@@ -253,3 +253,23 @@ Unintended repeats removed or reworded; deliberate refrains kept ("Still burning
 - "From the boats… From the shore, it looks like a fire" cut: it repeated the Block 4 map contrast and the line before it.
 - "on her way to school" (×2), "Fort Needham" (×2), "did not survive" (career), "Turtle Grove… Mi'kmaw settlement" re-introduced in 8a, "Africville… too" (×2), "stopped" (×3), "stayed at his key" (×2), "argued" (×3), "the record" (×2), "court" (×5), "like this would" (×2), "across the water" (×2), "controlled traffic in the harbour" (×2), "less than a week / less than a day", "about a quarter to nine / about a quarter of the dead", "channel" (×2), "one of those" (×3), "those minutes" (×2).
 - New wording to check: "Roughly one in four of the dead was a child" (F24, "about a quarter"); "within a week" for Dr Cox (F28, four or five days); "every station listens" (F19 hedge kept: "would have been heard").
+
+## 30-minute version
+
+New facts F41–F55 were added to `1_story.md` (WebSearch summaries only, like the rest of the dossier). The film now runs c. 30:00: about 2,950 words of voice-over (c. 21 min) plus 9 testimony slots (c. 4–5 min), titles, pauses and sound.
+
+| Block | Timing | What was added |
+|---|---|---|
+| 1 | 0:00–1:15 | — |
+| 2 | 1:15–4:15 | Halifax at war: nearly 50,000 people, Bedford Basin as the convoy staging area (F41). Mont-Blanc's route: bound for Bordeaux, too slow (c. 7.5 knots) for the fast American convoys (F42). |
+| 3 | 4:15–7:00 | The Imo in a hurry, over the speed limit; the Clara on the wrong side; the tug with two scows pushes her toward Dartmouth (F43). Set-up: "The name of that tug was the Stella Maris. We'll meet her again." |
+| 7 | 14:30–16:30 | Shock felt in Cape Breton and Prince Edward Island (F44); the Imo left on the beach (F45). |
+| **7b (new)** | 16:30–18:30 | The First Day: Camp Hill Hospital, no surgical equipment, c. 1,400 patients on day one (F46); the Wellington Barracks magazine scare (F47). |
+| 8a | 18:30–20:30 | "Ashpan Annie" found alive under the stove (F48); Barnstead's morgue system, first used for the Titanic dead (F50). |
+| 8b | 20:30–22:00 | Richmond School (88 pupils) and the Protestant Orphanage (F49). |
+| 9 | 22:00–25:00 | German sabotage rumours, arrests, no saboteurs (F51). |
+| **10 (new)** | 25:00–27:30 | The Bells: relief money, the Hydrostone (F52); Barbara Orr's bells, played by her in 1921 and again in 1985 on Fort Needham (F53); the annual silence at 9:04 (F54). Pays off Barbara's thread. |
+| 11 | 27:30–30:00 | Coleman's family: Frances and the youngest badly hurt, all four children lived; Frances given his watch, pen and key (F55) — pays off "His family kept it for decades" from Block 1. |
+
+New [CHECK] marks: the scale and timing of the magazine evacuation (7b); the Richmond School figure (8b, a nurse's report gives fewer).
+Not yet fact-checked: all of F41–F55 in the script's wording.

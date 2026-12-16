@@ -486,3 +486,69 @@ Reliability scale: **medium-high** = several independent institutional sources a
 7. **Testimony audio** — Dartmouth Heritage Museum listening gallery; CJCH 1978 tapes (rights holder); NSA MacMechan narratives (W.M. Campbell "Flame Heights of the Mount Blanc Explosion").
 8. **Interviews to request:** Janet Maybee; John G. Armstrong; Joel Zemel; Richard MacMichael (Maritime Museum); Coleman descendants (grandson per Global News); Mackey descendants; NSA archivist on the Remembrance Book count.
 9. **YouTube competitors' transcripts** — could not be downloaded (captcha; see survey). Fascinating Horror (20 min, Feb 2021) confirmed via TheTVDB to cover the collision and 9:04:35 blast; content of the others is unverified — check before claiming difference beyond the structural points listed.
+
+---
+
+## Facts added for the 30-minute version (December 2026)
+
+Gathered by WebSearch summaries only (no page opened in full), like the rest of the dossier. Reliability is given for the specific wording used in the script.
+
+**F41. Halifax at war.** City of nearly 50,000, swollen by troops and naval officials (Canadian Encyclopedia); 60,000–65,000 for Halifax/Dartmouth (Wikipedia). Bedford Basin was the staging area for transatlantic naval-escorted convoys of food, munitions and troops (Parks Canada; Canadian Encyclopedia).
+- URLs: https://thecanadianencyclopedia.ca/en/article/halifax-explosion ; https://www.canada.ca/en/parks-canada/news/2017/12/halifax_explosion.html
+- Reliability: medium-high.
+
+**F42. Mont-Blanc's route.** Loaded in New York; under French government orders to carry the cargo via Halifax to Bordeaux; top speed about 7.5 knots, too slow for the fast American convoys, so sent to Halifax to join a slow convoy.
+- URLs: https://usni.org/magazines/naval-history-magazine/2024/february/havoc-halifax ; https://maritimemuseum.novascotia.ca/node/123 ; https://en.wikipedia.org/wiki/SS_Mont-Blanc
+- Reliability: medium-high. (Crew size not confirmed; Gravesend Bay not confirmed — not used.)
+
+**F43. Imo's speed, Clara, Stella Maris.** Imo, delayed two days waiting for fuel, entered the Narrows faster than the harbour speed limit (one source: 7 knots vs a 5-knot limit). She met the American steamer Clara coming up on the wrong (western) side and moved over to pass; then passed the tug Stella Maris, towing two scows near mid-channel, and was pushed further toward the Dartmouth shore. Accounts differ on who signalled what.
+- URLs: https://en.wikipedia.org/wiki/SS_Imo ; https://maritimemuseum.novascotia.ca/node/123 ; https://en.wikipedia.org/wiki/ST_Stella_Maris_(1882)
+- Reliability: medium (sequence contested).
+
+**F44. How far the blast reached.** Shock felt as far as Cape Breton (207 km) and Prince Edward Island (180 km) (Wikipedia); "heard as far as 400 km" (Canada's History); felt in Sydney, ~400 km (Ottawa Citizen). Distances of the anchor shank and gun vary by source (3.2–3.78 km; 2–5.6 km).
+- URLs: https://en.wikipedia.org/wiki/Halifax_Explosion ; https://www.canadashistory.ca/explore/historic-sites/rising-from-the-ashes
+- Reliability: medium (script uses "as far as Cape Breton and Prince Edward Island").
+
+**F45. Imo after the blast.** Blast and tsunami threw Imo ashore on the Dartmouth side (NSA photograph of Imo beached, 1918). One Maritime Museum listing: six of her crew of 39 killed.
+- URLs: https://en.wikipedia.org/wiki/SS_Imo ; https://archives.novascotia.ca/explosion/archives/?ID=6
+- Reliability: medium-high (beached); medium (6 of 39).
+
+**F46. Camp Hill Hospital.** Newly opened, no surgical equipment; capacity given as 250, 280 or about 300 beds; admitted about 1,400 patients on the first day (one physician's account: 1,500).
+- URLs: https://legionmagazine.com/features/halifax-explosion ; https://signalhfx.ca/responding-to-the-disaster/ ; https://veterans.gc.ca/en/node/150719
+- Reliability: medium.
+
+**F47. The magazine scare.** Word spread that the military magazine at Wellington Barracks was on fire and a second explosion imminent; people were told to run west to the woods / open ground; panic; no second blast came, but the scare was a significant setback to rescue efforts.
+- URLs: https://www.canadashistory.ca/explore/transportation/on-the-frontlines-of-disaster ; https://en.wikipedia.org/wiki/Halifax_Explosion
+- Reliability: medium (timing and scale of the evacuation not established).
+
+**F48. "Ashpan Annie".** Anne Liggins, born 25 January 1916 (23 months old; some sources say 18 months), found the day after by a soldier (Sgt Davies) and a neighbour (Mr Henneberry) under the kitchen stove of a burned-out house in Richmond, kept alive by the warm ashes in the ashpan. Mother Annie (30) and brother Edwin (4) died. Later Anne Welsh; died 18 July 2010.
+- URLs: https://en.wikipedia.org/wiki/Ashpan_Annie ; https://globalnews.ca/news/3889589/how-the-halifax-explosion-was-nearly-forgotten/ ; https://archives.novascotia.ca/remembrance/list/?ID=950
+- Reliability: medium-high.
+
+**F49. Children: Richmond School and the Protestant Orphanage.** Nova Scotia Archives: 88 pupils of Richmond School killed, two inside the school, the rest at home or on their way (a school nurse's report lists 11 — conflict). Protestant Orphanage, Barrington Street: matron Mary Knaut with 21 children and staff; deaths given as 24 children and 3 caretakers, or 28 people, most of them children.
+- URLs: https://archives.novascotia.ca/explosion/archives/?ID=17 ; https://amp.cbc.ca/news/canada/nova-scotia/memorial-orphan-children-halifax-explosion-1.4430883 ; https://globalnews.ca/news/3870656/interactive-map-halifax-explosion/
+- Reliability: medium (counts conflict).
+
+**F50. Barnstead's morgue system.** Arthur Barnstead appointed Chief Mortuary Officer on 7 December 1917; he used the identification system his father, registrar John Henry Barnstead, had devised for the Titanic victims brought to Halifax in 1912 (each body numbered and described; photographs when unidentified; witnesses present).
+- URLs: https://en.wikipedia.org/wiki/John_Henry_Barnstead ; https://crimereads.com/titantic-barnstead-donna-jones-alward/
+- Reliability: medium-high. (Claimed 9/11 use not confirmed — not used.)
+
+**F51. German sabotage rumours.** Wartime suspicion led many to assume sabotage; the Halifax Herald blamed "that arch criminal, the Kaiser of Germany" ⚑; German residents rounded up; a Norwegian sailor from the Imo arrested because he was thought to be German; Germans attacked in the streets. Maritime Museum: no evidence of German spies or saboteurs in Halifax.
+- URLs: https://thecanadianencyclopedia.ca/en/article/the-halifax-explosion-feature ; https://maritimemuseum.novascotia.ca/node/90 ; Papers Past / newspapers 1917
+- Reliability: medium-high.
+
+**F52. The Hydrostone.** Halifax Relief Commission (22 Jan 1918; nearly $21 million) brought in town planner Thomas Adams; architects Ross and Macdonald; houses of hollow concrete blocks made in Eastern Passage, trade name Hydrostone; working-class housing; Hydrostone District National Historic Site, designated 1993.
+- URLs: https://archives.novascotia.ca/explosion/ ; https://pc.gc.ca/apps/dfhd/page_nhs_eng.aspx?id=788 ; https://historicplaces.ca/en/rep-reg/place-lieu.aspx?id=7625
+- Reliability: medium-high.
+
+**F53. Barbara Orr's bells.** Barbara Orr (later Thompson) gave a chime of bells (ten per Veterans Affairs and the city; nine in a 1980s clipping), bought through her uncle from the Meneely Company, New York, to a North End church (later United Memorial Church) in memory of her family; she played them at the 1921 dedication. The bells were moved to the Halifax Explosion Memorial Bell Tower on Fort Needham; first sod turned by Barbara 1 June 1984; dedication 9 June 1985 (5 June in one source), where she played the bells again.
+- URLs: https://www.halifax.ca/about-halifax/municipal-archives/exhibits/halifax-explosion-memorial-bell-tower-time-capsule/kitz ; https://veterans.gc.ca/en/node/150788 ; https://www.halifax.ca/parks-recreation/arts-culture-heritage/public-art-projects/halifax-explosion-memorial-bell-tower
+- Reliability: medium-high.
+
+**F54. The annual silence.** Each 6 December a memorial service at Fort Needham; a moment of silence at 9:04 a.m. (some years 9:04:35); naval ships in the Dockyard sound their whistles.
+- URLs: https://www.halifax.ca/parks-recreation/arts-culture-heritage/halifax-explosion/halifax-explosion-memorial-service-history ; https://globalnews.ca/news/4734810/halifax-explosion-101-anniversary
+- Reliability: high (that the service and silence happen); medium (whistles every year).
+
+**F55. Coleman's family.** Survived by wife Frances (O'Toole) Coleman, 39, and four children: Janita 13, Gerald 11, Eleanor 7, Aileen/Eileen 1. Frances (serious back injuries) and the youngest were badly hurt; all four children survived; the two older ones were at school. Frances was given his telegraph key, watch and pen; the watch is at the Maritime Museum of the Atlantic.
+- URLs: https://archives.novascotia.ca/remembrance/list/?ID=283 ; https://www.cbc.ca/lite/story/1.4425343 ; https://maritimemuseum.novascotia.ca/node/93
+- Reliability: medium-high.

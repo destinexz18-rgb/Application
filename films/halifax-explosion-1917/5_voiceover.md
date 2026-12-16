@@ -1,8 +1,8 @@
 # Nineteen Minutes — voice-over only
 
-*Narration text for recording. Block headings show where each part goes. About 2,150 words, c. 15 minutes of speech at 140 words a minute; the rest of the 20 minutes is pauses, sound, titles and testimony.*
+*Narration text for recording. Block headings show where each part goes. About 2,960 words, c. 21 minutes of speech at 140 words a minute; the rest of the 30 minutes is pauses, sound, titles and testimony.*
 
-## Block 1. The Key (≈ 0:00–1:00)
+## Block 1. The Key (≈ 0:00–1:15)
 
 This is the telegraph key a railway dispatcher named Vince Coleman worked at. His family kept it for decades.
 
@@ -16,17 +16,21 @@ When the time ran out, a whole district of the city was gone. Close to two thous
 
 To understand those minutes, go back one night.
 
-## Block 2. The Night of the Nets (≈ 1:00–3:00)
+## Block 2. The Night of the Nets (≈ 1:15–4:15)
 
 Every evening, Halifax locked its front door.
 
 This is a port at war. The British Admiralty sets the rules for the convoys; Canadian naval officers control the traffic in the harbour. Steel nets hang across the approaches to keep out U-boats, and the gates in them open only by day.
 
+Halifax is a city of nearly fifty thousand, swollen with soldiers, sailors and naval staff. Up at the head of the harbour, in Bedford Basin, the convoys gather before they cross the Atlantic: food, munitions, troops. Everything the war in Europe needs passes through here.
+
 On the evening of 5 December, two ships end up on the wrong side of that rule.
 
 Inside the harbour is the Imo, a Norwegian ship chartered for Belgian relief, heading out empty to load in New York. She is meant to leave, but her coal arrives late. By the time she is ready, the gates are shut. She waits for morning.
 
-Outside the nets is the French freighter Mont-Blanc. She has come too late to be let in, so she anchors for the night. A Halifax harbour pilot, Francis Mackey, sleeps aboard.
+Outside the nets is the French freighter Mont-Blanc. She is bound for Bordeaux, with a cargo loaded in the United States. But at about seven and a half knots she is too slow for the fast American convoys, so she has been sent north, to wait for a slow one out of Halifax.
+
+She arrives too late to be let in, so she anchors for the night. A Halifax harbour pilot, Francis Mackey, sleeps aboard.
 
 Mackey knows what she is carrying. The city doesn't.
 
@@ -38,9 +42,15 @@ According to one account, Mackey had asked whether such a cargo would get specia
 
 Just before eight the next morning, the Mont-Blanc's anchor comes up. Inside the harbour, the Imo is under way too. One ship coming in, one going out. Both heading for the same channel.
 
-## Block 3. Contact (≈ 3:00–5:00)
+## Block 3. Contact (≈ 4:15–7:00)
 
 The Narrows is the neck of the bottle: the tight passage between Halifax and Dartmouth, leading up into Bedford Basin.
+
+The Imo is two days late, and she is in a hurry. Several accounts say she entered the Narrows faster than the harbour's speed limit.
+
+Heading out, she meets an American steamer, the Clara, coming up on the wrong side. To pass her, the Imo moves over. Then she passes a tug towing two scows, and is pushed further still, toward Dartmouth. Who signalled what to whom, the accounts don't agree.
+
+The name of that tug was the Stella Maris. We'll meet her again.
 
 The Mont-Blanc comes in on the Dartmouth side. Up ahead, Mackey sees the Imo coming straight at him, in what he believes is his lane.
 
@@ -58,7 +68,7 @@ Before the month was out, every one of those whistle blasts would be picked apar
 
 Aboard the Mont-Blanc, nobody needed a courtroom to read that smoke.
 
-## Block 4. The Ones Who Knew Leave (≈ 5:00–7:00)
+## Block 4. The Ones Who Knew Leave (≈ 7:00–9:00)
 
 Every man aboard knows what is under his feet. The order comes: abandon ship.
 
@@ -80,7 +90,7 @@ They row on, not knowing if any distance is far enough.
 
 And on the Halifax side, the shore was filling up.
 
-## Block 5. The Watchers (≈ 7:00–9:30)
+## Block 5. The Watchers (≈ 9:00–11:30)
 
 Down at Pier 6, the fire jumps from the ship to the wharf.
 
@@ -108,7 +118,7 @@ Still burning. Still nobody knows.
 
 Not everyone stays behind the glass. A few people go toward the ship.
 
-## Block 6. The Ones Who Went Toward It (≈ 9:30–12:00)
+## Block 6. The Ones Who Went Toward It (≈ 11:30–14:30)
 
 From the warship HMCS Niobe, acting boatswain Albert Mattison takes the ship's pinnace with six volunteers and heads for the Mont-Blanc.
 
@@ -134,13 +144,15 @@ What he actually said, we'll come back to.
 
 A boat crew. A tug. A fire crew. A man at a telegraph key. Every one of them going toward the danger, or refusing to leave it.
 
-## Block 7. 9:04:35 (≈ 12:00–13:30)
+## Block 7. 9:04:35 (≈ 14:30–16:30)
 
 At four minutes and thirty-five seconds past nine, the Mont-Blanc exploded.
 
 A shock wave tore across both shores. Then the harbour itself rose and swept over them.
 
-Part of her anchor and one of her guns came down kilometres away.
+Part of her anchor and one of her guns came down kilometres away. The shock was felt as far as Cape Breton and Prince Edward Island, two hundred kilometres off.
+
+The wave picked up the Imo and left her on the beach across the harbour.
 
 Across Richmond and the North End, some three hundred and twenty-five acres were laid waste. On the Dartmouth side, the blast and the wave destroyed the Mi'kmaw settlement at Turtle Grove. Africville, the city's Black community, was damaged as well.
 
@@ -152,15 +164,33 @@ Billy Wells, the driver of the Patricia, survived.
 
 And on the Dartmouth shore, the men who had left the Mont-Blanc were alive. All of them but one, a young gunner who died of his injuries that day.
 
-That was the first disaster. The next morning, the snow came.
+## Block 7b. The First Day (≈ 16:30–18:30)
 
-## Block 8a. The Snow (≈ 13:30–14:45)
+Those who could still stand began to dig.
+
+The injured went wherever there was a roof. Camp Hill Hospital was so new it had no surgical equipment yet, and beds for a few hundred. By the end of that first day, it had taken in about fourteen hundred people.
+
+Then a new fear went through the streets. Word spread that the military magazine at Wellington Barracks was on fire, and that it would go up at any moment.
+
+People were told to run, to get away to open ground. They fled toward the woods to the west, carrying whoever they could. Behind them, the ones still trapped waited.
+
+The second explosion never came. But the scare cost the rescue time it did not have.
+
+That was the first day. The next morning, the snow came.
+
+## Block 8a. The Snow (≈ 18:30–20:30)
 
 It was a blizzard. Up to forty centimetres of snow, on a city where thousands no longer had a roof, or a window.
 
 Under the ruins, there were still people alive. Some of them died of the cold, and the drifts slowed the search for them.
 
+Some were found in time. The day after the blast, a soldier walking through the ruins of Richmond heard a faint whimper from a burned-out house. Under the kitchen stove, sheltered by the ashpan, was a baby girl: Anne Liggins, not yet two. The warm ashes had kept her alive. Her mother and her four-year-old brother were dead.
+
+Halifax would call her Ashpan Annie. She lived to be ninety-four.
+
 The basement of Chebucto Road School became the morgue.
+
+The man who ran it, Arthur Barnstead, had a method ready. His father had devised it five years earlier, in this same city, for the bodies brought in from the Titanic: every body numbered and described, and photographed if no one could put a name to it.
 
 And somewhere in that storm, a train was coming toward Halifax. This time, no one wanted it stopped.
 
@@ -168,11 +198,15 @@ It had left Boston at ten o'clock the night before: a relief expedition led by A
 
 But help did not reach everyone equally. Turtle Grove was never rebuilt. Nine bodies were recovered there. Mi'kmaw oral histories suggest far more died, and the official count is almost certainly too low. In Africville too, the relief that came was not the same.
 
-## Block 8b. The Windows (≈ 14:45–16:00)
+## Block 8b. The Windows (≈ 20:30–22:00)
 
 Nearly two thousand people died. About nine thousand were injured. More than a century later, the lists of the dead still don't agree.
 
 Roughly one in four of the dead was a child.
+
+Eighty-eight pupils of the Richmond School were killed. Two died inside the building; the rest at home, or walking to school.
+
+At the Protestant Orphanage, the matron, Mary Knaut, was with twenty-one children and her staff when the building came down. The counts differ, but more than twenty people died there, the great majority of them children.
 
 Barbara Orr had lived through the blast. Her parents, Samuel and Annie, had not, and neither had several of her brothers and sisters. She went to live with her uncle.
 
@@ -186,9 +220,13 @@ Among them, Dr George Cox of New Glasgow removed seventy-five eyes within a week
 
 A city that had lost this much wanted to know why. It started with the people who had known.
 
-## Block 9. Looking for Someone Who Knew (≈ 16:00–18:30)
+## Block 9. Looking for Someone Who Knew (≈ 22:00–25:00)
 
-The Wreck Commissioner's Inquiry opened in December, while the city was still digging.
+At first, Halifax reached for a simpler answer: the enemy. A local paper blamed the Kaiser himself. German residents were rounded up, and some were attacked in the streets. A Norwegian sailor from the Imo was arrested because someone took him for a German.
+
+There were no saboteurs. No evidence of German spies in wartime Halifax has ever been found.
+
+The real search for answers began with the Wreck Commissioner's Inquiry. It opened in December, while the city was still digging.
 
 Two of the people best placed to explain the Imo's course could not speak. Her captain and her pilot were dead.
 
@@ -212,7 +250,23 @@ So the last word of the law was: both ships. But the ones arrested, jailed or pu
 
 And the man who stayed at his key? What did that buy?
 
-## Block 10. Hold Up the Train (≈ 18:30–20:00)
+Before we answer that, look at what Halifax built on the ruins.
+
+## Block 10. The Bells (≈ 25:00–27:30)
+
+Donations poured in: nearly twenty-one million dollars. A relief commission took charge of the devastated district.
+
+On the slope where Richmond had stood, the planner Thomas Adams laid out a new neighbourhood for working families. The houses were built of concrete blocks made just across the harbour, in Eastern Passage. The blocks were sold as Hydrostone, and that is still the district's name. Today it is a National Historic Site.
+
+And Barbara Orr, the girl who was thrown up Fort Needham?
+
+In memory of her family, she bought, through her uncle, a chime of bells from an American bell maker and gave them to a church in the North End. When the bells were dedicated in 1921, she played them herself.
+
+More than sixty years later, those bells were moved into a memorial tower on Fort Needham, the hill she had been thrown up. In 1985, at its dedication, Barbara Orr played them again.
+
+Every 6 December, people gather beneath that tower. At 9:04, they fall silent, and in the harbour the navy's ships sound their whistles.
+
+## Block 11. Hold Up the Train (≈ 27:30–30:00)
 
 This is the version most people know. *(Read slowly, plainly, under the typing:)* "Hold up the train. Ammunition ship afire in harbour making for Pier 6 and will explode. Guess this will be my last message. Good-bye boys."
 
@@ -223,6 +277,8 @@ Train Number 10 was stopped at Rockingham, a few miles up the line. Its conducto
 Most who have studied it doubt that his message alone is what saved it. But the other trains heading into Halifax that morning were halted.
 
 And on a railway wire, every station listens: his warning would have been heard all the way down the line to Truro. Before the day was out, relief trains were heading into the city.
+
+Vince Coleman left a wife, Frances, and four children. Frances and their youngest daughter, just a year old, were badly hurt in the blast. All four children lived. Frances was given what was left of his working day: his watch, his pen, and the telegraph key.
 
 So could the people who knew have saved Halifax? No. Not with nineteen minutes, a ship with no flag, no way to warn a whole city at once, and a crowd drawn to the fire.
 

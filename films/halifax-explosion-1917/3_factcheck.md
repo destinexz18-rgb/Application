@@ -325,3 +325,31 @@ Format: **block → "was" → "now"**, with the reason and source. Exact replace
 2. The 9 April and 2 October 1918 bids to indict Mackey rest on one article. Check them with Maybee.
 3. Spelling and sign-off of the Coleman message on the museum page (R7).
 4. Round 1 items 2–5, 7, 8 and 10 remain open (Exchequer Court judge, helm and whistle sequence, Moncton *Transcript* clipping, Le Médec portrayals, Turtle Grove toll, Orr household, Baker line).
+
+---
+
+## Round 3: facts added for the 30-minute version (F41–F55) and the dramaturgy pass
+
+Done directly (no subagent), by WebSearch only; no source page opened in full. Verdicts are on the script's wording.
+
+| # | Claim in script | Verdict | Source(s) | Action |
+|---|---|---|---|---|
+| R3-1 | Imo "moves over" to pass the Clara | **Wrong as worded** | Wikipedia (Halifax Explosion; SS Imo): the Clara was coming up the wrong (western) side; the pilots agreed to pass starboard-to-starboard. Canadian Encyclopedia: earlier starboard-to-starboard passes put Imo in her unusual position | Rewritten: "The two pilots agree to pass starboard to starboard, and that puts the Imo on the wrong side too." |
+| R3-2 | Then a tug with two scows in mid-channel pushes Imo toward Dartmouth | Confirmed (scows: one source) | Wikipedia SS Imo; Wikipedia ST Stella Maris | Kept |
+| R3-3 | Imo two days late, over the speed limit | Partly (several accounts; limit figures vary) | Wikipedia SS Imo; WikiProject op-ed | Kept with "several accounts say" |
+| R3-4 | Magazine scare: people "fled toward the woods to the west"; "cost the rescue time" | **Imprecise** | Wikipedia; Legion Magazine; Canada's History: steam/smoke from ventilators while a small fire beside the magazine was put out; soldiers went door to door sending people to open spaces (the Commons, Point Pleasant Park); rescue set back by hours; fears dispelled about noon | Rewritten with the documented detail; [CHECK] removed |
+| R3-5 | Ashpan Annie found by "a soldier"; "lived to be ninety-four" | **Partly** | Wikipedia; Global News; CBC: rescuers named differently (Sgt Davies / neighbour Henneberry); age at death given as 94 or 95 | "searchers… heard a faint whimper"; "She lived until 2010." Added: she lived most of her life in the Hydrostone (Wikipedia, Global News) |
+| R3-6 | Orphanage: "more than twenty died, the great majority children" | Partly | The Walrus: 24 children + 3 staff; Fairview Historical Society: 26 children + Knaut, assistant and housemaid; Global News: 28 | "About two dozen children died there, and three of the staff, Mary Knaut among them." Added: she tried to gather the children in the basement, thinking it was an air raid (Fairview Historical Society) |
+| R3-7 | Richmond School: 88 pupils killed | Partly (NSA 88; a school nurse's report lists 11) | Nova Scotia Archives; HRM archives | [CHECK] kept |
+| R3-8 | Barbara Orr's bells: given in memory of her family; she played them at the 1921 dedication and again in 1985 at Fort Needham | Confirmed (gift dated 1920 or 1921; nine or ten bells) | Veterans Affairs Canada; HRM Municipal Archives (Kitz) | Kept; script avoids the bell count and gift year |
+| R3-9 | Hydrostone: Adams plan, Eastern Passage concrete blocks, National Historic Site | Confirmed | Nova Scotia Archives; Parks Canada | Kept |
+| R3-10 | Camp Hill: no surgical equipment, beds for a few hundred, c. 1,400 on day one | Confirmed (capacity 250–300) | Legion Magazine; Signal HFX; Veterans Affairs | Kept |
+| R3-11 | Barnstead's Titanic system | Confirmed | Wikipedia (John Henry Barnstead); CrimeReads | Kept |
+| R3-12 | German rumours, arrests, Imo sailor arrested, no saboteurs | Confirmed | Canadian Encyclopedia feature; Maritime Museum | Kept |
+| R3-13 | Coleman's family; key, watch and pen given to Frances | Confirmed | NSA Remembrance Book; CBC; Maritime Museum | Kept |
+| R3-14 | Halifax nearly 50,000; Bedford Basin convoys; Mont-Blanc too slow for the fast American convoys | Confirmed | Canadian Encyclopedia; Parks Canada; USNI | Kept |
+| R3-15 | Shock felt in Cape Breton and PEI, ~200 km | Confirmed (approx.) | Wikipedia | Kept |
+| R3-16 | Imo thrown onto the Dartmouth shore | Confirmed | Wikipedia; NSA photograph | Reworded: "The blast and the wave threw the Imo up onto the far shore, at Dartmouth." |
+| R3-17 | 9:04 silence at Fort Needham; navy whistles | Confirmed | HRM; Global News | Kept |
+
+**Discrepancy noted, not changed:** Stella Maris losses — the script follows the Royal Canadian Navy page (19 of 24 killed, F12); Wikipedia gives 21 of 26. Keep the RCN figure; check against the inquiry record before picture lock.

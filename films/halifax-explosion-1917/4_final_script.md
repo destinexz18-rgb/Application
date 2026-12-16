@@ -97,7 +97,7 @@
 
 **[VO]** The Imo is two days late, and she is in a hurry. Several accounts say she entered the Narrows faster than the harbour's speed limit.
 
-**[VO]** Heading out, she meets an American steamer, the Clara, coming up on the wrong side. To pass her, the Imo moves over. Then she passes a tug towing two scows, and is pushed further still, toward Dartmouth. Who signalled what to whom, the accounts don't agree.
+**[VO]** Heading out, she meets an American steamer, the Clara, coming up on the wrong side. The two pilots agree to pass starboard to starboard, and that puts the Imo on the wrong side too. Then the Imo meets a tug in mid-channel, towing two scows, and is pushed further still, toward Dartmouth. Even now, the accounts don't agree on who signalled what to whom.
 
 **[TITLE]** RECONSTRUCTION · Sequence of passes: DISPUTED.
 
@@ -317,7 +317,7 @@
 
 **[PICTURE]** Nova Scotia Archives photograph: the Imo beached on the Dartmouth shore.
 
-**[VO]** The wave picked up the Imo and left her on the beach across the harbour.
+**[VO]** The blast and the wave threw the Imo up onto the far shore, at Dartmouth.
 
 **[VO]** Across Richmond and the North End, some three hundred and twenty-five acres were laid waste. On the Dartmouth side, the blast and the wave destroyed the Mi'kmaw settlement at Turtle Grove. Africville, the city's Black community, was damaged as well.
 
@@ -361,13 +361,13 @@
 
 **[SOUND]** A sudden rising murmur. Running feet.
 
-**[VO]** Then a new fear went through the streets. Word spread that the military magazine at Wellington Barracks was on fire, and that it would go up at any moment.
+**[VO]** Then, as the rescue was getting under way, a new fear went through the streets. Smoke and steam were seen rising from the military magazine at Wellington Barracks. Word spread that it was on fire, and that it would go up at any moment.
 
 **[PICTURE]** Archive photographs of people in the open with bundles and blankets; empty streets.
 
-**[VO]** People were told to run, to get away to open ground. They fled toward the woods to the west, carrying whoever they could. Behind them, the ones still trapped waited.
+**[VO]** Soldiers went from door to door, telling people to get to open ground: the Commons, Point Pleasant Park. Families fled their homes, carrying whoever they could. Behind them, the ones still trapped waited.
 
-**[VO]** The second explosion never came. But the scare cost the rescue time it did not have. [CHECK: timing and scale of the evacuation]
+**[VO]** The second explosion never came. A small fire beside the magazine had already been put out; what people saw was mostly steam. But it was around noon before the fear passed, and the rescue had lost hours it did not have.
 
 **[SOUND]** The murmur dies. Wind rises.
 
@@ -391,9 +391,9 @@
 
 **[PICTURE]** Photograph of Anne Liggins as a child (Nova Scotia Archives / family; rights to request). Then a period kitchen stove, close on the ashpan.
 
-**[VO]** Some were found in time. The day after the blast, a soldier walking through the ruins of Richmond heard a faint whimper from a burned-out house. Under the kitchen stove, sheltered by the ashpan, was a baby girl: Anne Liggins, not yet two. The warm ashes had kept her alive. Her mother and her four-year-old brother were dead.
+**[VO]** Some were found in time. The day after the blast, searchers in the ruins of Richmond heard a faint whimper from a burned-out house. Under the kitchen stove, sheltered by the ashpan, was a baby girl: Anne Liggins, not yet two. The warm ashes had kept her alive through the storm. Her mother and her four-year-old brother were dead.
 
-**[VO]** Halifax would call her Ashpan Annie. She lived to be ninety-four.
+**[VO]** Halifax would call her Ashpan Annie. She lived until 2010.
 
 **[PICTURE]** Exterior of Chebucto Road School.
 
@@ -441,7 +441,7 @@
 
 **[VO]** Eighty-eight pupils of the Richmond School were killed. Two died inside the building; the rest at home, or walking to school. [CHECK: a school nurse's report gives a lower figure]
 
-**[VO]** At the Protestant Orphanage, the matron, Mary Knaut, was with twenty-one children and her staff when the building came down. The counts differ, but more than twenty people died there, the great majority of them children.
+**[VO]** At the Protestant Orphanage, the matron, Mary Knaut, tried to gather the children in the basement. She thought it was an air raid. Then the building came down. About two dozen children died there, and three of the staff, Mary Knaut among them.
 
 **[PICTURE]** The Remembrance Book entries for the Orr family on screen (Nova Scotia Archives), names only.
 
@@ -531,7 +531,7 @@
 
 **[PICTURE]** The Hydrostone today: tree-lined boulevards, grey block houses. Then an archive photograph of the same streets under construction.
 
-**[VO]** On the slope where Richmond had stood, the planner Thomas Adams laid out a new neighbourhood for working families. The houses were built of concrete blocks made just across the harbour, in Eastern Passage. The blocks were sold as Hydrostone, and that is still the district's name. Today it is a National Historic Site.
+**[VO]** On the slope where Richmond had stood, the planner Thomas Adams laid out a new neighbourhood for working families. The houses were built of concrete blocks made just across the harbour, in Eastern Passage. The blocks were sold as Hydrostone, and that is still the district's name. Today it is a National Historic Site. Ashpan Annie lived most of her life there.
 
 **[SYNC: Halifax municipal archivist or local historian (interview to request)]** What the Hydrostone meant for the families who moved in, and what it still means in the North End.
 

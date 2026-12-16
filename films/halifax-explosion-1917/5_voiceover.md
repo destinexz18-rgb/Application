@@ -1,6 +1,6 @@
 # Nineteen Minutes — voice-over only
 
-*Narration text for recording. Block headings show where each part goes. About 2,960 words, c. 21 minutes of speech at 140 words a minute; the rest of the 30 minutes is pauses, sound, titles and testimony.*
+*Narration text for recording. Block headings show where each part goes. About 3,030 words, c. 22 minutes of speech at 140 words a minute; the rest of the 30 minutes is pauses, sound, titles and testimony.*
 
 ## Block 1. The Key (≈ 0:00–1:15)
 
@@ -48,7 +48,7 @@ The Narrows is the neck of the bottle: the tight passage between Halifax and Dar
 
 The Imo is two days late, and she is in a hurry. Several accounts say she entered the Narrows faster than the harbour's speed limit.
 
-Heading out, she meets an American steamer, the Clara, coming up on the wrong side. To pass her, the Imo moves over. Then she passes a tug towing two scows, and is pushed further still, toward Dartmouth. Who signalled what to whom, the accounts don't agree.
+Heading out, she meets an American steamer, the Clara, coming up on the wrong side. The two pilots agree to pass starboard to starboard, and that puts the Imo on the wrong side too. Then the Imo meets a tug in mid-channel, towing two scows, and is pushed further still, toward Dartmouth. Even now, the accounts don't agree on who signalled what to whom.
 
 The name of that tug was the Stella Maris. We'll meet her again.
 
@@ -152,7 +152,7 @@ A shock wave tore across both shores. Then the harbour itself rose and swept ove
 
 Part of her anchor and one of her guns came down kilometres away. The shock was felt as far as Cape Breton and Prince Edward Island, two hundred kilometres off.
 
-The wave picked up the Imo and left her on the beach across the harbour.
+The blast and the wave threw the Imo up onto the far shore, at Dartmouth.
 
 Across Richmond and the North End, some three hundred and twenty-five acres were laid waste. On the Dartmouth side, the blast and the wave destroyed the Mi'kmaw settlement at Turtle Grove. Africville, the city's Black community, was damaged as well.
 
@@ -170,11 +170,11 @@ Those who could still stand began to dig.
 
 The injured went wherever there was a roof. Camp Hill Hospital was so new it had no surgical equipment yet, and beds for a few hundred. By the end of that first day, it had taken in about fourteen hundred people.
 
-Then a new fear went through the streets. Word spread that the military magazine at Wellington Barracks was on fire, and that it would go up at any moment.
+Then, as the rescue was getting under way, a new fear went through the streets. Smoke and steam were seen rising from the military magazine at Wellington Barracks. Word spread that it was on fire, and that it would go up at any moment.
 
-People were told to run, to get away to open ground. They fled toward the woods to the west, carrying whoever they could. Behind them, the ones still trapped waited.
+Soldiers went from door to door, telling people to get to open ground: the Commons, Point Pleasant Park. Families fled their homes, carrying whoever they could. Behind them, the ones still trapped waited.
 
-The second explosion never came. But the scare cost the rescue time it did not have.
+The second explosion never came. A small fire beside the magazine had already been put out; what people saw was mostly steam. But it was around noon before the fear passed, and the rescue had lost hours it did not have.
 
 That was the first day. The next morning, the snow came.
 
@@ -184,9 +184,9 @@ It was a blizzard. Up to forty centimetres of snow, on a city where thousands no
 
 Under the ruins, there were still people alive. Some of them died of the cold, and the drifts slowed the search for them.
 
-Some were found in time. The day after the blast, a soldier walking through the ruins of Richmond heard a faint whimper from a burned-out house. Under the kitchen stove, sheltered by the ashpan, was a baby girl: Anne Liggins, not yet two. The warm ashes had kept her alive. Her mother and her four-year-old brother were dead.
+Some were found in time. The day after the blast, searchers in the ruins of Richmond heard a faint whimper from a burned-out house. Under the kitchen stove, sheltered by the ashpan, was a baby girl: Anne Liggins, not yet two. The warm ashes had kept her alive through the storm. Her mother and her four-year-old brother were dead.
 
-Halifax would call her Ashpan Annie. She lived to be ninety-four.
+Halifax would call her Ashpan Annie. She lived until 2010.
 
 The basement of Chebucto Road School became the morgue.
 
@@ -206,7 +206,7 @@ Roughly one in four of the dead was a child.
 
 Eighty-eight pupils of the Richmond School were killed. Two died inside the building; the rest at home, or walking to school.
 
-At the Protestant Orphanage, the matron, Mary Knaut, was with twenty-one children and her staff when the building came down. The counts differ, but more than twenty people died there, the great majority of them children.
+At the Protestant Orphanage, the matron, Mary Knaut, tried to gather the children in the basement. She thought it was an air raid. Then the building came down. About two dozen children died there, and three of the staff, Mary Knaut among them.
 
 Barbara Orr had lived through the blast. Her parents, Samuel and Annie, had not, and neither had several of her brothers and sisters. She went to live with her uncle.
 
@@ -256,7 +256,7 @@ Before we answer that, look at what Halifax built on the ruins.
 
 Donations poured in: nearly twenty-one million dollars. A relief commission took charge of the devastated district.
 
-On the slope where Richmond had stood, the planner Thomas Adams laid out a new neighbourhood for working families. The houses were built of concrete blocks made just across the harbour, in Eastern Passage. The blocks were sold as Hydrostone, and that is still the district's name. Today it is a National Historic Site.
+On the slope where Richmond had stood, the planner Thomas Adams laid out a new neighbourhood for working families. The houses were built of concrete blocks made just across the harbour, in Eastern Passage. The blocks were sold as Hydrostone, and that is still the district's name. Today it is a National Historic Site. Ashpan Annie lived most of her life there.
 
 And Barbara Orr, the girl who was thrown up Fort Needham?
 

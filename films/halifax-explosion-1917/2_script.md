@@ -113,7 +113,13 @@
 
 **[SOUND]** A ship's whistle. A second answers, at a different pitch. A third.
 
-**[VO]** What happens next is the most argued-about minute of the morning: whistle signals from both ships that seem to contradict each other, and that nobody has ever fully untangled. [F5]
+**[PICTURE]** Graphic: a simple whistle "dictionary" on screen. One short dash = KEEPING TO MY RIGHT. Two short dashes = TURNING TO MY LEFT. Three short dashes = ENGINES IN REVERSE.
+
+**[VO]** In 1917, ships in a harbour talked with their whistles. One short blast meant: I am keeping to my right. Two short blasts: I am turning to my left. Three: my engines are going astern. [F5]
+
+**[VO]** The Mont-Blanc gives one blast: this is my side of the channel, stay on yours. The Imo answers with two: she is not moving over. Mackey blows one blast again. Again the Imo answers with two. [F5]
+
+**[VO]** That is how the Mont-Blanc's side tells it. Her captain and pilot, the two men who could best have told the Imo's side, did not survive. Who blew what, when, and what each ship meant by it is the most argued-about minute of the morning. It has never been fully untangled. [F5][F5b]
 
 **[TITLE]** THE SIGNALS: DISPUTED. Who signalled what, and when, has never been settled. [F5]
 
@@ -121,7 +127,7 @@
 
 **[PICTURE]** Reconstruction: at the last moment the Mont-Blanc turns to port, toward mid-channel, across the Imo's bow; the Imo's bow swings round as she goes astern.
 
-**[VO]** At the last moment, Mackey swings the Mont-Blanc hard to port, trying to cut across the Imo's bow. On the Imo, the engines go full astern, and her bow swings round. It is too late either way. [F6]
+**[VO]** At the last moment, Mackey swings the Mont-Blanc hard to port, trying to cut across the Imo's bow. On the Imo, three blasts: engines full astern. Her bow swings round. But neither move comes in time: the ships are already too close to miss each other. [F6]
 
 **[SOUND]** Whistles cut. A dull, low impact, more of a groan than a crash.
 
@@ -483,7 +489,7 @@
 
 **[VO]** The real search for answers began with the Wreck Commissioner's Inquiry. It opened in December, while the city was still digging. [F31]
 
-**[VO]** Two of the people best placed to explain the Imo's course could not speak. Her captain and her pilot were dead. [F5][F5b]
+**[VO]** And the Imo's side, as we've seen, had lost its two key witnesses. [F5][F5b]
 
 **[TITLE]** 4 February 1918: the inquiry reports. Commissioner: Justice Arthur Drysdale. [F31]
 

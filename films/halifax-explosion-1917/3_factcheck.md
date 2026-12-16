@@ -353,3 +353,5 @@ Done directly (no subagent), by WebSearch only; no source page opened in full. V
 | R3-17 | 9:04 silence at Fort Needham; navy whistles | Confirmed | HRM; Global News | Kept |
 
 **Discrepancy noted, not changed:** Stella Maris losses — the script follows the Royal Canadian Navy page (19 of 24 killed, F12); Wikipedia gives 21 of 26. Keep the RCN figure; check against the inquiry record before picture lock.
+
+**Round 3 addendum — whistle signals (Block 3).** One short blast = keeping to my right (directing course to starboard); two = turning to my left; three = engines astern. Sequence as given by Wikipedia (Halifax Explosion; SS Mont-Blanc; SS Imo): Mont-Blanc one blast, Imo two; Mont-Blanc one again, Imo two again; Imo three blasts as she reversed. The Canadian Encyclopedia and USNI describe the signals as confused and contradictory; the LAC podcast describes Mackey claiming the water and the Imo refusing. The script presents the sequence as "how the Mont-Blanc's side tells it". Imo's captain and pilot were killed; most of her crew survived, so the script says she lost "her two key witnesses", not her whole account.

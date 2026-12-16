@@ -1,6 +1,6 @@
 # Nineteen Minutes — voice-over only
 
-*Narration text for recording. Block headings show where each part goes. About 3,090 words, c. 22 minutes of speech at 140 words a minute; the rest of the 30 minutes is pauses, sound, titles and testimony.*
+*Narration text for recording. Block headings show where each part goes. About 3,180 words, c. 23 minutes of speech at 140 words a minute; the rest of the 30 minutes is pauses, sound, titles and testimony.*
 
 ## Block 1. The Key (≈ 0:00–1:15)
 
@@ -56,9 +56,13 @@ The name of that tug was the Stella Maris. We'll meet her again.
 
 The Mont-Blanc comes in on the Dartmouth side. Up ahead, Mackey sees the Imo coming straight at him, in what he believes is his lane.
 
-What happens next is the most argued-about minute of the morning: whistle signals from both ships that seem to contradict each other, and that nobody has ever fully untangled.
+In 1917, ships in a harbour talked with their whistles. One short blast meant: I am keeping to my right. Two short blasts: I am turning to my left. Three: my engines are going astern.
 
-At the last moment, Mackey swings the Mont-Blanc hard to port, trying to cut across the Imo's bow. On the Imo, the engines go full astern, and her bow swings round. It is too late either way.
+The Mont-Blanc gives one blast: this is my side of the channel, stay on yours. The Imo answers with two: she is not moving over. Mackey blows one blast again. Again the Imo answers with two.
+
+That is how the Mont-Blanc's side tells it. Her captain and pilot, the two men who could best have told the Imo's side, did not survive. Who blew what, when, and what each ship meant by it is the most argued-about minute of the morning. It has never been fully untangled.
+
+At the last moment, Mackey swings the Mont-Blanc hard to port, trying to cut across the Imo's bow. On the Imo, three blasts: engines full astern. Her bow swings round. But neither move comes in time: the ships are already too close to miss each other.
 
 At about a quarter to nine (one naval history says 8:46) the Imo's bow cuts into the Mont-Blanc.
 
@@ -230,7 +234,7 @@ There were no saboteurs. No evidence of German spies in wartime Halifax has ever
 
 The real search for answers began with the Wreck Commissioner's Inquiry. It opened in December, while the city was still digging.
 
-Two of the people best placed to explain the Imo's course could not speak. Her captain and her pilot were dead.
+And the Imo's side, as we've seen, had lost its two key witnesses.
 
 On 4 February 1918, the inquiry judge delivered his findings. He put the blame on three men: the Mont-Blanc's captain, Le Médec; her pilot, Mackey; and the naval officer in charge of harbour traffic, Acting Commander Frederick Wyatt.
 

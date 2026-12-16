@@ -459,7 +459,7 @@
 
 **[PICTURE]** Back to the pre-1917 photograph from Block 5: the row of houses, every window catching the light. Hold.
 
-**[VO]** Remember the windows.
+**[VO]** Remember the faces at the windows?
 
 **[VO]** All those people who had pressed up to the glass to watch the fire were facing the blast when it came.
 

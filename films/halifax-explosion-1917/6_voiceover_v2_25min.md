@@ -242,7 +242,7 @@ At the Protestant Orphanage, the matron, Mary Knaut, thought it was an air raid,
 
 Barbara Orr had lived through the blast. Her parents, Samuel and Annie, had not, and neither had several of her brothers and sisters. She went to live with her uncle.
 
-Remember the windows.
+Remember the faces at the windows?
 
 All those people who had pressed up to the glass to watch the fire were facing the blast when it came.
 

@@ -21,6 +21,7 @@ A ~30-minute YouTube documentary script in English about the Halifax Explosion: 
 | `4_final_script.md` | Clean script without source references (only `[CHECK]` marks remain) |
 | `5_voiceover.md` | Voice-over text only, by block, for recording (after the dramaturgy pass) |
 | `5_voiceover_ru.md` | Russian working translation of the voice-over, for reading and approval |
+| `6_voiceover_v2_25min.md` | Version 2 (c. 25 min, from the channel's Google Doc) with native-speaker edits applied |
 
 ## Process
 Research → script → editor pass (3 architecture changes accepted) → fact-check round 1 (72 claims: 44 confirmed, 16 partly, 7 not confirmed, 5 wrong; 26 edits applied) → fact-check round 2 (no critical issues; 5 minor/significant edits applied).

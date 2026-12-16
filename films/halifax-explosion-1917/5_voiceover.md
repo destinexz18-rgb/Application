@@ -1,6 +1,6 @@
 # Nineteen Minutes — voice-over only
 
-*Narration text for recording. Block headings show where each part goes. About 2,220 words, c. 16 minutes of speech at 140 words a minute; the rest of the 20 minutes is pauses, sound, titles and testimony.*
+*Narration text for recording. Block headings show where each part goes. About 2,150 words, c. 15 minutes of speech at 140 words a minute; the rest of the 20 minutes is pauses, sound, titles and testimony.*
 
 ## Block 1. The Key (≈ 0:00–1:00)
 
@@ -8,11 +8,11 @@ This is the telegraph key a railway dispatcher named Vince Coleman worked at. Hi
 
 One December morning in 1917 he sat at a key like this, in a railway office by the harbour, and sent a message along the line. He did not survive the morning.
 
-No one kept an exact copy of what he sent. Historians still argue about whether it saved anyone.
+No one kept a copy of his words. Historians still argue about whether it saved anyone.
 
 He was one of a handful of people in Halifax who knew what was about to happen. Everyone else had nineteen minutes, and no idea that anything was counting down.
 
-When those minutes ran out, a whole district of the city was gone. Nearly two thousand people would die.
+When the time ran out, a whole district of the city was gone. Close to two thousand people would die.
 
 To understand those minutes, go back one night.
 
@@ -32,15 +32,15 @@ Mackey knows what she is carrying. The city doesn't.
 
 In her holds, about two thousand three hundred tons of picric acid, a military explosive. Hundreds of tons of TNT. Guncotton. And up on deck, barrels of benzol, a fuel that catches fire easily.
 
-A ship like this would normally fly a red flag. The Mont-Blanc flew none. From the outside, nothing about her said what was in her holds.
+A ship like this would normally fly a red flag. The Mont-Blanc flew none. From the outside, she looked like any other freighter.
 
-According to one account, Mackey had asked whether a cargo like this would get special protection in the harbour. None was arranged.
+According to one account, Mackey had asked whether such a cargo would get special protection. None was arranged.
 
 Just before eight the next morning, the Mont-Blanc's anchor comes up. Inside the harbour, the Imo is under way too. One ship coming in, one going out. Both heading for the same channel.
 
 ## Block 3. Contact (≈ 3:00–5:00)
 
-The Narrows is the neck of the bottle: the tight channel between Halifax and Dartmouth, leading up into Bedford Basin.
+The Narrows is the neck of the bottle: the tight passage between Halifax and Dartmouth, leading up into Bedford Basin.
 
 The Mont-Blanc comes in on the Dartmouth side. Up ahead, Mackey sees the Imo coming straight at him, in what he believes is his lane.
 
@@ -64,7 +64,7 @@ Every man aboard knows what is under his feet. The order comes: abandon ship.
 
 Two boats. They pull hard for the Dartmouth shore, away from the city.
 
-Francis Mackey is in one of those boats. He knows that cargo better than anyone in the harbour. In a few weeks, he will be the man the city blames for it.
+Francis Mackey is in one of those boats. In a few weeks, the city will blame him for all of it.
 
 As they row, they shout across the water to the other ships: she is going to explode. Nobody hears them. Accounts say the noise and confusion swallowed every word.
 
@@ -74,7 +74,7 @@ She grinds against the pier.
 
 Look at the map. The people who know what that ship carries are rowing away from it. The people who don't know are on the shore it's drifting toward.
 
-Was leaving the right call? Whether the captain, Aimé Le Médec, could have done more has been argued over ever since. The record can't settle it.
+Was leaving the right call? Whether the captain, Aimé Le Médec, could have done more has been debated ever since. The record can't settle it.
 
 They row on, not knowing if any distance is far enough.
 
@@ -82,7 +82,7 @@ And on the Halifax side, the shore was filling up.
 
 ## Block 5. The Watchers (≈ 7:00–9:30)
 
-Down at Pier 6, the fire jumps from the ship to the wharf. Now the pier is burning too.
+Down at Pier 6, the fire jumps from the ship to the wharf.
 
 Still burning.
 
@@ -92,7 +92,7 @@ Every window that faces the harbour has a face in it.
 
 Children on their way to school stop on the sidewalk and stare.
 
-One of them is Barbara Orr, fourteen, on her way to school. She watches the smoke.
+One of them is Barbara Orr, fourteen. She watches the smoke.
 
 Up the hill, in the railway office, Vince Coleman is at work. He doesn't know yet.
 
@@ -100,11 +100,9 @@ Still nobody knows.
 
 The fire department is called to a blaze on the waterfront. Chief Edward Condon and his deputy, William Brunt, drive down in the chief's car. Behind them comes the motor engine Patricia.
 
-Her crew run out their hoses a few metres from the burning ship.
+Her crew run out their hoses a few metres from her hull.
 
 They have been sent to a fire. Nobody has told them it is a bomb.
-
-From the boats, it looks like what it is. From the shore, it looks like a fire.
 
 Still burning. Still nobody knows.
 
@@ -112,15 +110,15 @@ Not everyone stays behind the glass. A few people go toward the ship.
 
 ## Block 6. The Ones Who Went Toward It (≈ 9:30–12:00)
 
-From the warship HMCS Niobe, acting boatswain Albert Mattison takes the ship's pinnace with a handful of volunteers and heads for the Mont-Blanc.
+From the warship HMCS Niobe, acting boatswain Albert Mattison takes the ship's pinnace with six volunteers and heads for the Mont-Blanc.
 
-On the tug Stella Maris, the master, Horatio Brannen, has his crew break out a ten-inch hawser, a towing line, to take the burning ship in tow.
+On the tug Stella Maris, the master, Horatio Brannen, has his crew break out a ten-inch hawser, a towing line, to take her in tow.
 
-In the whole port, only a handful of naval officers knew what the Mont-Blanc carried. What these crews had been told, the record doesn't say.
+In the whole port, only a few naval officers had been told about the cargo. Whether anyone warned these crews, no account says.
 
 Up from the piers, in the Richmond railway station, a warning reaches the dispatchers' office. By the museum's account, a sailor sent ashore by a naval officer brings it.
 
-Two men are on duty: dispatcher Vince Coleman and chief clerk William Lovett. Now they know what is burning down at Pier 6.
+Two men are on duty: dispatcher Vince Coleman and chief clerk William Lovett. Now they know what is lying against Pier 6.
 
 Coleman leaves.
 
@@ -144,7 +142,7 @@ A shock wave tore across both shores. Then the harbour itself rose and swept ove
 
 Part of her anchor and one of her guns came down kilometres away.
 
-Across Richmond and the North End, some three hundred and twenty-five acres were laid waste. Across the water, the blast and the wave destroyed the Mi'kmaw settlement at Turtle Grove. The Black community of Africville was hit too.
+Across Richmond and the North End, some three hundred and twenty-five acres were laid waste. On the Dartmouth side, the blast and the wave destroyed the Mi'kmaw settlement at Turtle Grove. Africville, the city's Black community, was damaged as well.
 
 Barbara Orr was thrown through the air, by some accounts about a third of a mile, up the slope of Fort Needham. She lived.
 
@@ -168,15 +166,15 @@ And somewhere in that storm, a train was coming toward Halifax. This time, no on
 
 It had left Boston at ten o'clock the night before: a relief expedition led by Abraham Ratshesky. The blizzard held it back. It reached Halifax on 8 December.
 
-But help did not reach everyone equally. Across the harbour, the Mi'kmaw settlement at Turtle Grove was never rebuilt. Nine bodies were recovered there. Mi'kmaw oral histories suggest far more died, and the official count is almost certainly too low. In Africville too, the relief that came was not the same.
+But help did not reach everyone equally. Turtle Grove was never rebuilt. Nine bodies were recovered there. Mi'kmaw oral histories suggest far more died, and the official count is almost certainly too low. In Africville too, the relief that came was not the same.
 
 ## Block 8b. The Windows (≈ 14:45–16:00)
 
 Nearly two thousand people died. About nine thousand were injured. More than a century later, the lists of the dead still don't agree.
 
-About a quarter of the dead were children.
+Roughly one in four of the dead was a child.
 
-Barbara Orr had survived her flight up Fort Needham. Her parents, Samuel and Annie, had not, and neither had several of her brothers and sisters. She went to live with her uncle.
+Barbara Orr had lived through the blast. Her parents, Samuel and Annie, had not, and neither had several of her brothers and sisters. She went to live with her uncle.
 
 Remember the windows.
 
@@ -184,7 +182,7 @@ All those people who had pressed up to the glass to watch the fire were facing t
 
 Twelve eye specialists treated five hundred and ninety-two patients with eye injuries, most of them from flying glass. Two hundred and forty-nine eyes had to be removed. Sixteen patients lost both.
 
-One of those surgeons, Dr George Cox of New Glasgow, removed seventy-five eyes in less than a week, operating on patient after patient under chloroform.
+Among them, Dr George Cox of New Glasgow removed seventy-five eyes within a week, operating on patient after patient under chloroform.
 
 A city that had lost this much wanted to know why. It started with the people who had known.
 
@@ -194,13 +192,13 @@ The Wreck Commissioner's Inquiry opened in December, while the city was still di
 
 Two of the people best placed to explain the Imo's course could not speak. Her captain and her pilot were dead.
 
-On 4 February 1918, the inquiry judge delivered his findings. He put the blame on three men: the Mont-Blanc's captain, Le Médec; her pilot, Mackey; and the naval officer who controlled traffic in the harbour, Acting Commander Frederick Wyatt.
+On 4 February 1918, the inquiry judge delivered his findings. He put the blame on three men: the Mont-Blanc's captain, Le Médec; her pilot, Mackey; and the naval officer in charge of harbour traffic, Acting Commander Frederick Wyatt.
 
 Two of them had been in those boats. Mackey and Le Médec were arrested on the same warrant and charged with manslaughter. Mackey was locked up. That March, a judge found no evidence against him and freed him on habeas corpus. Because the warrant was shared, the case against Le Médec fell with it.
 
 But walking free did not give Mackey his work back. It took him more than four years of struggle to get his pilot's licence restored.
 
-Only one of the three ever stood trial: Wyatt. On 17 April 1918, after a trial of less than a day, a jury acquitted him. His career did not survive. One historian argues the inquiry rushed to judgement, and that Wyatt was made a scapegoat for failures higher up.
+Only one of the three ever stood trial: Wyatt. On 17 April 1918, after a trial of less than a day, a jury acquitted him. His career never recovered. One historian argues the inquiry rushed to judgement, and that Wyatt was made a scapegoat for failures higher up.
 
 Meanwhile the shipowners took each other to court, and the blame kept moving.
 
@@ -208,7 +206,7 @@ In 1918, the first court blamed the Mont-Blanc alone.
 
 In 1919, Canada's Supreme Court split it down the middle: both ships, equally.
 
-In 1920, the highest court of the Empire, in London, agreed.
+In 1920, the final appeal in London upheld it.
 
 So the last word of the law was: both ships. But the ones arrested, jailed or put on trial were the men who had survived the morning and could be made to answer.
 
@@ -218,17 +216,17 @@ And the man who stayed at his key? What did that buy?
 
 This is the version most people know. *(Read slowly, plainly, under the typing:)* "Hold up the train. Ammunition ship afire in harbour making for Pier 6 and will explode. Guess this will be my last message. Good-bye boys."
 
-But the newspapers of the day printed it in slightly different forms, and other tellings are shorter. No authoritative copy of what he sent survives.
+But the newspapers of the day printed it in slightly different forms, and other tellings are shorter.
 
 Train Number 10 was stopped at Rockingham, a few miles up the line. Its conductor told a newspaper the train was running on time, and that the dispatcher there held it for fifteen minutes. Other accounts say it was running late anyway.
 
-Most historians doubt that Coleman's message alone is what saved it. But the other trains heading into Halifax that morning were stopped.
+Most who have studied it doubt that his message alone is what saved it. But the other trains heading into Halifax that morning were halted.
 
-And his message would have been heard at every station down the line to Truro. Before the day was out, relief trains were heading into the city.
+And on a railway wire, every station listens: his warning would have been heard all the way down the line to Truro. Before the day was out, relief trains were heading into the city.
 
 So could the people who knew have saved Halifax? No. Not with nineteen minutes, a ship with no flag, no way to warn a whole city at once, and a crowd drawn to the fire.
 
-The ones who left the ship lived. The ones who went toward her mostly died. And the one who stayed at his key may not have saved the train he was warning.
+The ones who left the ship lived. The ones who went toward her mostly died. And the one who stayed may not have saved the train at all.
 
 But he didn't know that. All he knew was that a train was coming.
 

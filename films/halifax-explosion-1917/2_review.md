@@ -242,3 +242,14 @@ To compensate, I trimmed the court lead-in in Block 9. The estimated total is no
 - "Under the ruins, there were still people alive. Some of them died of the cold" (F29)
 - Privy Council as "the highest court of the Empire"
 - Armstrong book title for the lower third — [CHECK]
+
+## Repetition pass
+
+Unintended repeats removed or reworded; deliberate refrains kept ("Still burning. / Still nobody knows.", the windows, "a train is coming", "went back").
+- "exact copy" / "no authoritative copy" / "exact words": now said once in Block 1 ("No one kept a copy of his words") and paid off only in the last line; the Block 10 middle repeat cut.
+- "a handful" (×3): Niobe's "six volunteers" (F11); "only a few naval officers had been told about the cargo".
+- Knowing the cargo (×8): Mackey's "knows that cargo better than anyone" cut (Block 2 already says it); "nothing about her said what was in her holds" → "she looked like any other freighter"; "Whether anyone warned these crews, no account says."
+- "burning" (×7 outside the refrain): pier line, "burning ship" (×2) and "what is burning down at Pier 6" reworded.
+- "From the boats… From the shore, it looks like a fire" cut: it repeated the Block 4 map contrast and the line before it.
+- "on her way to school" (×2), "Fort Needham" (×2), "did not survive" (career), "Turtle Grove… Mi'kmaw settlement" re-introduced in 8a, "Africville… too" (×2), "stopped" (×3), "stayed at his key" (×2), "argued" (×3), "the record" (×2), "court" (×5), "like this would" (×2), "across the water" (×2), "controlled traffic in the harbour" (×2), "less than a week / less than a day", "about a quarter to nine / about a quarter of the dead", "channel" (×2), "one of those" (×3), "those minutes" (×2).
+- New wording to check: "Roughly one in four of the dead was a child" (F24, "about a quarter"); "within a week" for Dr Cox (F28, four or five days); "every station listens" (F19 hedge kept: "would have been heard").

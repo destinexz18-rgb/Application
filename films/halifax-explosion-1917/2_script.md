@@ -23,13 +23,13 @@
 
 **[VO]** One December morning in 1917 he sat at a key like this, in a railway office by the harbour, and sent a message along the line. [F15][F16] He did not survive the morning. [F15]
 
-**[VO]** No one kept an exact copy of what he sent. [F17] Historians still argue about whether it saved anyone. [F18]
+**[VO]** No one kept a copy of his words. [F17] Historians still argue about whether it saved anyone. [F18]
 
 **[PICTURE]** Archive panorama of Halifax harbour, c. 1917: masts, smoke, rows of houses on the hill.
 
 **[VO]** He was one of a handful of people in Halifax who knew what was about to happen. [F9] Everyone else had nineteen minutes, and no idea that anything was counting down. [F1][F2]
 
-**[VO]** When those minutes ran out, a whole district of the city was gone. Nearly two thousand people would die. [F22][F23]
+**[VO]** When the time ran out, a whole district of the city was gone. Close to two thousand people would die. [F22][F23]
 
 **[TITLE]** NINETEEN MINUTES
 
@@ -71,9 +71,9 @@
 
 **[TITLE]** Picric acid c. 2,300 t · TNT 200 t (most cited) / 250 t / 500 t · guncotton · benzol. Sources disagree on exact tonnage. [F8]
 
-**[VO]** A ship like this would normally fly a red flag. The Mont-Blanc flew none. [F7] From the outside, nothing about her said what was in her holds. [F7]
+**[VO]** A ship like this would normally fly a red flag. The Mont-Blanc flew none. [F7] From the outside, she looked like any other freighter. [F7]
 
-**[VO]** According to one account, Mackey had asked whether a cargo like this would get special protection in the harbour. None was arranged. [F6]
+**[VO]** According to one account, Mackey had asked whether such a cargo would get special protection. None was arranged. [F6]
 
 **[PICTURE]** Map, dawn light. Both markers begin to move.
 
@@ -85,7 +85,7 @@
 
 **[PICTURE]** Top-down animated reconstruction of the Narrows. Halifax on the left, Dartmouth on the right. Two ship silhouettes. Lower-third: **RECONSTRUCTION**.
 
-**[VO]** The Narrows is the neck of the bottle: the tight channel between Halifax and Dartmouth, leading up into Bedford Basin.
+**[VO]** The Narrows is the neck of the bottle: the tight passage between Halifax and Dartmouth, leading up into Bedford Basin.
 
 **[VO]** The Mont-Blanc comes in on the Dartmouth side. Up ahead, Mackey sees the Imo coming straight at him, in what he believes is his lane. [F6]
 
@@ -137,7 +137,7 @@
 
 **[PICTURE]** Photograph of Francis Mackey. Slow push-in.
 
-**[VO]** Francis Mackey is in one of those boats. He knows that cargo better than anyone in the harbour. In a few weeks, he will be the man the city blames for it. [F3][F6][F31][F32]
+**[VO]** Francis Mackey is in one of those boats. In a few weeks, the city will blame him for all of it. [F3][F6][F31][F32]
 
 **[VO]** As they row, they shout across the water to the other ships: she is going to explode. [F9] Nobody hears them. Accounts say the noise and confusion swallowed every word. [F9]
 
@@ -153,7 +153,7 @@
 
 **[VO]** Look at the map. The people who know what that ship carries are rowing away from it. The people who don't know are on the shore it's drifting toward.
 
-**[VO]** Was leaving the right call? Whether the captain, Aimé Le Médec, could have done more has been argued over ever since. The record can't settle it.
+**[VO]** Was leaving the right call? Whether the captain, Aimé Le Médec, could have done more has been debated ever since. The record can't settle it.
 
 **[PICTURE]** Map: the two boats, small against the Dartmouth shore. Hold.
 
@@ -173,7 +173,7 @@
 
 **[SOUND]** Crackle of fire, louder than before. Timber.
 
-**[VO]** Down at Pier 6, the fire jumps from the ship to the wharf. Now the pier is burning too. [F14]
+**[VO]** Down at Pier 6, the fire jumps from the ship to the wharf. [F14]
 
 **[VO]** Still burning.
 
@@ -189,7 +189,7 @@
 
 **[PICTURE]** Photograph of Barbara Orr if available (otherwise a period photograph of a Richmond street, clearly captioned as illustrative).
 
-**[VO]** One of them is Barbara Orr, fourteen, on her way to school. She watches the smoke. [F21]
+**[VO]** One of them is Barbara Orr, fourteen. She watches the smoke. [F21]
 
 **[PICTURE]** Cut-away: the Richmond railway station on the slope above the piers. Then the brass key from Block 1, in shadow.
 
@@ -207,13 +207,11 @@
 
 **[VO]** The fire department is called to a blaze on the waterfront. [F13] Chief Edward Condon and his deputy, William Brunt, drive down in the chief's car. [F13] Behind them comes the motor engine Patricia. [F13]
 
-**[VO]** Her crew run out their hoses a few metres from the burning ship. [F13]
+**[VO]** Her crew run out their hoses a few metres from her hull. [F13]
 
 **[VO]** They have been sent to a fire. Nobody has told them it is a bomb. [F9][F13]
 
 **[PICTURE]** Map, wide: the burning ship against Pier 6; the crowds along the slope behind it. Far off, the two lifeboats on the Dartmouth shore.
-
-**[VO]** From the boats, it looks like what it is. From the shore, it looks like a fire.
 
 **[VO]** Still burning. Still nobody knows.
 
@@ -227,13 +225,13 @@
 
 **[PICTURE]** Photograph of HMCS Niobe. A small boat in the foreground of a harbour photograph.
 
-**[VO]** From the warship HMCS Niobe, acting boatswain Albert Mattison takes the ship's pinnace with a handful of volunteers and heads for the Mont-Blanc. [F11]
+**[VO]** From the warship HMCS Niobe, acting boatswain Albert Mattison takes the ship's pinnace with six volunteers and heads for the Mont-Blanc. [F11]
 
 **[PICTURE]** Photograph of the tug Stella Maris.
 
-**[VO]** On the tug Stella Maris, the master, Horatio Brannen, has his crew break out a ten-inch hawser, a towing line, to take the burning ship in tow. [F12]
+**[VO]** On the tug Stella Maris, the master, Horatio Brannen, has his crew break out a ten-inch hawser, a towing line, to take her in tow. [F12]
 
-**[VO]** In the whole port, only a handful of naval officers knew what the Mont-Blanc carried. [F9] What these crews had been told, the record doesn't say.
+**[VO]** In the whole port, only a few naval officers had been told about the cargo. [F9] Whether anyone warned these crews, no account says.
 
 **[SOUND]** Oars again, this time going the other way. A tug's engine. A hawser hitting a deck.
 
@@ -241,7 +239,7 @@
 
 **[VO]** Up from the piers, in the Richmond railway station, a warning reaches the dispatchers' office. [F15] By the museum's account, a sailor sent ashore by a naval officer brings it. [F15]
 
-**[VO]** Two men are on duty: dispatcher Vince Coleman and chief clerk William Lovett. [F15] Now they know what is burning down at Pier 6.
+**[VO]** Two men are on duty: dispatcher Vince Coleman and chief clerk William Lovett. [F15] Now they know what is lying against Pier 6.
 
 **[VO]** Coleman leaves. [F16]
 
@@ -301,7 +299,7 @@
 
 **[VO]** Part of her anchor and one of her guns came down kilometres away. [F26]
 
-**[VO]** Across Richmond and the North End, some three hundred and twenty-five acres were laid waste. [F22] Across the water, the blast and the wave destroyed the Mi'kmaw settlement at Turtle Grove. [F26] The Black community of Africville was hit too. [F26]
+**[VO]** Across Richmond and the North End, some three hundred and twenty-five acres were laid waste. [F22] On the Dartmouth side, the blast and the wave destroyed the Mi'kmaw settlement at Turtle Grove. [F26] Africville, the city's Black community, was damaged as well. [F26]
 
 **[SYNC: Frank Baker, Royal Navy sailor serving aboard HMCS Acadia. Lower third: "Frank Baker, Royal Navy, HMCS Acadia — diary, 6 Dec 1917". Diary of 6 December 1917, read by an actor]** One line from his entry for that day describing the blast as he saw it from the ship. Use only text taken word for word from the verified transcript. His diary is believed to be the only eyewitness account written on the day itself. [F25][CHECK]
 
@@ -359,7 +357,7 @@
 
 **[PICTURE]** The Dartmouth shore at Tufts Cove today; archive images of Africville.
 
-**[VO]** But help did not reach everyone equally. [F26] Across the harbour, the Mi'kmaw settlement at Turtle Grove was never rebuilt. Nine bodies were recovered there. Mi'kmaw oral histories suggest far more died, and the official count is almost certainly too low. [F26] In Africville too, the relief that came was not the same. [F26]
+**[VO]** But help did not reach everyone equally. [F26] Turtle Grove was never rebuilt. Nine bodies were recovered there. Mi'kmaw oral histories suggest far more died, and the official count is almost certainly too low. [F26] In Africville too, the relief that came was not the same. [F26]
 
 **[SYNC: Mi'kmaw historian or community representative (interview to request, in consultation with the community)]** What Turtle Grove was, what happened to its families, and why its dead are undercounted.
 
@@ -377,11 +375,11 @@
 
 **[VO]** Nearly two thousand people died. About nine thousand were injured. [F23] More than a century later, the lists of the dead still don't agree. [F23]
 
-**[VO]** About a quarter of the dead were children. [F24]
+**[VO]** Roughly one in four of the dead was a child. [F24]
 
 **[PICTURE]** The Remembrance Book entries for the Orr family on screen (Nova Scotia Archives), names only.
 
-**[VO]** Barbara Orr had survived her flight up Fort Needham. Her parents, Samuel and Annie, had not, and neither had several of her brothers and sisters. [F21] She went to live with her uncle. [F21]
+**[VO]** Barbara Orr had lived through the blast. Her parents, Samuel and Annie, had not, and neither had several of her brothers and sisters. [F21] She went to live with her uncle. [F21]
 
 **[PICTURE]** Back to the pre-1917 photograph from Block 5: the row of houses, every window catching the light. Hold.
 
@@ -393,7 +391,7 @@
 
 **[VO]** Twelve eye specialists treated five hundred and ninety-two patients with eye injuries, most of them from flying glass. [F27] Two hundred and forty-nine eyes had to be removed. Sixteen patients lost both. [F27]
 
-**[VO]** One of those surgeons, Dr George Cox of New Glasgow, removed seventy-five eyes in less than a week, operating on patient after patient under chloroform. [F28]
+**[VO]** Among them, Dr George Cox of New Glasgow removed seventy-five eyes within a week, operating on patient after patient under chloroform. [F28]
 
 **[PICTURE]** Back to the row of windows. Slow fade.
 
@@ -411,7 +409,7 @@
 
 **[TITLE]** 4 February 1918: the inquiry reports. Commissioner: Justice Arthur Drysdale. [F31]
 
-**[VO]** On 4 February 1918, the inquiry judge delivered his findings. He put the blame on three men: the Mont-Blanc's captain, Le Médec; her pilot, Mackey; and the naval officer who controlled traffic in the harbour, Acting Commander Frederick Wyatt. [F31][F35]
+**[VO]** On 4 February 1918, the inquiry judge delivered his findings. He put the blame on three men: the Mont-Blanc's captain, Le Médec; her pilot, Mackey; and the naval officer in charge of harbour traffic, Acting Commander Frederick Wyatt. [F31][F35]
 
 **[VO]** Two of them had been in those boats. [F9][F31] Mackey and Le Médec were arrested on the same warrant and charged with manslaughter. Mackey was locked up. [F32] That March, a judge found no evidence against him and freed him on habeas corpus. Because the warrant was shared, the case against Le Médec fell with it. [F32][FC1]
 
@@ -421,7 +419,7 @@
 
 **[SYNC: Janet Maybee, author of *Aftershock: The Halifax Explosion and the Persecution of Pilot Francis Mackey* (interview to request)]** What those years did to Mackey and his family: a man who survived the morning and spent years being treated as its cause.
 
-**[VO]** Only one of the three ever stood trial: Wyatt. On 17 April 1918, after a trial of less than a day, a jury acquitted him. His career did not survive. [F36][FC1] One historian argues the inquiry rushed to judgement, and that Wyatt was made a scapegoat for failures higher up. [F36]
+**[VO]** Only one of the three ever stood trial: Wyatt. On 17 April 1918, after a trial of less than a day, a jury acquitted him. His career never recovered. [F36][FC1] One historian argues the inquiry rushed to judgement, and that Wyatt was made a scapegoat for failures higher up. [F36]
 
 **[TITLE]** *(lower third)* Historian John Griffith Armstrong (UBC Press, 2002) [F36][CHECK: book title for the lower third]
 
@@ -439,7 +437,7 @@
 
 **[TITLE]** PRIVY COUNCIL, LONDON, MARCH 1920: UPHELD. [F34]
 
-**[VO]** In 1920, the highest court of the Empire, in London, agreed. [F34]
+**[VO]** In 1920, the final appeal in London upheld it. [F34]
 
 **[VO]** So the last word of the law was: both ships. [F34] But the ones arrested, jailed or put on trial were the men who had survived the morning and could be made to answer. [F31][F32][F36]
 
@@ -461,7 +459,7 @@
 
 **[SOUND]** The typing stops. Two seconds of silence.
 
-**[VO]** But the newspapers of the day printed it in slightly different forms, and other tellings are shorter. No authoritative copy of what he sent survives. [F17]
+**[VO]** But the newspapers of the day printed it in slightly different forms, and other tellings are shorter. [F17]
 
 **[TITLE]** THE RECORD
 
@@ -469,15 +467,15 @@
 
 **[TITLE]** TRAIN No. 10: "ON TIME" (conductor) / "LATE" (other accounts). DISPUTED. [F18][FC5]
 
-**[VO]** Most historians doubt that Coleman's message alone is what saved it. But the other trains heading into Halifax that morning were stopped. [F18][FC6]
+**[VO]** Most who have studied it doubt that his message alone is what saved it. But the other trains heading into Halifax that morning were halted. [F18][FC6]
 
-**[VO]** And his message would have been heard at every station down the line to Truro. [F19] Before the day was out, relief trains were heading into the city. [F19][FC17]
+**[VO]** And on a railway wire, every station listens: his warning would have been heard all the way down the line to Truro. [F19] Before the day was out, relief trains were heading into the city. [F19][FC17]
 
 **[PICTURE]** Aerial of today's North End and the Narrows; the Fort Needham memorial.
 
 **[VO]** So could the people who knew have saved Halifax? No. Not with nineteen minutes, a ship with no flag, no way to warn a whole city at once, and a crowd drawn to the fire. [F1][F2][F7][F20]
 
-**[VO]** The ones who left the ship lived. [F10] The ones who went toward her mostly died. [F11][F12][F13] And the one who stayed at his key may not have saved the train he was warning. [F18]
+**[VO]** The ones who left the ship lived. [F10] The ones who went toward her mostly died. [F11][F12][F13] And the one who stayed may not have saved the train at all. [F18]
 
 **[VO]** But he didn't know that. All he knew was that a train was coming. [F15][F16]
 

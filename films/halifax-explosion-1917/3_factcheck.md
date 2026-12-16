@@ -383,3 +383,9 @@ Done directly (no subagent), by WebSearch only; no source page opened in full. V
 | # | Claim | Verdict | Source | Action |
 |---|---|---|---|---|
 | R3-23 | "The Imo is two days late" | Only one source says two days (R3-3); the well-supported delay is one night (cleared on 5 Dec, coal late, nets closed) — see row 25 | Wikipedia, SS Imo; Canadian Encyclopedia | Changed to "has already lost a day", in line with Block 2 |
+
+### Round 3 addendum — Mont-Blanc crew (R3-24)
+
+| # | Claim | Verdict | Source (search summaries only) | Action |
+|---|---|---|---|---|
+| R3-24 | Whole crew (about 40) abandoned ship in two boats; all survived but one, Yves Quéguiner, 22, died 6 Dec, buried Dartmouth | Confirmed in outline. Crew 40–41 (a 1917 paper says 41). The one death is in the NS Archives Remembrance Book; "gunner" not confirmed, so "sailor" used | [NS Archives](https://archives.novascotia.ca/remembrance/list/?ID=1333); [Maritime Museum](https://maritimemuseum.novascotia.ca/node/123); [Canadian War Museum](https://warmuseum.ca/?p=16125) | Block 4: crew size and "no one stays aboard" added; Block 7: "gunner" → "sailor, twenty-two"; Block 9: link to the boats made explicit |

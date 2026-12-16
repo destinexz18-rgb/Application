@@ -90,7 +90,7 @@ But aboard the Mont-Blanc, no one needed a judge to tell them what that smoke me
 
 Every man aboard knows what he is standing on: thousands of tons of explosives. The order comes: abandon ship.
 
-Two boats. They pull hard for the Dartmouth shore, away from the city.
+The whole crew, about forty men, climbs into two boats. No one stays aboard. They pull hard for the Dartmouth shore, away from the city.
 
 Francis Mackey is in one of those boats. Within two months, the city will blame him for all of it.
 
@@ -186,7 +186,7 @@ The crew of Niobe's pinnace: all killed. On the Stella Maris: nineteen of twenty
 
 Billy Wells, the driver of the Patricia, survived.
 
-And on the Dartmouth shore, the men who had left the Mont-Blanc were alive. All of them but one, a young gunner who died of his injuries that day.
+And on the Dartmouth shore, the men who had left the Mont-Blanc were alive. All of them but one: a young sailor, twenty-two years old, who died of his injuries that day.
 
 ## Block 7b. The First Day
 
@@ -268,7 +268,7 @@ Two of the people best placed to explain the Imo's course could not speak. Her c
 
 On 4 February 1918, the inquiry judge delivered his findings. He put the blame on three men: the Mont-Blanc's captain, Le Médec; her pilot, Mackey; and the naval officer in charge of harbour traffic, Acting Commander Frederick Wyatt.
 
-Two of them had been in those boats. Mackey and Le Médec were arrested on the same warrant and charged with manslaughter. Mackey was locked up. That March, a judge ruled there was no evidence against him and ordered his release. Because the warrant was shared, the case against Le Médec fell with it.
+Two of the three, Le Médec and Mackey, were the men in those boats, rowing away from the burning ship. Mackey and Le Médec were arrested on the same warrant and charged with manslaughter. Mackey was locked up. That March, a judge ruled there was no evidence against him and ordered his release. Because the warrant was shared, the case against Le Médec fell with it.
 
 But walking free did not give Mackey his work back. It took him more than four years of struggle to get his pilot's licence restored.
 

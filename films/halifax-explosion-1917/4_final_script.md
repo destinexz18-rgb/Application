@@ -161,7 +161,7 @@
 
 **[PICTURE]** Animated: two small boats leave the burning ship and head for the Dartmouth shore.
 
-**[VO]** Two boats. They pull hard for the Dartmouth shore, away from the city.
+**[VO]** The whole crew, about forty men, climbs into two boats. No one stays aboard. They pull hard for the Dartmouth shore, away from the city.
 
 **[PICTURE]** Photograph of Francis Mackey. Slow push-in.
 
@@ -345,7 +345,7 @@
 
 **[PICTURE]** Map: the Dartmouth shore, where the two lifeboats landed.
 
-**[VO]** And on the Dartmouth shore, the men who had left the Mont-Blanc were alive. All of them but one, a young gunner who died of his injuries that day.
+**[VO]** And on the Dartmouth shore, the men who had left the Mont-Blanc were alive. All of them but one: a young sailor, twenty-two years old, who died of his injuries that day.
 
 **[TITLE]** *(flash-forward, 2 seconds, no narration, a dull stamp sound)* WARRANT: MANSLAUGHTER
 
@@ -493,7 +493,7 @@
 
 **[VO]** On 4 February 1918, the inquiry judge delivered his findings. He put the blame on three men: the Mont-Blanc's captain, Le Médec; her pilot, Mackey; and the naval officer in charge of harbour traffic, Acting Commander Frederick Wyatt.
 
-**[VO]** Two of them had been in those boats. Mackey and Le Médec were arrested on the same warrant and charged with manslaughter. Mackey was locked up. That March, a judge ruled there was no evidence against him and ordered his release. Because the warrant was shared, the case against Le Médec fell with it.
+**[VO]** Two of the three, Le Médec and Mackey, were the men in those boats, rowing away from the burning ship. Mackey and Le Médec were arrested on the same warrant and charged with manslaughter. Mackey was locked up. That March, a judge ruled there was no evidence against him and ordered his release. Because the warrant was shared, the case against Le Médec fell with it.
 
 **[PICTURE]** Photograph of Francis Mackey (via Mackey family / Library and Archives Canada; rights to request).
 

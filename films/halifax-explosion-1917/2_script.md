@@ -1,0 +1,438 @@
+# Nineteen Minutes
+
+*Halifax, 6 December 1917. Working script. Running time c. 20:00.*
+
+> **Production notes (not for broadcast)**
+> - **The clock.** A small on-screen clock sits bottom-right from Block 3 to Block 7. Only two moments are pinned to the minute: the collision, shown as **"c. 8:45"** (one source gives 8:46, F1), and the detonation, **9:04:35** (F2). Between them the clock runs as a graphic, with no time stamped on any event. Train No. 10's **8:55** is a timetable time, not an event time (F15). Do not stamp minutes on the abandonment, the pier fire or Coleman's message: they are not documented.
+> - **Labels.** Where sources disagree, the picture says so with two lower-third tags: **THE RECORD** and **DISPUTED** / **THE VERSION MOST OFTEN QUOTED**.
+> - **Ethics.** No reconstructed fireball "money shot", no gore, no staged injuries. Show scale through objects, distance and empty streets. Eye-injury figures are given as numbers over neutral images (hospital exteriors, instruments in cases, the CNIB archive), never as wounds.
+> - **Marks.** `[F…]` = fact in the dossier (`1_story.md`). `[FC…]` = fact confirmed or corrected in the fact-check (`3_factcheck.md`, verification table row number), for points the dossier didn't hold. `[CHECK]` = a quotation to verify word for word, or a claim that the dossier does not fully support. It must be confirmed or cut before picture lock.
+> - **SYNC** = archive voice or an interview still to be recorded. Where there is no transcript, the line describes what the speaker should cover. It is **not** a quotation.
+
+---
+
+## Block 1. The Key (≈ 0:00–1:00)
+
+**[PICTURE]** Black. Out of the dark, an extreme close-up: the worn brass lever of a telegraph key in a museum case. Shallow focus. Nothing else.
+
+**[SOUND]** One clock tick. Silence. Another tick. Under it, very faint, a few irregular Morse clicks. They don't decode.
+
+**[VO]** This is the telegraph key a railway dispatcher named Vince Coleman worked at. His family kept it for decades. [F19]
+
+**[PICTURE]** Archive portrait of Coleman. Slow push-in on his eyes.
+
+**[VO]** One December morning in 1917 he sat at a key like this, in a railway office by the harbour, and sent a message along the line. [F15][F16] He did not survive the morning. [F15]
+
+**[VO]** No one kept an exact copy of what he sent. [F17] Historians still argue about whether it saved anyone. [F18]
+
+**[PICTURE]** Archive panorama of Halifax harbour, c. 1917: masts, smoke, rows of houses on the hill.
+
+**[VO]** He was one of a handful of people in Halifax who knew what was about to happen. [F9] Everyone else had nineteen minutes, and no idea that anything was counting down. [F1][F2]
+
+**[TITLE]** NINETEEN MINUTES
+
+**[TITLE]** Halifax, Nova Scotia. 6 December 1917.
+
+**[SOUND]** The clock hands spin backward. A ship's bell.
+
+**[VO]** To understand those minutes, go back one night.
+
+---
+
+## Block 2. The Night of the Nets (≈ 1:00–3:00)
+
+**[PICTURE]** Animated harbour map at dusk: the open Atlantic, the harbour approaches, the Narrows, Bedford Basin. A dotted line of anti-submarine nets draws itself across the approaches and **closes**.
+
+**[SOUND]** A heavy chain running out. Wind.
+
+**[VO]** Every evening, Halifax locked its front door. [F4]
+
+**[VO]** This is a port at war. The British Admiralty sets the rules for the convoys; Canadian naval officers control the traffic in the harbour. [F7] Steel nets hang across the approaches to keep out U-boats, and the gates in them open only by day. [F4]
+
+**[TITLE]** 5 December 1917. Evening.
+
+**[PICTURE]** Photograph of the SS Imo. Map: a marker inside the nets.
+
+**[VO]** On the evening of 5 December, two ships end up on the wrong side of that rule.
+
+**[VO]** Inside the harbour is the Imo, a Norwegian ship chartered for Belgian relief, heading out empty to load in New York. [F4] She is meant to leave, but her coal arrives late. By the time she is ready, the gates are shut. She waits for morning. [F4]
+
+**[PICTURE]** Photograph of the Mont-Blanc. Map: a second marker outside the nets.
+
+**[VO]** Outside the nets is the French freighter Mont-Blanc. [F34] She has come too late to be let in, so she anchors for the night. [F4] A Halifax harbour pilot, Francis Mackey, sleeps aboard. [F3]
+
+**[PICTURE]** Slow pan along the Mont-Blanc's hull in the photograph. Cut to an animated cutaway of her holds: shapes, not explosions.
+
+**[VO]** Mackey knows what she is carrying. The city doesn't.
+
+**[VO]** In her holds, about two thousand three hundred tons of picric acid, a military explosive. [F8] Hundreds of tons of TNT. Exactly how many depends on whose ledger you read. [F8] Guncotton. And up on deck, barrels of benzol, a fuel that catches fire easily. [F8]
+
+**[TITLE]** Picric acid c. 2,300 t · TNT 200 t (most cited) / 250 t / 500 t · guncotton · benzol. Sources disagree on exact tonnage. [F8]
+
+**[VO]** A ship like this would normally fly a red flag. The Mont-Blanc flew none. [F7] From the outside, nothing about her said what was in her holds. [F7]
+
+**[VO]** According to one account, Mackey had asked whether a cargo like this would get special protection in the harbour. None was arranged. [F6]
+
+**[PICTURE]** Map, dawn light. Both markers begin to move.
+
+**[VO]** Just before eight the next morning, the Mont-Blanc's anchor comes up. [F3] Inside the harbour, the Imo is under way too. [F4] One ship coming in, one going out. Both heading for the same channel.
+
+---
+
+## Block 3. Contact (≈ 3:00–5:00)
+
+**[PICTURE]** Top-down animated reconstruction of the Narrows. Halifax on the left, Dartmouth on the right. Two ship silhouettes. Lower-third: **RECONSTRUCTION**.
+
+**[VO]** The Narrows is the neck of the bottle: the tight channel between Halifax and Dartmouth, leading up into Bedford Basin.
+
+**[VO]** The Mont-Blanc comes in on the Dartmouth side. Up ahead, Mackey sees the Imo coming straight at him, in what he believes is his lane. [F6]
+
+**[SOUND]** A ship's whistle. A second answers, at a different pitch. A third.
+
+**[VO]** What happens next is the most argued-about minute of the morning: whistle signals from both ships that seem to contradict each other, and that nobody has ever fully untangled. [F5]
+
+**[TITLE]** THE SIGNALS: DISPUTED. Who signalled what, and when, has never been settled. [F5]
+
+**[SYNC: maritime historian (e.g. Maritime Museum of the Atlantic curator), interview to be recorded]** Explains in plain terms why the whistle sequence matters and why the two ships' accounts can't both be right. Makes clear that the Imo's side of the story is partly missing.
+
+**[PICTURE]** Reconstruction: at the last moment the Mont-Blanc turns to port, toward mid-channel, across the Imo's bow; the Imo's bow swings round as she goes astern.
+
+**[VO]** At the last moment, Mackey swings the Mont-Blanc hard to port, trying to cut across the Imo's bow. On the Imo, the engines go full astern, and her bow swings round. It is too late either way. [F6]
+
+**[SOUND]** Whistles cut. A dull, low impact, more of a groan than a crash.
+
+**[TITLE]** c. 8:45 a.m. [F1]
+
+**[VO]** At about a quarter to nine (one naval history says 8:46) the Imo's bow cuts into the Mont-Blanc. [F1]
+
+**[VO]** The blow itself is not what matters. What matters is what it breaks.
+
+**[PICTURE]** Reconstruction, close: barrels on a deck, splitting. Then the photograph of the Mont-Blanc again, still.
+
+**[VO]** Benzol barrels on deck split open. Sparks catch the fumes. Fire. [F8]
+
+**[PICTURE]** Archive photograph of smoke rising over the harbour (from later that morning or a similar view, labelled accordingly).
+
+**[TITLE]** *(flash-forward, 4 seconds, typewriter font)* WRECK COMMISSIONER'S INQUIRY, HALIFAX, DECEMBER 1917 [F31]
+
+**[VO]** Before the month was out, every one of those whistle blasts would be picked apart in a courtroom. [F31]
+
+**[SOUND]** Back to the harbour: crackle of fire, gulls.
+
+**[VO]** Aboard the Mont-Blanc, nobody needed a courtroom to read that smoke.
+
+---
+
+## Block 4. The Ones Who Knew Leave (≈ 5:00–7:00)
+
+**[PICTURE]** Map: the Mont-Blanc marker now glowing orange. On-screen clock running, no time stamped.
+
+**[VO]** Every man aboard knows what is under his feet. The order comes: abandon ship. [F9]
+
+**[PICTURE]** Animated: two small boats leave the burning ship and head for the Dartmouth shore.
+
+**[VO]** Two boats. They pull hard for the Dartmouth shore, away from the city. [F9]
+
+**[VO]** As they row, they shout across the water to the other ships: she is going to explode. [F9] Nobody hears them. Accounts say the noise and confusion swallowed every word. [F9]
+
+**[SOUND]** Oars. Ragged shouting, far off, drowned in harbour noise.
+
+**[PICTURE]** Map: the empty, burning Mont-Blanc slowly turns and drifts toward the Halifax side.
+
+**[VO]** Behind them, there is no one left at the helm. Burning, the Mont-Blanc drifts across the Narrows, toward Richmond, Halifax's North End, and a wharf called Pier 6. [F14]
+
+**[VO]** She grinds against the pier. The pier catches fire. [F14]
+
+**[PICTURE]** Map, wide. Two arrows: the boats moving east, away. The crowd marker on the Halifax shore, still.
+
+**[VO]** Look at the map. The people who know what that ship carries are rowing away from it. The people who don't know are on the shore it's drifting toward.
+
+**[VO]** Was leaving the right call? The crew believed she could blow at any second. Whether the captain, Aimé Le Médec, could have done more has been argued over ever since. The record we have can't settle it, and this film won't pretend to.
+
+**[PICTURE]** Map: the two boats, small against the Dartmouth shore. Hold.
+
+**[VO]** They row on, not knowing if any distance is far enough.
+
+**[SOUND]** Oars fade. Distant voices rise: people, not sailors.
+
+**[VO]** And on the Halifax side, the shore was filling up.
+
+---
+
+## Block 5. The Watchers (≈ 7:00–9:30)
+
+**[PICTURE]** Archive photographs of Richmond before December 1917: streets running down toward the docks, wooden houses, a church spire, a school.
+
+**[VO]** A ship on fire in the harbour is a show. [F20]
+
+**[VO]** People hurry down toward the waterfront to see. [F20] In schools, in factories, in kitchens, they press up to the windows. [F20]
+
+**[PICTURE]** Slow push-in on a pre-1917 photograph of a row of houses: every window catching the light.
+
+**[VO]** Every window that faces the harbour has a face in it.
+
+**[VO]** Children on their way to school stop on the sidewalk and stare. [F20]
+
+**[PICTURE]** Photograph of Barbara Orr if available (otherwise a period photograph of a Richmond street, clearly captioned as illustrative).
+
+**[VO]** One of them is Barbara Orr, fourteen, on her way to school. She watches the smoke. [F21]
+
+**[SYNC: survivor, archival oral history (Nova Scotia Archives personal narratives, the 1978 CJCH tapes, or the Dartmouth Heritage Museum collection, e.g. Mabel Ardley, then eight, at Greenvale School)]** A passage of 30–45 seconds in which the speaker remembers seeing the burning ship and what it felt like to watch. Choose the passage from the licensed recording. Do not rewrite it into a quotation. [F39][CHECK]
+
+**[SOUND]** A fire bell, then an engine. Period motor sound.
+
+**[PICTURE]** Photograph of the fire engine Patricia; photograph of Chief Edward Condon.
+
+**[VO]** The fire department is called to a blaze on the waterfront. [F13] Chief Edward Condon and his deputy, William Brunt, drive down in the chief's car. [F13] Behind them comes the motor engine Patricia. [F13]
+
+**[VO]** Her crew run out their hoses a few metres from the burning ship. [F13]
+
+**[VO]** They have been sent to a fire. Nobody has told them it is a bomb. [F9][F13]
+
+**[PICTURE]** Map, wide: the burning ship against Pier 6; the crowds along the slope behind it. Far off, the two lifeboats on the Dartmouth shore.
+
+**[VO]** From the boats, it looks like what it is. From the shore, it looks like a fire.
+
+**[SOUND]** The crowd murmur drops away to a single sound: the tick of the clock.
+
+**[VO]** Not everyone stays behind the glass. A few people go toward the ship.
+
+---
+
+## Block 6. The Ones Who Went Toward It (≈ 9:30–12:00)
+
+**[PICTURE]** Photograph of HMCS Niobe. A small boat in the foreground of a harbour photograph.
+
+**[VO]** From the warship HMCS Niobe, acting boatswain Albert Mattison takes the ship's pinnace with a handful of volunteers and heads for the Mont-Blanc. [F11]
+
+**[PICTURE]** Photograph of the tug Stella Maris.
+
+**[VO]** On the tug Stella Maris, the master, Horatio Brannen, has his crew break out a ten-inch hawser, a towing line, to take the burning ship in tow. [F12]
+
+**[VO]** How much did these crews know? In the whole port, only a handful of naval officers had learned what the Mont-Blanc carried. [F9] What the men in these boats had been told, the record doesn't say.
+
+**[SOUND]** Oars again, this time going the other way. A tug's engine. A hawser hitting a deck.
+
+**[PICTURE]** Photograph of the Richmond railway station and yard, on the slope above the piers. Map: the station a short distance from Pier 6.
+
+**[VO]** Up from the piers, in the Richmond railway station, a warning reaches the dispatchers' office. [F15] By the museum's account, a sailor sent ashore by a naval officer brings it. [F15]
+
+**[VO]** Two men are on duty: dispatcher Vince Coleman and chief clerk William Lovett. [F15] Now they know what is burning down at Pier 6.
+
+**[VO]** Coleman leaves. And then he turns back. [F16]
+
+**[PICTURE]** Back to the brass key from Block 1, same framing, same light.
+
+**[VO]** Because a train is coming. Number 10, the overnight from Saint John, New Brunswick. About three hundred people aboard. [F15]
+
+**[TITLE]** TRAIN No. 10: DUE AT RICHMOND 8:55 A.M. [F15]
+
+**[VO]** He sits back down at the key and sends a message up the line, telling the incoming train to stay away. [F16][F17]
+
+**[SOUND]** Morse clicks: abstract, rhythmic, not decoded into words.
+
+**[VO]** What he actually said, we'll come back to.
+
+**[SYNC: Richard MacMichael, Maritime Museum of the Atlantic (interview to request), or another railway historian]** What we know about Coleman's last minutes and what we don't: who warned him, that he left and came back, and that no authoritative copy of his message survives, only the slightly different versions printed in newspapers afterwards. [F15–F17]
+
+**[PICTURE]** Quick sequence of four stills, each held for one beat: the pinnace; the Stella Maris; the Patricia; the key.
+
+**[VO]** A boat crew. A tug. A fire crew. A man at a telegraph key. Every one of them going toward the danger, or refusing to leave it.
+
+**[PICTURE]** The clock graphic fills the screen. The second hand sweeps up toward 9:04:35.
+
+**[SOUND]** Everything (fire, oars, Morse, crowd) thins out, layer by layer, until only the tick is left. Then the tick stops.
+
+---
+
+## Block 7. 9:04:35 (≈ 12:00–13:30)
+
+**[PICTURE]** Black. Three full seconds.
+
+**[TITLE]** 9:04:35 [F2]
+
+**[PICTURE]** Hard cut to white. Then, slowly, the famous archive panorama of the flattened North End: no movement, no sound.
+
+**[SOUND]** No explosion effect. A low, long drone fades in under the silence.
+
+**[VO]** At four minutes and thirty-five seconds past nine, the Mont-Blanc exploded. [F2]
+
+**[TITLE]** c. 2.9 kilotons TNT equivalent (Parks Canada estimate). Largest man-made explosion before nuclear weapons (Guinness World Records). [F37]
+
+**[PICTURE]** Map: a ring expanding from Pier 6 over both shores. Then a second, slower ring of water.
+
+**[VO]** A shock wave tore across both shores. Then the harbour itself rose and swept over them. [F26]
+
+**[PICTURE]** Photograph of the Mont-Blanc's anchor shaft where it landed (the anchor monument).
+
+**[VO]** Part of her anchor and one of her guns came down kilometres away. [F26]
+
+**[VO]** Across Richmond and the North End, some three hundred and twenty-five acres were laid waste. [F22] Across the water, the blast and the wave destroyed the Mi'kmaw settlement at Turtle Grove. [F26] The Black community of Africville was hit too. [F26]
+
+**[SYNC: Frank Baker, Royal Navy sailor serving aboard HMCS Acadia. Lower third: "Frank Baker, Royal Navy, HMCS Acadia — diary, 6 Dec 1917". Diary of 6 December 1917, read by an actor]** One line from his entry for that day describing the blast as he saw it from the ship. Use only text taken word for word from the verified transcript. His diary is believed to be the only eyewitness account written on the day itself. [F25][CHECK]
+
+**[PICTURE]** Photographs of the slope of Fort Needham.
+
+**[VO]** Barbara Orr was thrown through the air, by some accounts about a third of a mile, up the slope of Fort Needham. [F21] She lived.
+
+**[PICTURE]** Names appear one at a time on black, in plain type, each with a still photograph if one exists.
+
+**[VO]** The crew of Niobe's pinnace: all killed. [F11] On the Stella Maris: nineteen of twenty-four. [F12] Chief Condon. Deputy Chief Brunt. [F13] William Lovett. Vince Coleman. [F15]
+
+**[VO]** Billy Wells, the driver of the Patricia, survived. [F13]
+
+**[PICTURE]** Map: the Dartmouth shore, where the two lifeboats landed.
+
+**[VO]** And on the Dartmouth shore, the men who had left the Mont-Blanc were alive. All of them but one, a young gunner who died of his injuries that day. [F10]
+
+**[TITLE]** *(flash-forward, 2 seconds, no narration, a dull stamp sound)* WARRANT: MANSLAUGHTER [F32]
+
+**[SOUND]** Drone fades. Wind.
+
+**[VO]** That was the first disaster. The next morning, the snow came. [F29]
+
+---
+
+## Block 8a. The Snow (≈ 13:30–14:45)
+
+*YouTube chapter: 13:30 "The Snow"*
+
+**[PICTURE]** Archive photographs of snow over the ruins: chimneys standing alone, a sled loaded with blankets.
+
+**[SOUND]** Blizzard wind, steady and cold.
+
+**[TITLE]** 7 December 1917 [F29]
+
+**[VO]** It was a blizzard. Up to forty centimetres of snow, on a city where thousands no longer had a roof, or a window. [F29] People still trapped in the wreckage died of the cold, and the drifts slowed the search for them. [F29]
+
+**[PICTURE]** Exterior of Chebucto Road School.
+
+**[VO]** The basement of Chebucto Road School became the morgue. [F39b] On 17 December, Halifax held a public funeral for the dead that nobody could name. [F39b]
+
+**[PICTURE]** Archive photograph of the Boston relief train or relief workers arriving in Halifax; the Ratshesky report cover.
+
+**[VO]** That first night, another train set out for Halifax. At ten o'clock, a relief expedition led by Abraham Ratshesky left Boston. The blizzard held it up; it reached Halifax on 8 December. [F30]
+
+**[VO]** The next year, Halifax sent Boston a Christmas tree. Since 1971, Nova Scotia has sent one every year. [F30]
+
+**[PICTURE]** The Dartmouth shore at Tufts Cove today; archive images of Africville.
+
+**[VO]** But help did not reach everyone equally. [F26] Turtle Grove was never rebuilt. Nine bodies were recovered there. Mi'kmaw oral histories suggest far more died, and the official count is almost certainly too low. [F26] In Africville too, the relief that came was not the same. [F26]
+
+**[SYNC: Mi'kmaw historian or community representative (interview to request, in consultation with the community)]** What Turtle Grove was, what happened to its families, and why its dead are undercounted.
+
+**[PICTURE]** Snow falling on the ruins. Slow fade to black.
+
+---
+
+## Block 8b. The Windows (≈ 14:45–16:00)
+
+*YouTube chapter: 14:45 "The Windows"*
+
+**[TITLE]** THE WINDOWS (chapter card, 3 seconds, on black)
+
+**[TITLE]** Dead: nearly 2,000 (Maritime Museum Remembrance Book: 1,951 · one count of the Nova Scotia Archives online list: 1,835). Injured: about 9,000. [F23]
+
+**[VO]** Nearly two thousand people died. About nine thousand were injured. [F23] More than a century later, the lists of the dead still don't agree. [F23]
+
+**[VO]** About a quarter of the dead were children. [F24]
+
+**[PICTURE]** The Remembrance Book entries for the Orr family on screen (Nova Scotia Archives), names only.
+
+**[VO]** Barbara Orr had survived her flight up Fort Needham. Her parents, Samuel and Annie, had not, and neither had several of her brothers and sisters. [F21] She went to live with her uncle. [F21]
+
+**[PICTURE]** Back to the pre-1917 photograph from Block 5: the row of houses, every window catching the light. Hold.
+
+**[VO]** Remember the windows.
+
+**[VO]** All those people who had pressed up to the glass to watch the fire were facing the blast when it came. [F20]
+
+**[PICTURE]** Neutral images only: a period hospital ward from a distance; ophthalmic instruments in a museum case; CNIB archive material.
+
+**[VO]** Twelve eye specialists treated five hundred and ninety-two patients with eye injuries, most of them from flying glass. [F27] Two hundred and forty-nine eyes had to be removed. Sixteen patients lost both. [F27]
+
+**[VO]** One of those surgeons, Dr George Cox of New Glasgow, removed seventy-five eyes in less than a week, operating on patient after patient under chloroform. [F28]
+
+**[PICTURE]** Back to the row of windows. Slow fade.
+
+**[VO]** A city that had lost this much wanted to know why. It started with the people who had known.
+
+---
+
+## Block 9. Looking for Someone Who Knew (≈ 16:00–18:30)
+
+**[PICTURE]** Inquiry document headings; 1918 newspaper front pages, including foreign papers that carried the story. (Exterior of the building where the inquiry sat, once the location is confirmed.)
+
+**[VO]** The Wreck Commissioner's Inquiry opened in December, while the city was still digging. It was led by Justice Arthur Drysdale. [F31]
+
+**[VO]** Two of the people best placed to explain the Imo's course could not speak. Her captain, Haakon From, and her pilot, William Hayes, were dead. [F5][F5b]
+
+**[TITLE]** 4 February 1918: the inquiry reports. [F31]
+
+**[VO]** On 4 February 1918, Drysdale delivered his findings. He put the blame on three men: the Mont-Blanc's captain, Aimé Le Médec; her pilot, Francis Mackey; and the naval officer who controlled traffic in the harbour, Acting Commander Frederick Wyatt. [F31][F35]
+
+**[VO]** Two of them had been in those boats. [F9][F31] Mackey and Le Médec were arrested on the same warrant and charged with manslaughter. Mackey was locked up. [F32] That March, Justice Benjamin Russell found no evidence against him and freed him on habeas corpus. Because the warrant was shared, the case against Le Médec fell with it. [F32][FC1]
+
+**[PICTURE]** Photograph of Francis Mackey (via Mackey family / Library and Archives Canada; rights to request).
+
+**[VO]** But walking free did not give Mackey his work back. It took him more than four years of struggle to get his pilot's licence restored. [F33]
+
+**[SYNC: Janet Maybee, author of *Aftershock: The Halifax Explosion and the Persecution of Pilot Francis Mackey* (interview to request)]** What those years did to Mackey and his family: a man who survived the morning and spent years being treated as its cause.
+
+**[VO]** Only one of the three ever stood trial: Wyatt. His case came down to a message. According to Mackey's biographer, word that the Imo had not yet sailed apparently never reached him. [F35] On 17 April 1918, after a trial of less than a day, a jury acquitted him. His career did not survive. [F36][FC1] The historian John Griffith Armstrong argues the inquiry rushed to judgement, and that Wyatt was made a scapegoat for failures higher up. [F36]
+
+**[VO]** The shipowners fought on. Watch the verdict move. [F34]
+
+**[PICTURE]** Court document headings in sequence, each stamped onto the screen with a dull thud. No narration over them.
+
+**[TITLE]** EXCHEQUER COURT, APRIL 1918: MONT-BLANC SOLELY TO BLAME. [F34]
+
+**[TITLE]** SUPREME COURT OF CANADA, MAY 1919: BOTH SHIPS EQUALLY AT FAULT. [F34]
+
+**[TITLE]** PRIVY COUNCIL, LONDON, MARCH 1920: UPHELD. [F34]
+
+**[VO]** So the last word of the law was: both ships. [F34] But the ones arrested, jailed or put on trial were the men who had survived the morning and could be made to answer. [F31][F32][F36]
+
+**[PICTURE]** Slow return to the Richmond station photograph.
+
+**[VO]** And the man who stayed at his key? What did that buy?
+
+---
+
+## Block 10. Hold Up the Train (≈ 18:30–20:00)
+
+**[PICTURE]** The brass key, the same frame as the opening. Words type themselves across the screen, letter by letter, in telegraph style.
+
+**[TITLE]** THE VERSION MOST OFTEN QUOTED: "Hold up the train. Ammunition ship afire in harbour making for Pier 6 and will explode. Guess this will be my last message. Good-bye boys." [F17][CHECK: spelling and sign-off exactly as on the museum page]
+
+**[TITLE]** *(small source line)* Text: Maritime Museum of the Atlantic
+
+**[VO]** These are the words most people know. The newspapers of the day printed them in slightly different forms, and other tellings are shorter. No authoritative copy of what he sent survives. [F17]
+
+**[TITLE]** THE RECORD
+
+**[VO]** Here is what the record suggests. Train Number 10 was stopped at Rockingham, a few miles up the line. Its conductor told a newspaper the train was running on time, and that the dispatcher there held it for fifteen minutes. Other accounts say it was running late anyway. [F18][FC5]
+
+**[TITLE]** TRAIN No. 10: "ON TIME" (conductor) / "LATE" (other accounts). DISPUTED. [F18][FC5]
+
+**[VO]** Most historians doubt that Coleman's message alone is what saved it. But the other trains heading into Halifax that morning were stopped. [F18][FC6]
+
+**[VO]** And a dispatcher's message goes out to every station on the wire. His would have been heard from Halifax to Truro [F19], and before the day was out the railway was sending relief trains into the city. [F19][FC17]
+
+**[PICTURE]** Aerial of today's North End and the Narrows; the Fort Needham memorial.
+
+**[VO]** So could the people who knew have saved Halifax? No. Not with nineteen minutes, a ship with no flag, no way to warn a whole city at once, and a crowd drawn to the fire. [F1][F2][F7][F20]
+
+**[VO]** The ones who left the ship lived, and two of them were arrested for manslaughter. [F10][F32] Most of the ones who went toward the ship died. [F11][F12][F13] And the man who stayed to warn may not have stopped the train he was warning. [F18]
+
+**[PICTURE]** The key. Hold.
+
+**[VO]** We don't know his exact words. We know he went back. [F16][F17]
+
+**[SOUND]** One last tick of the clock. Silence.
+
+**[TITLE]** The Halifax Explosion Remembrance Book is still being added to. The Nova Scotia Archives says it is "unlikely that the names of all victims will ever be captured." [F23]
+
+**[TITLE]** Out of the ruins came Samuel Henry Prince's *Catastrophe and Social Change* (1920), widely regarded as the first systematic social-scientific study of a disaster. [F38]
+
+**[TITLE]** In memory of those who died on 6 December 1917.

@@ -209,7 +209,7 @@
 
 **[PICTURE]** Slow push-in on a pre-1917 photograph of a row of houses: every window catching the light.
 
-**[VO]** Every window that faces the harbour has a face in it.
+**[VO]** Every window that looks out on the harbour is full of faces.
 
 **[VO]** Children on their way to school stop on the sidewalk and stare. [F20]
 
@@ -235,7 +235,7 @@
 
 **[VO]** Her crew run out their hoses a few metres from her hull. [F13]
 
-**[VO]** They have been sent to a fire. Nobody has told them it is a bomb. [F9][F13]
+**[VO]** They have been sent to a fire. Nobody has told them the ship is packed with explosives. [F9][F13]
 
 **[PICTURE]** Map, wide: the burning ship against Pier 6; the crowds along the slope behind it. Far off, the two lifeboats on the Dartmouth shore.
 
@@ -243,7 +243,7 @@
 
 **[SOUND]** The crowd murmur drops away to a single sound: the tick of the clock.
 
-**[VO]** Not everyone stays behind the glass. A few people go toward the ship.
+**[VO]** Most people watch from their windows. But a few go down to the water, toward the ship.
 
 ---
 

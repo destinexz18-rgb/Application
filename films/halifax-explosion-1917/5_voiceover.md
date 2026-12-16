@@ -1,6 +1,6 @@
 # Nineteen Minutes — voice-over only
 
-*Narration text for recording. Block headings show where each part goes. About 3,170 words, c. 23 minutes of speech at 140 words a minute; the rest of the 30 minutes is pauses, sound, titles and testimony.*
+*Narration text for recording. Block headings show where each part goes. About 3,180 words, c. 23 minutes of speech at 140 words a minute; the rest of the 30 minutes is pauses, sound, titles and testimony.*
 
 ## Block 1. The Key (≈ 0:00–1:15)
 
@@ -102,7 +102,7 @@ And still she burns.
 
 A ship on fire in the harbour is a show. People hurry down toward the waterfront to see. In schools, in factories, in kitchens, they press up to the windows.
 
-Every window that faces the harbour has a face in it.
+Every window that looks out on the harbour is full of faces.
 
 Children on their way to school stop on the sidewalk and stare.
 
@@ -116,11 +116,11 @@ The fire department is called to a blaze on the waterfront. Chief Edward Condon 
 
 Her crew run out their hoses a few metres from her hull.
 
-They have been sent to a fire. Nobody has told them it is a bomb.
+They have been sent to a fire. Nobody has told them the ship is packed with explosives.
 
 And still she burns. And still nobody knows.
 
-Not everyone stays behind the glass. A few people go toward the ship.
+Most people watch from their windows. But a few go down to the water, toward the ship.
 
 ## Block 6. The Ones Who Went Toward It (≈ 11:30–14:30)
 

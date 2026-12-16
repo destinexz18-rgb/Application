@@ -361,7 +361,7 @@
 
 **[SOUND]** Distant voices calling names. Timber being pulled away.
 
-**[VO]** Those who could still stand began to dig.
+**[VO]** Those still on their feet began digging through the ruins, pulling people out from under fallen houses.
 
 **[PICTURE]** Camp Hill Hospital, exterior, 1917.
 

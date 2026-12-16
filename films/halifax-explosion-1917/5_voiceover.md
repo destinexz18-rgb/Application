@@ -1,6 +1,6 @@
 # Nineteen Minutes — voice-over only
 
-*Narration text for recording. Block headings show where each part goes. About 3,180 words, c. 23 minutes of speech at 140 words a minute; the rest of the 30 minutes is pauses, sound, titles and testimony.*
+*Narration text for recording. Block headings show where each part goes. About 3,190 words, c. 23 minutes of speech at 140 words a minute; the rest of the 30 minutes is pauses, sound, titles and testimony.*
 
 ## Block 1. The Key (≈ 0:00–1:15)
 
@@ -170,7 +170,7 @@ And on the Dartmouth shore, the men who had left the Mont-Blanc were alive. All 
 
 ## Block 7b. The First Day (≈ 16:30–18:30)
 
-Those who could still stand began to dig.
+Those still on their feet began digging through the ruins, pulling people out from under fallen houses.
 
 The injured went wherever there was a roof. Camp Hill Hospital was so new it had no surgical equipment yet, and beds for a few hundred. By the end of that first day, it had taken in about fourteen hundred people.
 

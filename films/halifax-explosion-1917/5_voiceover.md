@@ -1,6 +1,6 @@
 # Nineteen Minutes — voice-over only
 
-*Narration text for recording. Block headings show where each part goes. About 3,380 words, c. 24 minutes of speech at 140 words a minute; the rest of the 30 minutes is pauses, sound, titles and testimony.*
+*Narration text for recording. Block headings show where each part goes. About 3,390 words, c. 24 minutes of speech at 140 words a minute; the rest of the 30 minutes is pauses, sound, titles and testimony.*
 
 ## Block 1. The Key (≈ 0:00–1:15)
 
@@ -250,7 +250,7 @@ In 1919, Canada's Supreme Court split it down the middle: both ships, equally.
 
 In 1920, the final appeal in London upheld it.
 
-So the last word of the law was: both ships. But the ones arrested, jailed or put on trial were the men who had survived the morning and could be made to answer.
+So the last word of the law was: both ships. In the end, no one was convicted. But the men who were arrested, held in jail or put on trial were the ones who had survived the morning and could be made to answer.
 
 And the man who stayed at his key? What did that buy?
 

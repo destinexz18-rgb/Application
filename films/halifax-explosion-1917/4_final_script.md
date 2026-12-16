@@ -521,7 +521,7 @@
 
 **[VO]** In 1920, the final appeal in London upheld it.
 
-**[VO]** So the last word of the law was: both ships. But the ones arrested, jailed or put on trial were the men who had survived the morning and could be made to answer.
+**[VO]** So the last word of the law was: both ships. In the end, no one was convicted. But the men who were arrested, held in jail or put on trial were the ones who had survived the morning and could be made to answer.
 
 **[PICTURE]** Slow return to the Richmond station photograph.
 

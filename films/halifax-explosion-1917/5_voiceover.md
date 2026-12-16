@@ -1,6 +1,6 @@
 # Nineteen Minutes — voice-over only
 
-*Narration text for recording. Block headings show where each part goes. About 3,320 words, c. 24 minutes of speech at 140 words a minute; the rest of the 30 minutes is pauses, sound, titles and testimony.*
+*Narration text for recording. Block headings show where each part goes. About 3,340 words, c. 24 minutes of speech at 140 words a minute; the rest of the 30 minutes is pauses, sound, titles and testimony.*
 
 ## Block 1. The Key (≈ 0:00–1:15)
 
@@ -10,7 +10,7 @@ One December morning in 1917 he sat at a key like this, in a railway office by t
 
 No one kept a copy of his words. Historians still argue about whether it saved anyone.
 
-He was one of a handful of people in Halifax who knew what was about to happen. Everyone else had nineteen minutes, and no idea that anything was counting down.
+He was one of a handful of people in Halifax, a port city on Canada's Atlantic coast, who knew what was about to happen. Everyone else had nineteen minutes, and no idea that anything was counting down.
 
 When the time ran out, a whole district of the city was gone. Close to two thousand people would die.
 
@@ -22,7 +22,7 @@ Every evening, Halifax locked its front door.
 
 This is a port at war. The British Admiralty sets the rules for the convoys; Canadian naval officers control the traffic in the harbour. Steel nets hang across the approaches to keep out U-boats, and the gates in them open only by day.
 
-Halifax is a city of nearly fifty thousand, swollen with soldiers, sailors and naval staff. At the far end of the harbour, in a wide inner bay called Bedford Basin, the convoys gather before they cross the Atlantic: food, munitions, troops. Everything the war in Europe needs passes through here.
+Halifax, the capital of Nova Scotia, is a city of nearly fifty thousand, swollen with soldiers, sailors and naval staff. At the far end of the harbour, in a wide inner bay called Bedford Basin, the convoys gather before they cross the Atlantic: food, munitions, troops. Everything the war in Europe needs passes through here.
 
 On the evening of 5 December, the gates close with two ships on the wrong side: one inside the harbour, one outside.
 
@@ -44,7 +44,7 @@ Just before eight the next morning, the Mont-Blanc's anchor comes up. Inside the
 
 ## Block 3. Contact (≈ 4:15–7:00)
 
-The Narrows is the neck of the bottle: the tight passage between Halifax and Dartmouth, leading up into Bedford Basin.
+The Narrows is the neck of the bottle: the tight passage between Halifax and Dartmouth, the town across the harbour, leading up into Bedford Basin.
 
 The Imo is two days late, and she is in a hurry. Several accounts say she entered the Narrows faster than the harbour's speed limit.
 

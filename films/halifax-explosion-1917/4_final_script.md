@@ -27,7 +27,7 @@
 
 **[PICTURE]** Archive panorama of Halifax harbour, c. 1917: masts, smoke, rows of houses on the hill.
 
-**[VO]** He was one of a handful of people in Halifax who knew what was about to happen. Everyone else had nineteen minutes, and no idea that anything was counting down.
+**[VO]** He was one of a handful of people in Halifax, a port city on Canada's Atlantic coast, who knew what was about to happen. Everyone else had nineteen minutes, and no idea that anything was counting down.
 
 **[VO]** When the time ran out, a whole district of the city was gone. Close to two thousand people would die.
 
@@ -53,7 +53,7 @@
 
 **[PICTURE]** Archive photographs: troopships at the piers, soldiers marching down to the docks, Bedford Basin crowded with merchant ships at anchor.
 
-**[VO]** Halifax is a city of nearly fifty thousand, swollen with soldiers, sailors and naval staff. At the far end of the harbour, in a wide inner bay called Bedford Basin, the convoys gather before they cross the Atlantic: food, munitions, troops. Everything the war in Europe needs passes through here.
+**[VO]** Halifax, the capital of Nova Scotia, is a city of nearly fifty thousand, swollen with soldiers, sailors and naval staff. At the far end of the harbour, in a wide inner bay called Bedford Basin, the convoys gather before they cross the Atlantic: food, munitions, troops. Everything the war in Europe needs passes through here.
 
 **[TITLE]** 5 December 1917. Evening.
 
@@ -91,7 +91,7 @@
 
 **[PICTURE]** Top-down animated reconstruction of the Narrows. Halifax on the left, Dartmouth on the right. Two ship silhouettes. Lower-third: **RECONSTRUCTION**.
 
-**[VO]** The Narrows is the neck of the bottle: the tight passage between Halifax and Dartmouth, leading up into Bedford Basin.
+**[VO]** The Narrows is the neck of the bottle: the tight passage between Halifax and Dartmouth, the town across the harbour, leading up into Bedford Basin.
 
 **[PICTURE]** Reconstruction: the Imo's silhouette moving fast down the Narrows from the Basin. A third silhouette, the Clara, coming up toward her.
 

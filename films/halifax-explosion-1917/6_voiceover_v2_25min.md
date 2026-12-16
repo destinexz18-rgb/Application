@@ -12,7 +12,7 @@ One December morning in 1917 he sat at a key like this, in a railway office by t
 
 No one kept a copy of his words. Historians still disagree about whether his warning stopped the passenger train.
 
-He was one of a handful of people in Halifax who knew what was about to happen. Everyone else had nineteen minutes, and no idea that anything was counting down.
+He was one of a handful of people in Halifax, a port city on Canada's Atlantic coast, who knew what was about to happen. Everyone else had nineteen minutes, and no idea that anything was counting down.
 
 When the time ran out, a whole district of the city was gone. Close to two thousand people would die.
 
@@ -26,7 +26,7 @@ Every evening, Halifax locked its front door.
 
 This is a port at war. The British Admiralty sets the rules for the convoys; Canadian naval officers control the traffic in the harbour. Steel nets hang across the approaches to keep out U-boats, and the gates in them open only by day.
 
-Halifax is a city of nearly fifty thousand, swollen with soldiers, sailors and naval staff. At the far end of the harbour, in a wide inner bay called Bedford Basin, the convoys gather before they cross the Atlantic: food, munitions, troops. Everything the war in Europe needs passes through here.
+Halifax, the capital of Nova Scotia, is a city of nearly fifty thousand, swollen with soldiers, sailors and naval staff. At the far end of the harbour, in a wide inner bay called Bedford Basin, the convoys gather before they cross the Atlantic: food, munitions, troops. Everything the war in Europe needs passes through here.
 
 Getting a ship through the harbour took the pilot, the convoy officers and the navy. Each made their own call.
 
@@ -52,7 +52,7 @@ Just before eight the next morning, the Mont-Blanc's anchor comes up. Inside the
 
 *≈ 03:28–06:42*
 
-The Narrows is the neck of the bottle: the tight passage between Halifax and Dartmouth, leading up into Bedford Basin.
+The Narrows is the neck of the bottle: the tight passage between Halifax and Dartmouth, the town across the harbour, leading up into Bedford Basin.
 
 The Imo is two days late, and she is in a hurry. Several accounts say she entered the Narrows faster than the harbour's speed limit.
 

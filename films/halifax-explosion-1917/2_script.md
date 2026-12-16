@@ -115,9 +115,9 @@
 
 **[PICTURE]** Graphic: a simple whistle "dictionary" on screen. One short dash = KEEPING TO MY RIGHT. Two short dashes = TURNING TO MY LEFT. Three short dashes = ENGINES IN REVERSE.
 
-**[VO]** In 1917, ships in a harbour talked with their whistles. One short blast meant: I am keeping to my right. Two short blasts: I am turning to my left. Three: my engines are going astern. [F5]
+**[VO]** In 1917, ships in a harbour talked with their whistles. One short blast meant: I am turning to my right. Two short blasts: I am turning to my left. Three: my engines are going astern. [F5][R3-21]
 
-**[VO]** The Mont-Blanc gives one blast: this is my side of the channel, stay on yours. The Imo answers with two: she is not moving over. Mackey blows one blast again. Again the Imo answers with two. [F5]
+**[VO]** The Mont-Blanc gives one blast: I'm turning right — keep to your side. The Imo answers with two: she is not moving over. Mackey blows one blast again. Again the Imo answers with two. [F5]
 
 **[VO]** That is how the Mont-Blanc's side tells it. Who blew what, when, and what each ship meant by it is the most argued-about minute of the morning. It has never been fully untangled. [F5]
 
@@ -593,7 +593,7 @@
 
 **[PICTURE]** Archive photograph of the Coleman family, if the family allows; otherwise the watch in its museum case.
 
-**[VO]** Vince Coleman left a wife, Frances, and four children. Frances and their youngest daughter, just a year old, were badly hurt in the blast. All four children lived. [F55] Frances was given what was left of his working day: his watch, his pen, and the telegraph key. [F55]
+**[VO]** Vince Coleman left a wife, Frances, and four children. Frances and their youngest daughter, Eileen, nearly two years old, were badly hurt in the blast. All four children lived. [F55][R3-20] Frances was given what was left of his working day: his watch, his pen, and the telegraph key. [F55]
 
 **[VO]** So could the people who knew have saved Halifax? No. Not with nineteen minutes, a ship with no flag, no way to warn a whole city at once, and a crowd drawn to the fire. [F1][F2][F7][F20]
 

@@ -56,9 +56,9 @@ The name of that tug was the Stella Maris. We'll meet her again.
 
 The Mont-Blanc comes in on the Dartmouth side. Up ahead, Mackey sees the Imo coming straight at him, in what he believes is his lane.
 
-In 1917, ships in a harbour talked with their whistles. One short blast meant: I am keeping to my right. Two short blasts: I am turning to my left. Three: my engines are going astern.
+In 1917, ships in a harbour talked with their whistles. One short blast meant: I am turning to my right. Two short blasts: I am turning to my left. Three: my engines are going astern.
 
-The Mont-Blanc gives one blast: this is my side of the channel, stay on yours. The Imo answers with two: she is not moving over. Mackey blows one blast again. Again the Imo answers with two.
+The Mont-Blanc gives one blast: I'm turning right — keep to your side. The Imo answers with two: she is not moving over. Mackey blows one blast again. Again the Imo answers with two.
 
 That is how the Mont-Blanc's side tells it. Who blew what, when, and what each ship meant by it is the most argued-about minute of the morning. It has never been fully untangled.
 
@@ -282,7 +282,7 @@ Most who have studied it doubt that his message alone is what saved it. But the 
 
 And on a railway wire, every station listens: his warning would have been heard all the way down the line to Truro. Before the day was out, relief trains were heading into the city.
 
-Vince Coleman left a wife, Frances, and four children. Frances and their youngest daughter, just a year old, were badly hurt in the blast. All four children lived. Frances was given what was left of his working day: his watch, his pen, and the telegraph key.
+Vince Coleman left a wife, Frances, and four children. Frances and their youngest daughter, Eileen, nearly two years old, were badly hurt in the blast. All four children lived. Frances was given what was left of his working day: his watch, his pen, and the telegraph key.
 
 So could the people who knew have saved Halifax? No. Not with nineteen minutes, a ship with no flag, no way to warn a whole city at once, and a crowd drawn to the fire.
 

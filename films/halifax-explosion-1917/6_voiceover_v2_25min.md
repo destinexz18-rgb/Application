@@ -202,7 +202,7 @@ Soldiers went from door to door, telling people to get to open ground: the Commo
 
 The second explosion never came. A small fire beside the magazine had already been put out; what people saw was mostly steam. But it was around noon before the fear passed, and the rescue had lost hours it did not have.
 
-Among those treating the injured was Dr Clement Ligoure, a Trinidad-born doctor. For days he treated patients at his own small hospital and went out to people across the district, without charging a cent. The rescuers were survivors too: neighbours, doctors and nurses going from one injured person to the next while their own homes lay in ruins.
+Among those treating the injured was Dr Clement Ligoure, a Trinidad-born doctor. For days he treated patients at his own private hospital on North Street and went out to people across the district, without charging a cent. The rescuers were survivors too: neighbours, doctors and nurses going from one injured person to the next while their own homes lay in ruins.
 
 That was the first day. The next morning, the snow came.
 
@@ -342,4 +342,4 @@ We don't know his exact words. We know he went back.
 - **Block 9.** "The inquiry traced the disaster to the collision" replaced, so the inquiry is not named before the next line introduces it.
 - **Block 10.** The Christmas tree passage rewritten ("Halifax sent Boston", not "the city").
 
-Facts in the new version-2 passages (Ligoure, the 1918 tree, the age of Coleman's daughter) have not been checked in this pass: language only.
+Facts in the new version-2 passages were checked afterwards (Ligoure, the 1918 tree, Eileen's age, the whistle meanings): see R3-19 … R3-22 in `3_factcheck.md`. Search summaries only.

@@ -119,7 +119,7 @@
 
 **[VO]** The Mont-Blanc gives one blast: this is my side of the channel, stay on yours. The Imo answers with two: she is not moving over. Mackey blows one blast again. Again the Imo answers with two. [F5]
 
-**[VO]** That is how the Mont-Blanc's side tells it. Her captain and pilot, the two men who could best have told the Imo's side, did not survive. Who blew what, when, and what each ship meant by it is the most argued-about minute of the morning. It has never been fully untangled. [F5][F5b]
+**[VO]** That is how the Mont-Blanc's side tells it. Who blew what, when, and what each ship meant by it is the most argued-about minute of the morning. It has never been fully untangled. [F5]
 
 **[TITLE]** THE SIGNALS: DISPUTED. Who signalled what, and when, has never been settled. [F5]
 
@@ -489,7 +489,7 @@
 
 **[VO]** The real search for answers began with the Wreck Commissioner's Inquiry. It opened in December, while the city was still digging. [F31]
 
-**[VO]** And the Imo's side, as we've seen, had lost its two key witnesses. [F5][F5b]
+**[VO]** Two of the people best placed to explain the Imo's course could not speak. Her captain and her pilot were dead. [F5][F5b]
 
 **[TITLE]** 4 February 1918: the inquiry reports. Commissioner: Justice Arthur Drysdale. [F31]
 

@@ -1,6 +1,6 @@
 # Nineteen Minutes — voice-over only
 
-*Narration text for recording. Block headings show where each part goes. About 3,180 words, c. 23 minutes of speech at 140 words a minute; the rest of the 30 minutes is pauses, sound, titles and testimony.*
+*Narration text for recording. Block headings show where each part goes. About 3,170 words, c. 23 minutes of speech at 140 words a minute; the rest of the 30 minutes is pauses, sound, titles and testimony.*
 
 ## Block 1. The Key (≈ 0:00–1:15)
 
@@ -60,7 +60,7 @@ In 1917, ships in a harbour talked with their whistles. One short blast meant: I
 
 The Mont-Blanc gives one blast: this is my side of the channel, stay on yours. The Imo answers with two: she is not moving over. Mackey blows one blast again. Again the Imo answers with two.
 
-That is how the Mont-Blanc's side tells it. Her captain and pilot, the two men who could best have told the Imo's side, did not survive. Who blew what, when, and what each ship meant by it is the most argued-about minute of the morning. It has never been fully untangled.
+That is how the Mont-Blanc's side tells it. Who blew what, when, and what each ship meant by it is the most argued-about minute of the morning. It has never been fully untangled.
 
 At the last moment, Mackey swings the Mont-Blanc hard to port, trying to cut across the Imo's bow. On the Imo, three blasts: engines full astern. Her bow swings round. But neither move comes in time: the ships are already too close to miss each other.
 
@@ -234,7 +234,7 @@ There were no saboteurs. No evidence of German spies in wartime Halifax has ever
 
 The real search for answers began with the Wreck Commissioner's Inquiry. It opened in December, while the city was still digging.
 
-And the Imo's side, as we've seen, had lost its two key witnesses.
+Two of the people best placed to explain the Imo's course could not speak. Her captain and her pilot were dead.
 
 On 4 February 1918, the inquiry judge delivered his findings. He put the blame on three men: the Mont-Blanc's captain, Le Médec; her pilot, Mackey; and the naval officer in charge of harbour traffic, Acting Commander Frederick Wyatt.
 

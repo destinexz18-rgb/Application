@@ -37,7 +37,7 @@
 
 **[SOUND]** The clock hands spin backward. A ship's bell.
 
-**[VO]** To understand those minutes, go back one night.
+**[VO]** To see how it came to this, we have to start the evening before.
 
 ---
 
@@ -53,19 +53,19 @@
 
 **[PICTURE]** Archive photographs: troopships at the piers, soldiers marching down to the docks, Bedford Basin crowded with merchant ships at anchor.
 
-**[VO]** Halifax is a city of nearly fifty thousand, swollen with soldiers, sailors and naval staff. Up at the head of the harbour, in Bedford Basin, the convoys gather before they cross the Atlantic: food, munitions, troops. Everything the war in Europe needs passes through here.
+**[VO]** Halifax is a city of nearly fifty thousand, swollen with soldiers, sailors and naval staff. At the far end of the harbour, in a wide inner bay called Bedford Basin, the convoys gather before they cross the Atlantic: food, munitions, troops. Everything the war in Europe needs passes through here.
 
 **[TITLE]** 5 December 1917. Evening.
 
 **[PICTURE]** Photograph of the SS Imo. Map: a marker inside the nets.
 
-**[VO]** On the evening of 5 December, that rule leaves two ships stuck: one inside the harbour, one outside.
+**[VO]** On the evening of 5 December, the gates close with two ships on the wrong side: one inside the harbour, one outside.
 
 **[VO]** Inside the harbour is the Imo, a Norwegian ship chartered for Belgian relief, heading out empty to load in New York. She is meant to leave, but her coal arrives late. By the time she is ready, the gates are shut. She waits for morning.
 
 **[PICTURE]** Photograph of the Mont-Blanc. Map: a second marker outside the nets.
 
-**[VO]** Outside the nets is the French freighter Mont-Blanc. She is bound for Bordeaux, with a cargo loaded in the United States. But at about seven and a half knots she is too slow for the fast American convoys, so she has been sent north, to wait for a slow one out of Halifax.
+**[VO]** Outside the nets is the French freighter Mont-Blanc. She is bound for Bordeaux, with a cargo loaded in the United States. But at about seven and a half knots she is too slow for the fast American convoys, so she has been sent north to join a slower convoy from Halifax.
 
 **[VO]** She arrives too late to be let in, so she anchors for the night. A Halifax harbour pilot, Francis Mackey, sleeps aboard.
 
@@ -77,7 +77,7 @@
 
 **[TITLE]** Picric acid c. 2,300 t · TNT 200 t (most cited) / 250 t / 500 t · guncotton · benzol. Sources disagree on exact tonnage.
 
-**[VO]** A ship like this would normally fly a red flag. The Mont-Blanc flew none. From the outside, she looked like any other freighter.
+**[VO]** Ships carrying explosives normally flew a red flag, to warn everyone around them. The Mont-Blanc flew none. From the outside, she looked like any other freighter.
 
 **[VO]** According to one account, Mackey had asked whether such a cargo would get special protection. None was arranged.
 
@@ -107,7 +107,7 @@
 
 **[TITLE]** RECONSTRUCTION · Sequence of passes: DISPUTED.
 
-**[VO]** The name of that tug was the Stella Maris. We'll meet her again.
+**[VO]** That tug, the one that pushed the Imo toward Dartmouth, was called the Stella Maris. We'll meet her again.
 
 **[VO]** The Mont-Blanc comes in on the Dartmouth side. Up ahead, Mackey sees the Imo coming straight at him, in what he believes is his lane.
 
@@ -115,11 +115,11 @@
 
 **[PICTURE]** Graphic: a simple whistle "dictionary" on screen. One short dash = KEEPING TO MY RIGHT. Two short dashes = TURNING TO MY LEFT. Three short dashes = ENGINES IN REVERSE.
 
-**[VO]** In 1917, ships in a harbour talked with their whistles. One short blast meant: I am turning to my right. Two short blasts: I am turning to my left. Three: my engines are going astern.
+**[VO]** In 1917, ships in a harbour signalled to each other with their whistles. One short blast meant: I am turning to my right. Two short blasts: I am turning to my left. Three: my engines are going astern.
 
 **[VO]** The Mont-Blanc gives one blast: I'm turning right — keep to your side. The Imo answers with two: she is not moving over. Mackey blows one blast again. Again the Imo answers with two.
 
-**[VO]** That is how the Mont-Blanc's side tells it. Who blew what, when, and what each ship meant by it is the most argued-about minute of the morning. It has never been fully untangled.
+**[VO]** That is how the Mont-Blanc's side tells it. Who blew what, when, and what each crew meant by it is the most argued-about minute of the morning. To this day, no one knows for certain.
 
 **[TITLE]** THE SIGNALS: DISPUTED. Who signalled what, and when, has never been settled.
 
@@ -135,7 +135,7 @@
 
 **[VO]** At about a quarter to nine (one naval history says 8:46) the Imo's bow cuts into the Mont-Blanc.
 
-**[VO]** The blow itself is not what matters. What matters is what it breaks.
+**[VO]** The collision itself is not the disaster. The disaster is what it sets off.
 
 **[PICTURE]** Reconstruction, close: barrels on a deck, splitting. Then the photograph of the Mont-Blanc again, still.
 
@@ -179,7 +179,7 @@
 
 **[PICTURE]** Map, wide. Two arrows: the boats moving east, away. The crowd marker on the Halifax shore, still.
 
-**[VO]** Look at the map. The men who know what's in her holds are rowing away. The people who don't are standing on the shore, and she is drifting straight toward them.
+**[VO]** The men who know what's in her holds are rowing away. The people who don't are standing on the shore, and she is drifting straight toward them.
 
 **[VO]** Was leaving the right call? Whether the captain, Aimé Le Médec, could have done more has been debated ever since.
 
@@ -221,7 +221,7 @@
 
 **[SOUND]** The crowd murmur drops for a moment. A single Morse click, routine.
 
-**[VO]** Up the hill, in the railway office, Vince Coleman is at work. He doesn't know yet.
+**[VO]** Up the hill, in the railway office, Vince Coleman is at work. He doesn't know yet what is burning in the harbour, or what it is about to do.
 
 **[VO]** And still nobody knows.
 
@@ -233,7 +233,7 @@
 
 **[VO]** The fire department is called to a blaze on the waterfront. Chief Edward Condon and his deputy, William Brunt, drive down in the chief's car. Behind them comes the motor engine Patricia.
 
-**[VO]** Her crew run out their hoses a few metres from her hull.
+**[VO]** The firemen unroll their hoses just a few metres from the burning ship.
 
 **[VO]** They have been sent to a fire. Nobody has told them the ship is packed with explosives.
 
@@ -255,9 +255,9 @@
 
 **[PICTURE]** Photograph of the tug Stella Maris.
 
-**[VO]** On the tug Stella Maris, the master, Horatio Brannen, has his crew break out a ten-inch hawser, a towing line, to take her in tow.
+**[VO]** Remember the Stella Maris, the tug from the Narrows: a small, powerful boat built to tow barges and ships around the harbour. Her master, Horatio Brannen, has his crew break out a ten-inch hawser, a towing line, to take the burning ship in tow.
 
-**[VO]** In the whole port, only a few naval officers had been told about the cargo. Whether anyone warned these crews, no account says.
+**[VO]** In the whole port, only a few naval officers had been told about the cargo. No account says whether anyone warned these crews.
 
 **[SOUND]** Oars again, this time going the other way. A tug's engine. A hawser hitting a deck.
 
@@ -289,7 +289,7 @@
 
 **[SOUND]** Morse clicks: abstract, rhythmic, not decoded into words.
 
-**[VO]** What he actually said, we'll come back to.
+**[VO]** What exactly his message said, we'll come back to at the end.
 
 **[SYNC: Richard MacMichael, Maritime Museum of the Atlantic (interview to request), or another railway historian]** What we know about Coleman's last minutes and what we don't: who warned him, that he left and came back, and that no authoritative copy of his message survives, only the slightly different versions printed in newspapers afterwards.
 
@@ -377,7 +377,7 @@
 
 **[VO]** Soldiers went from door to door, telling people to get to open ground: the Commons, Point Pleasant Park. Families fled their homes, carrying whoever they could. Behind them, the ones still trapped waited.
 
-**[VO]** The second explosion never came. A small fire beside the magazine had already been put out; what people saw was mostly steam. But it was around noon before the fear passed, and the rescue had lost hours it did not have.
+**[VO]** The second explosion never came. A small fire beside the magazine had already been put out; what people saw was mostly steam. But it was around noon before the fear passed, and the rescue had lost precious hours.
 
 **[SOUND]** The murmur dies. Wind rises.
 
@@ -411,7 +411,7 @@
 
 **[PICTURE]** Archive photograph of the Titanic victims' records (Nova Scotia Archives), then a mortuary ledger page from 1917, names blurred.
 
-**[VO]** The man in charge, Arthur Barnstead, already knew what to do. Five years earlier, in 1912, his father, John Henry Barnstead, the deputy registrar of deaths, had worked out a system in this same city for the Titanic victims recovered from the sea. Every body was given a number. Its sex, age and any marks were written down, and whatever was in its pockets went into a small canvas bag with the same number. Through those notes and those belongings, families could later identify their dead.
+**[VO]** The man in charge, Arthur Barnstead, already knew what to do. Five years earlier, in 1912, his father, John Henry Barnstead, the official who registered deaths in Nova Scotia, had worked out a system in this same city for the Titanic victims recovered from the sea. Every body was given a number. Its sex, age and any marks were written down, and whatever was in its pockets went into a small canvas bag with the same number. Through those notes and those belongings, families could later identify their dead.
 
 **[PICTURE]** Map, wide: the coast from Boston to Halifax. A single line of light starts to crawl north-east through the storm.
 
@@ -427,7 +427,7 @@
 
 **[PICTURE]** The Dartmouth shore at Tufts Cove today; archive images of Africville.
 
-**[VO]** But help did not reach everyone equally. Turtle Grove was never rebuilt. Nine bodies were recovered there. Mi'kmaw oral histories suggest far more died, and the official count is almost certainly too low. Africville fared no better. Historians who have studied the relief commission's case files say Black families were given less help than white ones.
+**[VO]** But not everyone was helped the same way. Turtle Grove was never rebuilt. Nine bodies were recovered there. Mi'kmaw oral histories suggest far more died, and the official count is almost certainly too low. In Africville, too, help fell short. Historians who have studied the relief commission's case files say Black families were given less help than white ones.
 
 **[SYNC: Mi'kmaw historian or community representative (interview to request, in consultation with the community)]** What Turtle Grove was, what happened to its families, and why its dead are undercounted.
 

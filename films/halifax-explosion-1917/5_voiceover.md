@@ -1,6 +1,6 @@
 # Nineteen Minutes — voice-over only
 
-*Narration text for recording. Block headings show where each part goes. About 3,250 words, c. 23 minutes of speech at 140 words a minute; the rest of the 30 minutes is pauses, sound, titles and testimony.*
+*Narration text for recording. Block headings show where each part goes. About 3,320 words, c. 24 minutes of speech at 140 words a minute; the rest of the 30 minutes is pauses, sound, titles and testimony.*
 
 ## Block 1. The Key (≈ 0:00–1:15)
 
@@ -14,7 +14,7 @@ He was one of a handful of people in Halifax who knew what was about to happen. 
 
 When the time ran out, a whole district of the city was gone. Close to two thousand people would die.
 
-To understand those minutes, go back one night.
+To see how it came to this, we have to start the evening before.
 
 ## Block 2. The Night of the Nets (≈ 1:15–4:15)
 
@@ -22,13 +22,13 @@ Every evening, Halifax locked its front door.
 
 This is a port at war. The British Admiralty sets the rules for the convoys; Canadian naval officers control the traffic in the harbour. Steel nets hang across the approaches to keep out U-boats, and the gates in them open only by day.
 
-Halifax is a city of nearly fifty thousand, swollen with soldiers, sailors and naval staff. Up at the head of the harbour, in Bedford Basin, the convoys gather before they cross the Atlantic: food, munitions, troops. Everything the war in Europe needs passes through here.
+Halifax is a city of nearly fifty thousand, swollen with soldiers, sailors and naval staff. At the far end of the harbour, in a wide inner bay called Bedford Basin, the convoys gather before they cross the Atlantic: food, munitions, troops. Everything the war in Europe needs passes through here.
 
-On the evening of 5 December, that rule leaves two ships stuck: one inside the harbour, one outside.
+On the evening of 5 December, the gates close with two ships on the wrong side: one inside the harbour, one outside.
 
 Inside the harbour is the Imo, a Norwegian ship chartered for Belgian relief, heading out empty to load in New York. She is meant to leave, but her coal arrives late. By the time she is ready, the gates are shut. She waits for morning.
 
-Outside the nets is the French freighter Mont-Blanc. She is bound for Bordeaux, with a cargo loaded in the United States. But at about seven and a half knots she is too slow for the fast American convoys, so she has been sent north, to wait for a slow one out of Halifax.
+Outside the nets is the French freighter Mont-Blanc. She is bound for Bordeaux, with a cargo loaded in the United States. But at about seven and a half knots she is too slow for the fast American convoys, so she has been sent north to join a slower convoy from Halifax.
 
 She arrives too late to be let in, so she anchors for the night. A Halifax harbour pilot, Francis Mackey, sleeps aboard.
 
@@ -36,7 +36,7 @@ Mackey knows what she is carrying. The city doesn't.
 
 In her holds, about two thousand three hundred tons of picric acid, a military explosive. Hundreds of tons of TNT. Guncotton. And up on deck, barrels of benzol, a fuel that catches fire easily.
 
-A ship like this would normally fly a red flag. The Mont-Blanc flew none. From the outside, she looked like any other freighter.
+Ships carrying explosives normally flew a red flag, to warn everyone around them. The Mont-Blanc flew none. From the outside, she looked like any other freighter.
 
 According to one account, Mackey had asked whether such a cargo would get special protection. None was arranged.
 
@@ -52,21 +52,21 @@ The Narrows has a rule of the road, just like a street: keep to the right. Ships
 
 Heading out, the Imo meets an American steamer, the Clara, coming up the Halifax side: in the outbound lane, against the rule. The two pilots agree to pass right side to right side instead, and that moves the Imo over into the inbound lane, the Dartmouth side. Then the Imo meets a tug in mid-channel, towing two scows, and is pushed further still, toward Dartmouth. Even now, the accounts don't agree on who signalled what to whom.
 
-The name of that tug was the Stella Maris. We'll meet her again.
+That tug, the one that pushed the Imo toward Dartmouth, was called the Stella Maris. We'll meet her again.
 
 The Mont-Blanc comes in on the Dartmouth side. Up ahead, Mackey sees the Imo coming straight at him, in what he believes is his lane.
 
-In 1917, ships in a harbour talked with their whistles. One short blast meant: I am turning to my right. Two short blasts: I am turning to my left. Three: my engines are going astern.
+In 1917, ships in a harbour signalled to each other with their whistles. One short blast meant: I am turning to my right. Two short blasts: I am turning to my left. Three: my engines are going astern.
 
 The Mont-Blanc gives one blast: I'm turning right — keep to your side. The Imo answers with two: she is not moving over. Mackey blows one blast again. Again the Imo answers with two.
 
-That is how the Mont-Blanc's side tells it. Who blew what, when, and what each ship meant by it is the most argued-about minute of the morning. It has never been fully untangled.
+That is how the Mont-Blanc's side tells it. Who blew what, when, and what each crew meant by it is the most argued-about minute of the morning. To this day, no one knows for certain.
 
 At the last moment, Mackey swings the Mont-Blanc hard to port, trying to cut across the Imo's bow. On the Imo, three blasts: engines full astern. Her bow swings round. But neither move comes in time: the ships are already too close to miss each other.
 
 At about a quarter to nine (one naval history says 8:46) the Imo's bow cuts into the Mont-Blanc.
 
-The blow itself is not what matters. What matters is what it breaks.
+The collision itself is not the disaster. The disaster is what it sets off.
 
 Benzol barrels on deck split open. Sparks catch the fumes. Fire.
 
@@ -88,7 +88,7 @@ Behind them, there is no one left at the helm. Burning, the Mont-Blanc drifts ac
 
 She grinds against the pier.
 
-Look at the map. The men who know what's in her holds are rowing away. The people who don't are standing on the shore, and she is drifting straight toward them.
+The men who know what's in her holds are rowing away. The people who don't are standing on the shore, and she is drifting straight toward them.
 
 Was leaving the right call? Whether the captain, Aimé Le Médec, could have done more has been debated ever since.
 
@@ -108,13 +108,13 @@ Children on their way to school stop on the sidewalk and stare.
 
 One of them is Barbara Orr, fourteen. She watches the smoke.
 
-Up the hill, in the railway office, Vince Coleman is at work. He doesn't know yet.
+Up the hill, in the railway office, Vince Coleman is at work. He doesn't know yet what is burning in the harbour, or what it is about to do.
 
 And still nobody knows.
 
 The fire department is called to a blaze on the waterfront. Chief Edward Condon and his deputy, William Brunt, drive down in the chief's car. Behind them comes the motor engine Patricia.
 
-Her crew run out their hoses a few metres from her hull.
+The firemen unroll their hoses just a few metres from the burning ship.
 
 They have been sent to a fire. Nobody has told them the ship is packed with explosives.
 
@@ -126,9 +126,9 @@ Most people watch from their windows. But a few go down to the water, toward the
 
 From the warship HMCS Niobe, acting boatswain Albert Mattison takes the ship's pinnace with six volunteers and heads for the Mont-Blanc.
 
-On the tug Stella Maris, the master, Horatio Brannen, has his crew break out a ten-inch hawser, a towing line, to take her in tow.
+Remember the Stella Maris, the tug from the Narrows: a small, powerful boat built to tow barges and ships around the harbour. Her master, Horatio Brannen, has his crew break out a ten-inch hawser, a towing line, to take the burning ship in tow.
 
-In the whole port, only a few naval officers had been told about the cargo. Whether anyone warned these crews, no account says.
+In the whole port, only a few naval officers had been told about the cargo. No account says whether anyone warned these crews.
 
 Up from the piers, in the Richmond railway station, a warning reaches the dispatchers' office. By the museum's account, a sailor sent ashore by a naval officer brings it.
 
@@ -144,7 +144,7 @@ Because a train is coming. Number 10, the overnight from Saint John, New Brunswi
 
 He sits back down at the key and sends a message up the line, telling the incoming train to stay away.
 
-What he actually said, we'll come back to.
+What exactly his message said, we'll come back to at the end.
 
 A boat crew. A tug. A fire crew. A man at a telegraph key. Every one of them going toward the danger, or refusing to leave it.
 
@@ -178,7 +178,7 @@ Then, as the rescue was getting under way, a new fear went through the streets. 
 
 Soldiers went from door to door, telling people to get to open ground: the Commons, Point Pleasant Park. Families fled their homes, carrying whoever they could. Behind them, the ones still trapped waited.
 
-The second explosion never came. A small fire beside the magazine had already been put out; what people saw was mostly steam. But it was around noon before the fear passed, and the rescue had lost hours it did not have.
+The second explosion never came. A small fire beside the magazine had already been put out; what people saw was mostly steam. But it was around noon before the fear passed, and the rescue had lost precious hours.
 
 That was the first day. The next morning, the snow came.
 
@@ -194,13 +194,13 @@ Halifax would call her Ashpan Annie. She lived until 2010.
 
 The basement of Chebucto Road School became the morgue.
 
-The man in charge, Arthur Barnstead, already knew what to do. Five years earlier, in 1912, his father, John Henry Barnstead, the deputy registrar of deaths, had worked out a system in this same city for the Titanic victims recovered from the sea. Every body was given a number. Its sex, age and any marks were written down, and whatever was in its pockets went into a small canvas bag with the same number. Through those notes and those belongings, families could later identify their dead.
+The man in charge, Arthur Barnstead, already knew what to do. Five years earlier, in 1912, his father, John Henry Barnstead, the official who registered deaths in Nova Scotia, had worked out a system in this same city for the Titanic victims recovered from the sea. Every body was given a number. Its sex, age and any marks were written down, and whatever was in its pockets went into a small canvas bag with the same number. Through those notes and those belongings, families could later identify their dead.
 
 And somewhere in that storm, a train was coming toward Halifax. This time, no one wanted it stopped.
 
 It had left Boston at ten o'clock the night before: a relief expedition led by Abraham Ratshesky. The blizzard held it back. It reached Halifax on 8 December.
 
-But help did not reach everyone equally. Turtle Grove was never rebuilt. Nine bodies were recovered there. Mi'kmaw oral histories suggest far more died, and the official count is almost certainly too low. Africville fared no better. Historians who have studied the relief commission's case files say Black families were given less help than white ones.
+But not everyone was helped the same way. Turtle Grove was never rebuilt. Nine bodies were recovered there. Mi'kmaw oral histories suggest far more died, and the official count is almost certainly too low. In Africville, too, help fell short. Historians who have studied the relief commission's case files say Black families were given less help than white ones.
 
 ## Block 8b. The Windows (≈ 20:30–22:00)
 

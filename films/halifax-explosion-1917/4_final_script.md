@@ -493,7 +493,7 @@
 
 **[VO]** On 4 February 1918, the inquiry judge delivered his findings. He put the blame on three men: the Mont-Blanc's captain, Le Médec; her pilot, Mackey; and the naval officer in charge of harbour traffic, Acting Commander Frederick Wyatt.
 
-**[VO]** Two of them had been in those boats. Mackey and Le Médec were arrested on the same warrant and charged with manslaughter. Mackey was locked up. That March, a judge found no evidence against him and freed him on habeas corpus. Because the warrant was shared, the case against Le Médec fell with it.
+**[VO]** Two of them had been in those boats. Mackey and Le Médec were arrested on the same warrant and charged with manslaughter. Mackey was locked up. That March, a judge ruled there was no evidence against him and ordered his release. Because the warrant was shared, the case against Le Médec fell with it.
 
 **[PICTURE]** Photograph of Francis Mackey (via Mackey family / Library and Archives Canada; rights to request).
 

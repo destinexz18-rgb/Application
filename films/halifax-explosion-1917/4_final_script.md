@@ -417,7 +417,7 @@
 
 **[SOUND]** Under the wind, faint and far off, a locomotive.
 
-**[VO]** And somewhere in that storm, a train was coming toward Halifax. This time, no one wanted it stopped.
+**[VO]** And somewhere in that storm, another train was heading for Halifax. This one, everyone was waiting for: it was bringing doctors, nurses and medical supplies.
 
 **[PICTURE]** Archive photograph of the Boston relief train or relief workers arriving in Halifax; the Ratshesky report cover.
 

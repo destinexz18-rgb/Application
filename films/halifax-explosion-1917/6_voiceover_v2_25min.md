@@ -222,7 +222,7 @@ The basement of Chebucto Road School became the morgue.
 
 The man in charge, Arthur Barnstead, already knew what to do. Five years earlier, in 1912, his father, John Henry Barnstead, the official who registered deaths in Nova Scotia, had worked out a system in this same city for the Titanic victims recovered from the sea. Every body was given a number. Its sex, age and any marks were written down, and whatever was in its pockets went into a small canvas bag with the same number. Through those notes and those belongings, families could later identify their dead.
 
-And somewhere in that storm, a train was coming toward Halifax. This time, no one wanted it stopped.
+And somewhere in that storm, another train was heading for Halifax. This one, everyone was waiting for: it was bringing doctors, nurses and medical supplies.
 
 It had left Boston at ten o'clock the night before: a relief expedition led by Abraham Ratshesky. The blizzard held it back. It reached Halifax on 8 December.
 

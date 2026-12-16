@@ -210,7 +210,7 @@ Roughly one in four of the dead was a child.
 
 Eighty-eight pupils of the Richmond School were killed. Two died inside the building; the rest at home, or walking to school.
 
-At the Protestant Orphanage, the matron, Mary Knaut, tried to gather the children in the basement. She thought it was an air raid. Then the building came down. About two dozen children died there, and three of the staff, Mary Knaut among them.
+At the Protestant Orphanage, the matron, Mary Knaut, thought it was an air raid, and tried to gather the children in the basement. Then the building came down. About two dozen children died there, and three of the staff, Mary Knaut among them.
 
 Barbara Orr had lived through the blast. Her parents, Samuel and Annie, had not, and neither had several of her brothers and sisters. She went to live with her uncle.
 

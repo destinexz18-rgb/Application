@@ -451,7 +451,7 @@
 
 **[VO]** Eighty-eight pupils of the Richmond School were killed. Two died inside the building; the rest at home, or walking to school. [CHECK: a school nurse's report gives a lower figure]
 
-**[VO]** At the Protestant Orphanage, the matron, Mary Knaut, tried to gather the children in the basement. She thought it was an air raid. Then the building came down. About two dozen children died there, and three of the staff, Mary Knaut among them.
+**[VO]** At the Protestant Orphanage, the matron, Mary Knaut, thought it was an air raid, and tried to gather the children in the basement. Then the building came down. About two dozen children died there, and three of the staff, Mary Knaut among them.
 
 **[PICTURE]** The Remembrance Book entries for the Orr family on screen (Nova Scotia Archives), names only.
 

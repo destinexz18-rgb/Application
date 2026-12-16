@@ -59,7 +59,7 @@
 
 **[PICTURE]** Photograph of the SS Imo. Map: a marker inside the nets.
 
-**[VO]** On the evening of 5 December, two ships end up on the wrong side of that rule.
+**[VO]** On the evening of 5 December, that rule leaves two ships stuck: one inside the harbour, one outside.
 
 **[VO]** Inside the harbour is the Imo, a Norwegian ship chartered for Belgian relief, heading out empty to load in New York. She is meant to leave, but her coal arrives late. By the time she is ready, the gates are shut. She waits for morning.
 

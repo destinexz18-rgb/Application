@@ -24,7 +24,7 @@ This is a port at war. The British Admiralty sets the rules for the convoys; Can
 
 Halifax is a city of nearly fifty thousand, swollen with soldiers, sailors and naval staff. Up at the head of the harbour, in Bedford Basin, the convoys gather before they cross the Atlantic: food, munitions, troops. Everything the war in Europe needs passes through here.
 
-On the evening of 5 December, two ships end up on the wrong side of that rule.
+On the evening of 5 December, that rule leaves two ships stuck: one inside the harbour, one outside.
 
 Inside the harbour is the Imo, a Norwegian ship chartered for Belgian relief, heading out empty to load in New York. She is meant to leave, but her coal arrives late. By the time she is ready, the gates are shut. She waits for morning.
 

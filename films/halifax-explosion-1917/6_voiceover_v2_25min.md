@@ -30,7 +30,7 @@ Halifax is a city of nearly fifty thousand, swollen with soldiers, sailors and n
 
 Getting a ship through the harbour took the pilot, the convoy officers and the navy. Each made their own call.
 
-On the evening of 5 December, two ships end up on the wrong side of those gates.
+On the evening of 5 December, that rule leaves two ships stuck: one inside the harbour, one outside.
 
 Inside the harbour is the Imo, a Norwegian ship chartered for Belgian relief, heading out empty to load in New York. She is meant to leave, but her coal arrives late. By the time she is ready, the gates are shut. She waits for morning.
 
@@ -334,7 +334,7 @@ We don't know his exact words. We know he went back.
 
 ## Edits in this pass (not read aloud)
 
-- **Block 2.** The inserted paragraphs on pilots, convoys and responsibilities replaced by one line. "That rule" changed to "those gates", since the rule no longer stood just before it.
+- **Block 2.** The inserted paragraphs on pilots, convoys and responsibilities replaced by one line. The line on the two ships rewritten ("that rule leaves two ships stuck: one inside the harbour, one outside").
 - **Block 3.** The paragraph on ship directions rewritten in plain English and moved before Mackey sees the Imo, so it does not break the build-up. Whistle meanings put in one form ("I am turning to my right / left"); the Mont-Blanc's one blast glossed to match.
 - **Block 5.** The paragraph on how each person sees the danger rewritten and shortened; the crew put in the past tense ("knew"), since they have already left.
 - **Block 7b.** The Ligoure passage put into the past tense, shortened, and moved to the end of the block, after the magazine scare, so the timeline runs forward.

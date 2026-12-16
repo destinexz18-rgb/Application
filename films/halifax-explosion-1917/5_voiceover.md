@@ -98,7 +98,7 @@ And on the Halifax side, the shore was filling up.
 
 Down at Pier 6, the fire jumps from the ship to the wharf.
 
-Still burning.
+And still she burns.
 
 A ship on fire in the harbour is a show. People hurry down toward the waterfront to see. In schools, in factories, in kitchens, they press up to the windows.
 
@@ -110,7 +110,7 @@ One of them is Barbara Orr, fourteen. She watches the smoke.
 
 Up the hill, in the railway office, Vince Coleman is at work. He doesn't know yet.
 
-Still nobody knows.
+And still nobody knows.
 
 The fire department is called to a blaze on the waterfront. Chief Edward Condon and his deputy, William Brunt, drive down in the chief's car. Behind them comes the motor engine Patricia.
 
@@ -118,7 +118,7 @@ Her crew run out their hoses a few metres from her hull.
 
 They have been sent to a fire. Nobody has told them it is a bomb.
 
-Still burning. Still nobody knows.
+And still she burns. And still nobody knows.
 
 Not everyone stays behind the glass. A few people go toward the ship.
 

@@ -201,7 +201,7 @@
 
 **[VO]** Down at Pier 6, the fire jumps from the ship to the wharf. [F14]
 
-**[VO]** Still burning.
+**[VO]** And still she burns.
 
 **[PICTURE]** Archive photographs of Richmond before December 1917: streets running down toward the docks, wooden houses, a church spire, a school.
 
@@ -223,7 +223,7 @@
 
 **[VO]** Up the hill, in the railway office, Vince Coleman is at work. He doesn't know yet. [F15]
 
-**[VO]** Still nobody knows.
+**[VO]** And still nobody knows.
 
 **[SYNC: survivor, archival oral history (Nova Scotia Archives personal narratives, the 1978 CJCH tapes, or the Dartmouth Heritage Museum collection, e.g. Mabel Ardley, then eight, at Greenvale School)]** A passage of 30–45 seconds in which the speaker remembers seeing the burning ship and what it felt like to watch. Choose the passage from the licensed recording. Do not rewrite it into a quotation. [F39][CHECK]
 
@@ -239,7 +239,7 @@
 
 **[PICTURE]** Map, wide: the burning ship against Pier 6; the crowds along the slope behind it. Far off, the two lifeboats on the Dartmouth shore.
 
-**[VO]** Still burning. Still nobody knows.
+**[VO]** And still she burns. And still nobody knows.
 
 **[SOUND]** The crowd murmur drops away to a single sound: the tick of the clock.
 

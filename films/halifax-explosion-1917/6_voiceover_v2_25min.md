@@ -216,7 +216,7 @@ Under the ruins, there were still people alive. Some of them died of the cold, a
 
 Some were found in time. The day after the blast, searchers in the ruins of Richmond heard a faint whimper from a burned-out house. Under the kitchen stove, sheltered by the ashpan, was a baby girl: Anne Liggins, not yet two. The warm ashes had kept her alive through the storm. Her mother and her four-year-old brother were dead.
 
-Halifax would call her Ashpan Annie. She lived until 2010.
+Halifax would call her Ashpan Annie. She grew up, and lived into her nineties. She died in 2010.
 
 The basement of Chebucto Road School became the morgue.
 

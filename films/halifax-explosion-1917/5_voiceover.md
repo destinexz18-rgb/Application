@@ -1,6 +1,6 @@
 # Nineteen Minutes — voice-over only
 
-*Narration text for recording. Block headings show where each part goes. About 3,240 words, c. 23 minutes of speech at 140 words a minute; the rest of the 30 minutes is pauses, sound, titles and testimony.*
+*Narration text for recording. Block headings show where each part goes. About 3,250 words, c. 23 minutes of speech at 140 words a minute; the rest of the 30 minutes is pauses, sound, titles and testimony.*
 
 ## Block 1. The Key (≈ 0:00–1:15)
 
@@ -200,7 +200,7 @@ And somewhere in that storm, a train was coming toward Halifax. This time, no on
 
 It had left Boston at ten o'clock the night before: a relief expedition led by Abraham Ratshesky. The blizzard held it back. It reached Halifax on 8 December.
 
-But help did not reach everyone equally. Turtle Grove was never rebuilt. Nine bodies were recovered there. Mi'kmaw oral histories suggest far more died, and the official count is almost certainly too low. In Africville too, the relief that came was not the same.
+But help did not reach everyone equally. Turtle Grove was never rebuilt. Nine bodies were recovered there. Mi'kmaw oral histories suggest far more died, and the official count is almost certainly too low. Africville fared no better. Historians who have studied the relief commission's case files say Black families were given less help than white ones.
 
 ## Block 8b. The Windows (≈ 20:30–22:00)
 

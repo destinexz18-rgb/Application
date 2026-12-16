@@ -427,7 +427,7 @@
 
 **[PICTURE]** The Dartmouth shore at Tufts Cove today; archive images of Africville.
 
-**[VO]** But help did not reach everyone equally. Turtle Grove was never rebuilt. Nine bodies were recovered there. Mi'kmaw oral histories suggest far more died, and the official count is almost certainly too low. In Africville too, the relief that came was not the same.
+**[VO]** But help did not reach everyone equally. Turtle Grove was never rebuilt. Nine bodies were recovered there. Mi'kmaw oral histories suggest far more died, and the official count is almost certainly too low. Africville fared no better. Historians who have studied the relief commission's case files say Black families were given less help than white ones.
 
 **[SYNC: Mi'kmaw historian or community representative (interview to request, in consultation with the community)]** What Turtle Grove was, what happened to its families, and why its dead are undercounted.
 

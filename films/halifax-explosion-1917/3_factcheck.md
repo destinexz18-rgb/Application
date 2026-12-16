@@ -362,3 +362,9 @@ Done directly (no subagent), by WebSearch only; no source page opened in full. V
 |---|---|---|---|---|
 | R3-11b | 1912 system: bodies numbered as recovered; sex, age, identifying marks recorded; personal effects kept in small canvas bags with the same number; reused in 1917 with Arthur S. Barnstead heading the mortuary committee | Confirmed | [Maritime Museum of the Atlantic](https://maritimemuseum.novascotia.ca/stories/rms-titanic); [Nova Scotia Archives](https://archives.novascotia.ca/halifax/archives/?ID=49); [Wikipedia](https://en.wikipedia.org/wiki/John_Henry_Barnstead) | Line rewritten |
 | R3-11c | "Photographed if unidentified" (in F50) | Not found in these summaries | — | Removed from the script |
+
+### Round 3 addendum — Africville relief (R3-18)
+
+| # | Claim | Verdict | Source (search summaries only) | Action |
+|---|---|---|---|---|
+| R3-18 | Historians studying Halifax Relief Commission case files say Black families got less help than white ones | Supported, with care: researchers found no written policy, but unequal treatment in case files (Sutherland; Culligan); no totals compared | [CBC](https://www.cbc.ca/1.5380972); [Canadian Encyclopedia](https://thecanadianencyclopedia.ca/en/article/people-on-the-margins-of-the-halifax-explosion) | Line rewritten as historians' finding, not as a figure |

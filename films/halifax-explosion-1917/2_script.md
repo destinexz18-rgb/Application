@@ -149,7 +149,7 @@
 
 **[SOUND]** Back to the harbour: crackle of fire, gulls.
 
-**[VO]** Aboard the Mont-Blanc, nobody needed a courtroom to read that smoke.
+**[VO]** But aboard the Mont-Blanc, no one needed a judge to tell them what that smoke meant.
 
 ---
 

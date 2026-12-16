@@ -1,6 +1,6 @@
 # Nineteen Minutes — voice-over only
 
-*Narration text for recording. Block headings show where each part goes. About 3,170 words, c. 23 minutes of speech at 140 words a minute; the rest of the 30 minutes is pauses, sound, titles and testimony.*
+*Narration text for recording. Block headings show where each part goes. About 3,180 words, c. 23 minutes of speech at 140 words a minute; the rest of the 30 minutes is pauses, sound, titles and testimony.*
 
 ## Block 1. The Key (≈ 0:00–1:15)
 
@@ -72,7 +72,7 @@ Benzol barrels on deck split open. Sparks catch the fumes. Fire.
 
 Before the month was out, every one of those whistle blasts would be picked apart in a courtroom.
 
-Aboard the Mont-Blanc, nobody needed a courtroom to read that smoke.
+But aboard the Mont-Blanc, no one needed a judge to tell them what that smoke meant.
 
 ## Block 4. The Ones Who Knew Leave (≈ 7:00–9:00)
 

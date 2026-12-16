@@ -97,7 +97,13 @@
 
 **[VO]** The Imo is two days late, and she is in a hurry. Several accounts say she entered the Narrows faster than the harbour's speed limit.
 
-**[VO]** Heading out, she meets an American steamer, the Clara, coming up on the wrong side. The two pilots agree to pass starboard to starboard, and that puts the Imo on the wrong side too. Then the Imo meets a tug in mid-channel, towing two scows, and is pushed further still, toward Dartmouth. Even now, the accounts don't agree on who signalled what to whom.
+**[PICTURE]** Animated map of the Narrows: two lanes appear, like a road. An arrow coming in along the Dartmouth shore, an arrow going out along the Halifax shore.
+
+**[VO]** The Narrows has a rule of the road, just like a street: keep to the right. Ships coming in keep to the Dartmouth shore; ships going out keep to the Halifax shore. Ships that meet pass left side to left side.
+
+**[PICTURE]** Map: the Clara's arrow appears in the outbound lane, along the Halifax shore, heading straight for the Imo.
+
+**[VO]** Heading out, the Imo meets an American steamer, the Clara, coming up the Halifax side: in the outbound lane, against the rule. The two pilots agree to pass right side to right side instead, and that moves the Imo over into the inbound lane, the Dartmouth side. Then the Imo meets a tug in mid-channel, towing two scows, and is pushed further still, toward Dartmouth. Even now, the accounts don't agree on who signalled what to whom.
 
 **[TITLE]** RECONSTRUCTION · Sequence of passes: DISPUTED.
 

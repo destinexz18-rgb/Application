@@ -268,7 +268,7 @@ Two of the people best placed to explain the Imo's course could not speak. Her c
 
 On 4 February 1918, the inquiry judge delivered his findings. He put the blame on three men: the Mont-Blanc's captain, Le Médec; her pilot, Mackey; and the naval officer in charge of harbour traffic, Acting Commander Frederick Wyatt.
 
-Two of the three, Le Médec and Mackey, were the men in those boats, rowing away from the burning ship. Mackey and Le Médec were arrested on the same warrant and charged with manslaughter. Mackey was locked up. That March, a judge ruled there was no evidence against him and ordered his release. Because the warrant was shared, the case against Le Médec fell with it.
+Two of the three, Le Médec and Mackey, were the men in those boats, rowing away from the burning ship. Both were arrested on the same warrant and charged with manslaughter. Mackey was locked up. That March, a judge ruled there was no evidence against him and ordered his release. Because the warrant was shared, the case against Le Médec fell with it.
 
 But walking free did not give Mackey his work back. It took him more than four years of struggle to get his pilot's licence restored.
 

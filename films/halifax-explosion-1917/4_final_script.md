@@ -471,7 +471,7 @@
 
 **[PICTURE]** Back to the row of windows. Slow fade.
 
-**[VO]** A city that had lost this much wanted to know why. It started with the people who had known.
+**[VO]** A city that had lost this much wanted to know why it had happened. And who was to blame.
 
 ---
 

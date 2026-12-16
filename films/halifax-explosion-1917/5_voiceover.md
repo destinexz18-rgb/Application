@@ -222,7 +222,7 @@ Twelve eye specialists treated five hundred and ninety-two patients with eye inj
 
 Among them, Dr George Cox of New Glasgow removed seventy-five eyes within a week, operating on patient after patient under chloroform.
 
-A city that had lost this much wanted to know why. It started with the people who had known.
+A city that had lost this much wanted to know why it had happened. And who was to blame.
 
 ## Block 9. Looking for Someone Who Knew (≈ 22:00–25:00)
 

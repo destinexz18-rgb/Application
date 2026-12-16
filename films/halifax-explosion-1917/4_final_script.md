@@ -157,7 +157,7 @@
 
 **[PICTURE]** Map: the Mont-Blanc marker now glowing orange. On-screen clock running, no time stamped.
 
-**[VO]** Every man aboard knows what is under his feet. The order comes: abandon ship.
+**[VO]** Every man aboard knows what he is standing on: thousands of tons of explosives. The order comes: abandon ship.
 
 **[PICTURE]** Animated: two small boats leave the burning ship and head for the Dartmouth shore.
 

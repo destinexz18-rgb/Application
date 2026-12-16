@@ -76,7 +76,7 @@ But aboard the Mont-Blanc, no one needed a judge to tell them what that smoke me
 
 ## Block 4. The Ones Who Knew Leave (≈ 7:00–9:00)
 
-Every man aboard knows what is under his feet. The order comes: abandon ship.
+Every man aboard knows what he is standing on: thousands of tons of explosives. The order comes: abandon ship.
 
 Two boats. They pull hard for the Dartmouth shore, away from the city.
 

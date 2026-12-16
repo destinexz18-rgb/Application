@@ -365,7 +365,7 @@
 
 **[PICTURE]** Camp Hill Hospital, exterior, 1917.
 
-**[VO]** The injured went wherever there was a roof. Camp Hill Hospital was so new it had no surgical equipment yet, and beds for a few hundred. [F46] By the end of that first day, it had taken in about fourteen hundred people. [F46]
+**[VO]** Half the North End had been flattened, so the injured were carried to any building still standing. Camp Hill Hospital was so new it had no surgical equipment yet, and beds for a few hundred. [F46] By the end of that first day, it had taken in about fourteen hundred people. [F46]
 
 **[SYNC: nursing or medical historian (e.g. Nursing History Nova Scotia), interview to request]** How local doctors and nurses carried the first days before outside help arrived: corridors full, windows gone, operating on whoever came next.
 

@@ -355,3 +355,10 @@ Done directly (no subagent), by WebSearch only; no source page opened in full. V
 **Discrepancy noted, not changed:** Stella Maris losses — the script follows the Royal Canadian Navy page (19 of 24 killed, F12); Wikipedia gives 21 of 26. Keep the RCN figure; check against the inquiry record before picture lock.
 
 **Round 3 addendum — whistle signals (Block 3).** One short blast = keeping to my right (directing course to starboard); two = turning to my left; three = engines astern. Sequence as given by Wikipedia (Halifax Explosion; SS Mont-Blanc; SS Imo): Mont-Blanc one blast, Imo two; Mont-Blanc one again, Imo two again; Imo three blasts as she reversed. The Canadian Encyclopedia and USNI describe the signals as confused and contradictory; the LAC podcast describes Mackey claiming the water and the Imo refusing. The script presents the sequence as "how the Mont-Blanc's side tells it". Imo's captain and pilot were killed; most of her crew survived, so the script says she lost "her two key witnesses", not her whole account.
+
+### Round 3 addendum — Barnstead system (R3-11b)
+
+| # | Claim | Verdict | Source (search summaries only) | Action |
+|---|---|---|---|---|
+| R3-11b | 1912 system: bodies numbered as recovered; sex, age, identifying marks recorded; personal effects kept in small canvas bags with the same number; reused in 1917 with Arthur S. Barnstead heading the mortuary committee | Confirmed | [Maritime Museum of the Atlantic](https://maritimemuseum.novascotia.ca/stories/rms-titanic); [Nova Scotia Archives](https://archives.novascotia.ca/halifax/archives/?ID=49); [Wikipedia](https://en.wikipedia.org/wiki/John_Henry_Barnstead) | Line rewritten |
+| R3-11c | "Photographed if unidentified" (in F50) | Not found in these summaries | — | Removed from the script |

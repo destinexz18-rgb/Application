@@ -411,7 +411,7 @@
 
 **[PICTURE]** Archive photograph of the Titanic victims' records (Nova Scotia Archives), then a mortuary ledger page from 1917, names blurred.
 
-**[VO]** The man who ran it, Arthur Barnstead, had a method ready. His father had devised it five years earlier, in this same city, for the bodies brought in from the Titanic: every body numbered and described, and photographed if no one could put a name to it.
+**[VO]** The man in charge, Arthur Barnstead, already knew what to do. Five years earlier, in 1912, his father, John Henry Barnstead, the deputy registrar of deaths, had worked out a system in this same city for the Titanic victims recovered from the sea. Every body was given a number. Its sex, age and any marks were written down, and whatever was in its pockets went into a small canvas bag with the same number. Through those notes and those belongings, families could later identify their dead.
 
 **[PICTURE]** Map, wide: the coast from Boston to Halifax. A single line of light starts to crawl north-east through the storm.
 

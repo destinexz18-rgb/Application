@@ -1,6 +1,6 @@
 # Nineteen Minutes — voice-over only
 
-*Narration text for recording. Block headings show where each part goes. About 3,200 words, c. 23 minutes of speech at 140 words a minute; the rest of the 30 minutes is pauses, sound, titles and testimony.*
+*Narration text for recording. Block headings show where each part goes. About 3,240 words, c. 23 minutes of speech at 140 words a minute; the rest of the 30 minutes is pauses, sound, titles and testimony.*
 
 ## Block 1. The Key (≈ 0:00–1:15)
 
@@ -194,7 +194,7 @@ Halifax would call her Ashpan Annie. She lived until 2010.
 
 The basement of Chebucto Road School became the morgue.
 
-The man who ran it, Arthur Barnstead, had a method ready. His father had devised it five years earlier, in this same city, for the bodies brought in from the Titanic: every body numbered and described, and photographed if no one could put a name to it.
+The man in charge, Arthur Barnstead, already knew what to do. Five years earlier, in 1912, his father, John Henry Barnstead, the deputy registrar of deaths, had worked out a system in this same city for the Titanic victims recovered from the sea. Every body was given a number. Its sex, age and any marks were written down, and whatever was in its pockets went into a small canvas bag with the same number. Through those notes and those belongings, families could later identify their dead.
 
 And somewhere in that storm, a train was coming toward Halifax. This time, no one wanted it stopped.
 

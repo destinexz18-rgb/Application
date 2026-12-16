@@ -265,7 +265,7 @@
 
 **[VO]** Up from the piers, in the Richmond railway station, a warning reaches the dispatchers' office. [F15] By the museum's account, a sailor sent ashore by a naval officer brings it. [F15]
 
-**[VO]** Two men are on duty: dispatcher Vince Coleman and chief clerk William Lovett. [F15] Now they know what is lying against Pier 6.
+**[VO]** Two men are on duty: dispatcher Vince Coleman and chief clerk William Lovett. [F15] Now they know: the ship burning against Pier 6 is loaded with munitions.
 
 **[VO]** Coleman leaves. [F16]
 

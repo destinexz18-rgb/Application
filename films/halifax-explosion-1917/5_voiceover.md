@@ -132,7 +132,7 @@ In the whole port, only a few naval officers had been told about the cargo. Whet
 
 Up from the piers, in the Richmond railway station, a warning reaches the dispatchers' office. By the museum's account, a sailor sent ashore by a naval officer brings it.
 
-Two men are on duty: dispatcher Vince Coleman and chief clerk William Lovett. Now they know what is lying against Pier 6.
+Two men are on duty: dispatcher Vince Coleman and chief clerk William Lovett. Now they know: the ship burning against Pier 6 is loaded with munitions.
 
 Coleman leaves.
 

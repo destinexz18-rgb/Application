@@ -88,7 +88,7 @@ Behind them, there is no one left at the helm. Burning, the Mont-Blanc drifts ac
 
 She grinds against the pier.
 
-Look at the map. The people who know what that ship carries are rowing away from it. The people who don't know are on the shore it's drifting toward.
+Look at the map. The men who know what's in her holds are rowing away. The people who don't are standing on the shore, and she is drifting straight toward them.
 
 Was leaving the right call? Whether the captain, Aimé Le Médec, could have done more has been debated ever since. The record can't settle it.
 

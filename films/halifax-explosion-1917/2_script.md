@@ -179,7 +179,7 @@
 
 **[PICTURE]** Map, wide. Two arrows: the boats moving east, away. The crowd marker on the Halifax shore, still.
 
-**[VO]** Look at the map. The people who know what that ship carries are rowing away from it. The people who don't know are on the shore it's drifting toward.
+**[VO]** Look at the map. The men who know what's in her holds are rowing away. The people who don't are standing on the shore, and she is drifting straight toward them.
 
 **[VO]** Was leaving the right call? Whether the captain, Aimé Le Médec, could have done more has been debated ever since. The record can't settle it.
 

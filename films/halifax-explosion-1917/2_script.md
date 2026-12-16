@@ -95,7 +95,7 @@
 
 **[PICTURE]** Reconstruction: the Imo's silhouette moving fast down the Narrows from the Basin. A third silhouette, the Clara, coming up toward her.
 
-**[VO]** The Imo is two days late, and she is in a hurry. Several accounts say she entered the Narrows faster than the harbour's speed limit. [F43]
+**[VO]** The Imo has already lost a day, and she is in a hurry. Several accounts say she entered the Narrows faster than the harbour's speed limit. [F43]
 
 **[PICTURE]** Animated map of the Narrows: two lanes appear, like a road. An arrow coming in along the Dartmouth shore, an arrow going out along the Halifax shore.
 

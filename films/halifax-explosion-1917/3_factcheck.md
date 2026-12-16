@@ -377,3 +377,9 @@ Done directly (no subagent), by WebSearch only; no source page opened in full. V
 | R3-20 | Coleman's youngest daughter Eileen was 23 months old and badly hurt | Confirmed: NS government news release, 2 Dec 2004 ("23-month-old daughter, Eileen"); museum: kitchen sink fell on her | [NS news release](https://news.novascotia.ca/en/2004/12/02/ns-artifacts-hero-halifax-explosion); [Maritime Museum](https://maritimemuseum.novascotia.ca/stories/vincent-coleman-and-halifax-explosion) | 30-min EN/RU: "just a year old" was wrong → "nearly two years old" |
 | R3-21 | One short blast = turning to starboard; two = to port | Confirmed: 1897 International Rules, Art. 28: "I am directing my course to starboard" / "…to port". Three-blast wording not seen in the excerpt | [London Gazette](https://www.thegazette.co.uk/London/issue/28424/page/7246/data.pdf) | 30-min EN/RU: "keeping to my right" → "turning to my right"; Mont-Blanc gloss changed to match |
 | R3-22 | Halifax sent Boston a Christmas tree in 1918; revived 1971, annual since | Confirmed. Revived by the Lunenburg County Christmas Tree Producers Association; later taken over by the Nova Scotia government | [Nova Scotia — Tree for Boston](https://novascotia.ca/treeforboston/history.asp); [City of Boston](https://boston.gov/node/35131) | Kept |
+
+### Round 3 addendum — Imo's delay (R3-23)
+
+| # | Claim | Verdict | Source | Action |
+|---|---|---|---|---|
+| R3-23 | "The Imo is two days late" | Only one source says two days (R3-3); the well-supported delay is one night (cleared on 5 Dec, coal late, nets closed) — see row 25 | Wikipedia, SS Imo; Canadian Encyclopedia | Changed to "has already lost a day", in line with Block 2 |

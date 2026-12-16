@@ -46,7 +46,7 @@ Just before eight the next morning, the Mont-Blanc's anchor comes up. Inside the
 
 The Narrows is the neck of the bottle: the tight passage between Halifax and Dartmouth, the town across the harbour, leading up into Bedford Basin.
 
-The Imo is two days late, and she is in a hurry. Several accounts say she entered the Narrows faster than the harbour's speed limit.
+The Imo has already lost a day, and she is in a hurry. Several accounts say she entered the Narrows faster than the harbour's speed limit.
 
 The Narrows has a rule of the road, just like a street: keep to the right. Ships coming in keep to the Dartmouth shore; ships going out keep to the Halifax shore. Ships that meet pass left side to left side.
 
